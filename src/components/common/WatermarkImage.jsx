@@ -10,7 +10,9 @@ const WatermarkImage = ({
 }) => {
   const canvasRef = useRef(null);
   const imgRef = useRef(null);
+  const placeholderRef = useRef(null);
   const [isLoaded, setIsLoaded] = useState(false);
+  const [isNearView, setIsNearView] = useState(() => typeof IntersectionObserver === "undefined");
 
   const draw = (withWatermark = false) => {
     const canvas = canvasRef.current;
@@ -44,8 +46,26 @@ const WatermarkImage = ({
     }
   };
 
+  // Download the image only when the visitor is about to see it.
   useEffect(() => {
-    if (!src) return;
+    const placeholder = placeholderRef.current;
+    if (!placeholder || typeof IntersectionObserver === "undefined") return undefined;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setIsNearView(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "400px 0px" },
+    );
+    observer.observe(placeholder);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!src || !isNearView) return;
     const img = new Image();
     img.crossOrigin = "anonymous";
     img.src = src;
@@ -54,7 +74,7 @@ const WatermarkImage = ({
       setIsLoaded(true);
       draw(false);
     };
-  }, [src]);
+  }, [src, isNearView]);
 
   const forceLogoDownload = () => {
     const link = document.createElement("a");
@@ -90,7 +110,7 @@ const WatermarkImage = ({
       />
 
       {!isLoaded && (
-        <div className={`bg-slate-100 animate-pulse ${className}`} />
+        <div ref={placeholderRef} className={`bg-slate-100 animate-pulse ${className}`} />
       )}
     </div>
   );
