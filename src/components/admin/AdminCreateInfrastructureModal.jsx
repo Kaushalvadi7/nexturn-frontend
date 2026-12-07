@@ -1,4 +1,5 @@
 import React from "react";
+import EscapeToClose from './EscapeToClose';
 
 const AdminCreateInfrastructureModal = ({
   isOpen,
@@ -22,13 +23,14 @@ const AdminCreateInfrastructureModal = ({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-[120] flex items-start sm:items-center justify-center p-4 sm:p-6">
+    <div role="dialog" aria-modal="true" className="fixed inset-0 z-[120] flex items-start sm:items-center justify-center p-4 sm:p-6">
+      <EscapeToClose onClose={onClose} />
       <div
         className="absolute inset-0 bg-black/60 backdrop-blur-sm animate-in fade-in duration-300"
         onClick={onClose}
       ></div>
 
-      <div className="relative bg-white rounded-[2.5rem] w-full max-w-3xl max-h-[90vh] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.35)] animate-in zoom-in-95 fade-in duration-300 ring-1 ring-black/5">
+      <div className="relative bg-white rounded-2xl w-full max-w-3xl max-h-[90vh] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.35)] animate-in zoom-in-95 fade-in duration-300 ring-1 ring-black/5">
         <div className="max-h-[90vh] overflow-y-auto p-6 sm:p-10 space-y-8 custom-scrollbar">
           <div className="flex items-start justify-between gap-6">
             <div className="space-y-2">
@@ -69,7 +71,7 @@ const AdminCreateInfrastructureModal = ({
                 value={form.title}
                 onChange={(e) => onChange("title", e.target.value)}
                 placeholder="e.g. CNC Manufacturing Cell"
-                className={`w-full bg-slate-50 border rounded-2xl px-5 py-4 text-base font-black text-black outline-none focus:bg-white focus:ring-4 transition-all ${
+                className={`w-full bg-slate-50 border rounded-2xl px-5 py-4 text-base font-black text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:ring-4 transition-all ${
                   errors.title
                     ? "border-red-200 focus:border-red-300 focus:ring-red-500/10"
                     : "border-slate-100 focus:border-blue-200 focus:ring-blue-500/10"
@@ -89,7 +91,7 @@ const AdminCreateInfrastructureModal = ({
                 onChange={(e) => onChange("description", e.target.value)}
                 placeholder="Summarize the equipment area, production setup, or facility capability..."
                 rows={5}
-                className={`w-full bg-slate-50 border rounded-2xl px-5 py-4 text-sm font-medium text-black outline-none focus:bg-white focus:ring-4 transition-all resize-none ${
+                className={`w-full bg-slate-50 border rounded-2xl px-5 py-4 text-sm font-medium text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:ring-4 transition-all resize-none ${
                   errors.description
                     ? "border-red-200 focus:border-red-300 focus:ring-red-500/10"
                     : "border-slate-100 focus:border-blue-200 focus:ring-blue-500/10"
@@ -162,7 +164,7 @@ const AdminCreateInfrastructureModal = ({
               type="button"
               onClick={onSubmit}
               disabled={isSaving || !canSubmit}
-              className="flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+              className="flex items-center justify-center gap-3 bg-primary hover:bg-brand-blue text-white px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
             >
               <span className="material-symbols-outlined text-xl">
                 {isSaving ? "sync" : "playlist_add"}

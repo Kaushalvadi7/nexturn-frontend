@@ -164,9 +164,9 @@ const ExportExperience = () => {
       ref={sectionRef}
       className="pt-0 pb-24 bg-slate-50 overflow-hidden"
     >
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="ds-container">
         <div className="text-center mb-10 reveal-on-scroll opacity-0">
-          <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+          <h2 className="ds-h2 mb-6">
             Proven Export Experience
           </h2>
           <p className="text-[18px] text-slate-600 leading-relaxed">
@@ -227,7 +227,7 @@ const ExportExperience = () => {
 
           <div className="space-y-8 reveal-on-scroll opacity-0 [animation-delay:300ms]">
             <div>
-              <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+              <h2 className="ds-h2 mb-6">
                 Seamless Export Solutions For Global Partners
               </h2>
               <p className="text-slate-600 text-lg leading-relaxed">
@@ -265,7 +265,7 @@ const ExportExperience = () => {
           id="regions-we-serve"
           className="scroll-mt-24 reveal-on-scroll reveal-hidden text-center mb-16 lg:mb-20 max-w-7xl mx-auto"
         >
-          <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+          <h2 className="ds-h2 mb-6">
             Regions We Serve
           </h2>
           <p className="text-[18px] text-slate-600 leading-relaxed mb-10">

@@ -162,7 +162,7 @@ const AdminProfileDownloads = () => {
     <div className="min-h-screen bg-slate-50 flex flex-col font-['Inter',sans-serif]">
       <AdminNavbar />
 
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-10">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-4">
             <div className="flex items-center gap-2 text-black font-black text-xs tracking-widest uppercase">
@@ -171,7 +171,7 @@ const AdminProfileDownloads = () => {
               </span>
               LEAD TRACKING
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+            <h1 className="ds-h2 mb-6">
               Company Profile Downloads
             </h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
@@ -193,7 +193,7 @@ const AdminProfileDownloads = () => {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
-          <div className="bg-white rounded-[2rem] p-8 border border-slate-200 shadow-sm flex items-center justify-between">
+          <div className="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm flex items-center justify-between">
             <div>
               <p className="text-xs font-black text-black/50 uppercase tracking-widest mb-1">
                 Total Leads
@@ -207,7 +207,7 @@ const AdminProfileDownloads = () => {
             </div>
           </div>
 
-          <div className="lg:col-span-3 bg-white rounded-[2rem] p-6 border border-slate-200 shadow-sm grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="lg:col-span-3 bg-white rounded-2xl p-6 border border-slate-200 shadow-sm grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="space-y-2">
               <label className="text-[10px] font-black text-black/40 uppercase tracking-widest ml-1">
                 Search Email
@@ -272,7 +272,7 @@ const AdminProfileDownloads = () => {
           </div>
         ) : null}
 
-        <div className="bg-white rounded-[2.5rem] border border-slate-200 overflow-hidden shadow-sm">
+        <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">
               <thead>

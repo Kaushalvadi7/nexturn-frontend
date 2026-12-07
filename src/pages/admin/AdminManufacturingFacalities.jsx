@@ -219,14 +219,14 @@ const AdminManufacturingFacalities = () => {
         message={`Are you sure you want to remove "${deleteModal.title}"? This action cannot be undone.`}
       />
 
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-12">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-12">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-4">
           <div className="space-y-4">
             <div className="flex items-center gap-2 text-black font-black text-xs tracking-widest uppercase">
               <span className="material-symbols-outlined text-base text-blue-600">factory</span>
               ABOUT US
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Manufacturing Facalities</h1>
+            <h1 className="ds-h2 mb-6">Manufacturing Facalities</h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
               Manage the manufacturing facality cards displayed on the public About Us page. Save each card individually.
             </p>
@@ -235,7 +235,7 @@ const AdminManufacturingFacalities = () => {
           <button
             type="button"
             onClick={addFacality}
-            className="flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer w-full md:w-auto"
+            className="flex items-center justify-center gap-3 bg-primary hover:bg-brand-blue text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer w-full md:w-auto"
           >
             <span className="material-symbols-outlined text-xl">add_box</span>
             Add New Facality
@@ -257,7 +257,7 @@ const AdminManufacturingFacalities = () => {
           {facalities.map((f) => (
             <div
               key={f.id}
-              className="relative group/card bg-white border border-slate-200 rounded-[2.5rem] p-8 md:p-10 space-y-8 hover:border-blue-200 hover:shadow-2xl hover:shadow-blue-500/5 transition-all duration-300"
+              className="relative group/card bg-white border border-slate-200 rounded-2xl p-8 md:p-10 space-y-8 hover:border-blue-200 hover:shadow-2xl hover:shadow-blue-500/5 transition-all duration-300"
             >
               <button
                 type="button"
@@ -271,7 +271,7 @@ const AdminManufacturingFacalities = () => {
               <div className="space-y-4">
                 <p className="text-xs font-black text-slate-400 uppercase tracking-widest">Facality Image</p>
 
-                <div className="relative rounded-3xl overflow-hidden border border-slate-100 bg-slate-50 aspect-[4/3]">
+                <div className="relative rounded-2xl overflow-hidden border border-slate-100 bg-slate-50 aspect-[4/3]">
                   {(f.imagePreview || f.image) ? (
                     <img
                       src={f.imagePreview || f.image}
@@ -302,7 +302,7 @@ const AdminManufacturingFacalities = () => {
 
               <div className="space-y-6">
                 <div className="space-y-2">
-                  <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">
+                  <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">
                     Title
                   </label>
                   <input
@@ -310,12 +310,12 @@ const AdminManufacturingFacalities = () => {
                     value={f.title}
                     placeholder="e.g. CNC Turning Floor"
                     onChange={(e) => updateFacality(f.id, 'title', e.target.value)}
-                    className="w-full bg-white border-b-2 border-slate-100 px-1 py-1 text-base font-black text-[#1b365d] outline-none focus:border-blue-400 transition-all placeholder:text-slate-200"
+                    className="w-full bg-white border-b-2 border-slate-100 px-1 py-1 text-base font-black text-[#0d1b3e] outline-none focus:border-blue-400 transition-all placeholder:text-slate-200"
                   />
                 </div>
 
                 <div className="space-y-2">
-                  <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">
+                  <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">
                     Description
                   </label>
                   <textarea
@@ -323,13 +323,13 @@ const AdminManufacturingFacalities = () => {
                     placeholder="Describe this manufacturing facality..."
                     onChange={(e) => updateFacality(f.id, 'description', e.target.value)}
                     rows={4}
-                    className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-xs font-semibold text-slate-600 outline-none focus:bg-white focus:border-blue-100 transition-all resize-none leading-relaxed"
+                    className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-xs font-semibold text-slate-600 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-blue-100 transition-all resize-none leading-relaxed"
                   />
                 </div>
               </div>
 
               <div className="pt-2">
-                <div className="bg-slate-50 border border-slate-100 rounded-3xl p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+                <div className="bg-slate-50 border border-slate-100 rounded-2xl p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
                     <span
                       className={`w-2 h-2 rounded-full ${
@@ -338,7 +338,7 @@ const AdminManufacturingFacalities = () => {
                     ></span>
                     <div>
                       <p className="text-xs font-black text-slate-400 uppercase tracking-widest">Status</p>
-                      <p className="text-sm font-bold text-[#1b365d]">
+                      <p className="text-sm font-bold text-[#0d1b3e]">
                         {f.isDirty || f.isNew ? 'Unsaved changes' : 'Saved'}
                       </p>
                     </div>
@@ -350,7 +350,7 @@ const AdminManufacturingFacalities = () => {
                     disabled={savingIds.has(f.id) || (!f.isDirty && !f.isNew) || !String(f.title || '').trim()}
                     className={`flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-sm uppercase tracking-widest transition-all shadow-xl active:scale-95 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed
                       ${savingIds.has(f.id) ? 'bg-slate-600 text-white shadow-slate-600/20' : ''}
-                      ${!savingIds.has(f.id) && (f.isDirty || f.isNew) ? 'bg-[#1b365d] hover:bg-[#2c4c7c] text-white shadow-[#1b365d]/20' : ''}
+                      ${!savingIds.has(f.id) && (f.isDirty || f.isNew) ? 'bg-[#0d1b3e] hover:bg-[#1d3470] text-white shadow-[#0d1b3e]/20' : ''}
                       ${!savingIds.has(f.id) && !(f.isDirty || f.isNew) ? 'bg-green-50 text-green-700 border border-green-200 shadow-green-500/10' : ''}
                     `}
                   >
@@ -365,12 +365,12 @@ const AdminManufacturingFacalities = () => {
           ))}
 
           {!isLoading && facalities.length === 0 && (
-            <div className="col-span-full py-24 border-2 border-dashed border-slate-200 rounded-[3rem] flex flex-col items-center justify-center gap-6 text-center bg-white/50">
+            <div className="col-span-full py-24 border-2 border-dashed border-slate-200 rounded-2xl flex flex-col items-center justify-center gap-6 text-center bg-white/50">
               <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center text-slate-300 shadow-xl border border-slate-100">
                 <span className="material-symbols-outlined text-4xl">factory</span>
               </div>
               <div className="space-y-1">
-                <h3 className="text-xl font-black text-[#1b365d]">No Facalities Added</h3>
+                <h3 className="text-xl font-black text-[#0d1b3e]">No Facalities Added</h3>
                 <p className="text-sm font-medium text-slate-400 max-w-xs">
                   Add your first manufacturing facality card.
                 </p>
@@ -378,7 +378,7 @@ const AdminManufacturingFacalities = () => {
               <button
                 type="button"
                 onClick={addFacality}
-                className="mt-4 bg-blue-600 text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer"
+                className="mt-4 bg-blue-600 text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer"
               >
                 Add First Facality
               </button>

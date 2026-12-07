@@ -9,6 +9,8 @@ import { ScrollSmoother } from "gsap/ScrollSmoother";
 import { getHeroSliderImages } from "../lib/api";
 import FirstLoader from "../components/animations/FirstLoader";
 import ScrollTopButton from "../components/common/ScrollTopButton";
+import MobileCtaBar from "../components/common/MobileCtaBar";
+import ScrollEffects from "../components/common/ScrollEffects";
 
 // Register GSAP plugins
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
@@ -72,6 +74,8 @@ const MainLayout = () => {
         <div id="smooth-wrapper">
           <Navbar />
           <ScrollTopButton />
+          <MobileCtaBar />
+          <ScrollEffects />
           <div id="smooth-content">
             <Outlet />
             <Footer />

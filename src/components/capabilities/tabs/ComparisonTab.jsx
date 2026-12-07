@@ -12,7 +12,7 @@ const ComparisonTab = () => {
       industry: "±0.02mm",
       ours: "±0.005mm",
       advantage: "4x Better",
-      color: "text-[#e17000]"
+      color: "text-[#ff6a1a]"
     },
     {
       id: "Diameter",
@@ -20,7 +20,7 @@ const ComparisonTab = () => {
       industry: "5mm - 80mm",
       ours: "3mm - 100mm",
       advantage: "Wider Range",
-      color: "text-[#e17000]"
+      color: "text-[#ff6a1a]"
     },
     {
       id: "Surface Finish",
@@ -28,7 +28,7 @@ const ComparisonTab = () => {
       industry: "Ra 1.6",
       ours: "Ra 0.4",
       advantage: "4x Smoother",
-      color: "text-[#e17000]"
+      color: "text-[#ff6a1a]"
     },
     {
       id: "Lead Time",
@@ -36,7 +36,7 @@ const ComparisonTab = () => {
       industry: "4-6 weeks",
       ours: "2-3 weeks",
       advantage: "50% Faster",
-      color: "text-[#e17000]"
+      color: "text-[#ff6a1a]"
     }
   ];
 
@@ -45,7 +45,7 @@ const ComparisonTab = () => {
   return (
     <div className="bg-[#f7f7f7] rounded-[2rem] border border-slate-100 p-10 md:p-16 space-y-12 animate-fade-in">
       <div className="space-y-6 max-w-4xl">
-        <h2 className="text-2xl font-black text-[#1b365d]">Capability Comparison vs Industry Standards</h2>
+        <h2 className="text-2xl font-black text-[#0d1b3e]">Capability Comparison vs Industry Standards</h2>
         <p className="text-slate-500 text-sm md:text-base leading-relaxed font-medium">
           Our manufacturing capabilities consistently exceed industry standards across key parameters. This comparison demonstrates our competitive advantages in precision, range, and delivery performance.
         </p>
@@ -60,8 +60,8 @@ const ComparisonTab = () => {
               onClick={() => setFilter(f)}
               className={`text-xs font-black uppercase tracking-widest transition-all cursor-pointer ${
                 filter === f
-                  ? "bg-[#1b365d] text-white px-6 py-3 rounded-lg shadow-md"
-                  : "text-slate-400 hover:text-[#1b365d]"
+                  ? "bg-[#0d1b3e] text-white px-6 py-3 rounded-lg shadow-md"
+                  : "text-slate-400 hover:text-[#0d1b3e]"
               }`}
             >
               {f}
@@ -73,7 +73,7 @@ const ComparisonTab = () => {
         <div className="space-y-6">
           {filteredData.map((item, index) => (
             <div key={index} className="bg-white rounded-2xl p-8 border border-slate-100 space-y-8 animate-fade-in shadow-sm">
-              <h3 className="text-sm font-black text-[#1b365d] uppercase tracking-widest">{item.title}</h3>
+              <h3 className="text-sm font-black text-[#0d1b3e] uppercase tracking-widest">{item.title}</h3>
               
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div className="space-y-3">

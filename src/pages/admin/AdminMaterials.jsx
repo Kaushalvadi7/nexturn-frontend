@@ -364,14 +364,14 @@ const AdminMaterials = () => {
         message="Are you sure you want to remove this material specialization? This will delete all its grades and common applications."
       />
 
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-12">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-12">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-4">
           <div className="space-y-4">
             <div className="flex items-center gap-2 text-black font-black text-xs tracking-widest uppercase">
               <span className="material-symbols-outlined text-base">architecture</span>
               MATERIAL MANAGEMENT
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Material Specializations</h1>
+            <h1 className="ds-h2 mb-6">Material Specializations</h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
               Manage the material specializations shown on the home page.
             </p>
@@ -379,7 +379,7 @@ const AdminMaterials = () => {
 
           <button
             onClick={openCreateModal}
-            className="flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer w-full md:w-auto"
+            className="flex items-center justify-center gap-3 bg-primary hover:bg-brand-blue text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer w-full md:w-auto"
           >
             <span className="material-symbols-outlined text-xl">add_box</span>
             Add New Material
@@ -397,14 +397,14 @@ const AdminMaterials = () => {
         )}
 
         {isLoading && (
-          <div className="rounded-[2rem] border border-slate-200 bg-white px-6 py-5 text-sm font-bold text-slate-500 shadow-sm">
+          <div className="rounded-2xl border border-slate-200 bg-white px-6 py-5 text-sm font-bold text-slate-500 shadow-sm">
             Loading material specializations...
           </div>
         )}
 
         <div className="grid grid-cols-1 gap-12">
           {!isLoading && materials.map((material) => (
-            <div key={material.id} className="bg-white rounded-[2.5rem] border border-slate-200 overflow-hidden shadow-sm flex flex-col lg:flex-row lg:items-start group/card">
+            <div key={material.id} className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col lg:flex-row lg:items-start group/card">
               <div className="lg:w-1/3 lg:h-[480px] relative bg-slate-100 shrink-0 overflow-hidden">
                 {material.image ? (
                   <img src={material.image} alt={material.title} className="w-full h-full object-cover" />
@@ -452,7 +452,7 @@ const AdminMaterials = () => {
                         value={material.title}
                         onChange={(e) => updateMaterial(material.id, 'title', e.target.value)}
                         placeholder="e.g. CW617N Components"
-                        className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-6 py-4 text-xl font-bold text-black outline-none focus:bg-white focus:border-blue-200 transition-all"
+                        className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-6 py-4 text-xl font-bold text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-blue-200 transition-all"
                       />
                     </div>
                     <div className="space-y-1">
@@ -462,7 +462,7 @@ const AdminMaterials = () => {
                         onChange={(e) => updateMaterial(material.id, 'description', e.target.value)}
                         placeholder="Expertise in multiple metal alloys..."
                         rows="2"
-                        className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-6 py-4 text-sm font-medium text-slate-600 outline-none focus:bg-white focus:border-blue-200 transition-all resize-none"
+                        className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-6 py-4 text-sm font-medium text-slate-600 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-blue-200 transition-all resize-none"
                       />
                     </div>
                   </div>
@@ -487,7 +487,7 @@ const AdminMaterials = () => {
                               value={grade}
                               onChange={(e) => handleListUpdate(material.id, 'grades', idx, e.target.value)}
                               placeholder="Enter grade"
-                              className="flex-1 bg-slate-50 border border-slate-50 rounded-xl px-4 py-2 text-xs font-medium text-slate-700 outline-none focus:bg-white focus:border-orange-100 transition-all"
+                              className="flex-1 bg-slate-50 border border-slate-50 rounded-xl px-4 py-2 text-xs font-medium text-slate-700 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-orange-100 transition-all"
                             />
                             <button
                               onClick={() => removeListItem(material.id, 'grades', idx)}
@@ -519,7 +519,7 @@ const AdminMaterials = () => {
                               value={app}
                               onChange={(e) => handleListUpdate(material.id, 'applications', idx, e.target.value)}
                               placeholder="Enter application"
-                              className="flex-1 bg-slate-50 border border-slate-50 rounded-xl px-4 py-2 text-xs font-medium text-slate-700 outline-none focus:bg-white focus:border-green-100 transition-all"
+                              className="flex-1 bg-slate-50 border border-slate-50 rounded-xl px-4 py-2 text-xs font-medium text-slate-700 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-green-100 transition-all"
                             />
                             <button
                               onClick={() => removeListItem(material.id, 'applications', idx)}
@@ -534,7 +534,7 @@ const AdminMaterials = () => {
                   </div>
                 </div>
 
-                <div className="bg-slate-50 border border-slate-100 rounded-3xl p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+                <div className="bg-slate-50 border border-slate-100 rounded-2xl p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
                     <span
                       className={`w-2 h-2 rounded-full ${
@@ -543,7 +543,7 @@ const AdminMaterials = () => {
                     ></span>
                     <div>
                       <p className="text-xs font-black text-slate-400 uppercase tracking-widest">Status</p>
-                      <p className="text-sm font-bold text-[#1b365d]">
+                      <p className="text-sm font-bold text-[#0d1b3e]">
                         {material.isDirty ? 'Unsaved changes' : 'Saved'}
                       </p>
                     </div>
@@ -559,7 +559,7 @@ const AdminMaterials = () => {
                     }
                     className={`flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-sm uppercase tracking-widest transition-all shadow-xl active:scale-95 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed
                       ${savingIds.has(material.id) ? 'bg-slate-600 text-white shadow-slate-600/20' : ''}
-                      ${!savingIds.has(material.id) && material.isDirty ? 'bg-[#1b365d] hover:bg-[#2c4c7c] text-white shadow-[#1b365d]/20' : ''}
+                      ${!savingIds.has(material.id) && material.isDirty ? 'bg-[#0d1b3e] hover:bg-[#1d3470] text-white shadow-[#0d1b3e]/20' : ''}
                       ${!savingIds.has(material.id) && !material.isDirty ? 'bg-green-50 text-green-700 border border-green-200 shadow-green-500/10' : ''}
                     `}
                   >
@@ -582,7 +582,7 @@ const AdminMaterials = () => {
           ))}
 
           {!isLoading && materials.length === 0 && (
-            <div className="py-20 border-2 border-dashed border-slate-200 rounded-[3rem] flex flex-col items-center justify-center gap-4 text-center bg-white">
+            <div className="py-20 border-2 border-dashed border-slate-200 rounded-2xl flex flex-col items-center justify-center gap-4 text-center bg-white">
               <div className="w-20 h-20 bg-slate-50 rounded-full flex items-center justify-center text-slate-300">
                 <span className="material-symbols-outlined text-4xl">layers</span>
               </div>

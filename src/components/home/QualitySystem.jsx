@@ -62,11 +62,11 @@ const QualitySystem = () => {
 
   return (
     <section ref={sectionRef} className="bg-slate-50 pt-0 pb-10 overflow-hidden">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="ds-container">
         
         {/* Part 1: Quality Assurance Process */}
         <div className="text-center mb-16 max-w-7xl mx-auto reveal-on-scroll reveal-hidden">
-          <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Quality Assurance Process</h2>
+          <h2 className="ds-h2 mb-6">Quality Assurance Process</h2>
           <p className="text-[18px] text-slate-600 leading-relaxed">
             A Multi-Stage Validation protocol engineered to ensure micron-level precision and full material traceability for every batch.
           </p>
@@ -104,7 +104,7 @@ const QualitySystem = () => {
             {/* Left Column */}
             <div className="space-y-8">
               <div className="space-y-6">
-                <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+                <h2 className="ds-h2 mb-6">
                   Certified Quality Management System
                 </h2>
                 <p className="text-slate-600 leading-relaxed">

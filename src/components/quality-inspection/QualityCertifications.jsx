@@ -234,9 +234,9 @@ const QualityCertifications = () => {
   return (
     <>
       <section className="py-24 bg-white">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="ds-container">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+            <h2 className="ds-h2 mb-6">
               Quality Certifications & Compliance
             </h2>
             <p className="text-[18px] text-slate-600 leading-relaxed">
@@ -272,7 +272,7 @@ const QualityCertifications = () => {
                   </span>
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-[#1B365D]">
+                  <h3 className="text-xl font-bold text-[#0d1b3e]">
                     {cert.name || cert.title}
                   </h3>
                 </div>
@@ -306,7 +306,7 @@ const QualityCertifications = () => {
                     </svg>
                   </div>
                   <div>
-                    <h4 className="text-[15px] font-bold text-[#1B365D] mb-1">
+                    <h4 className="text-[15px] font-bold text-[#0d1b3e] mb-1">
                       {doc.title}
                     </h4>
                     <p className="text-sm text-slate-500 leading-relaxed font-body">
@@ -333,9 +333,9 @@ const QualityCertifications = () => {
 
       {!isLoadingReviews && reviews.length > 0 && (
         <section className="py-24 bg-slate-50">
-          <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="ds-container">
             <div className="scroll-mt-24 text-center mb-16 lg:mb-20 max-w-7xl mx-auto">
-              <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+              <h2 className="ds-h2 mb-6">
                 Customer Quality Feedback
               </h2>
               <p className="text-[18px] text-slate-600 leading-relaxed">
@@ -359,13 +359,13 @@ const QualityCertifications = () => {
                   {/* Manual Navigation Buttons - Positioned outside the cards */}
                   <button
                     onClick={() => handleManualScroll("left")}
-                    className="absolute top-1/2 -translate-y-1/2 -left-4 md:-left-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#254a7c] transition-all pointer-events-auto cursor-pointer z-20"
+                    className="absolute top-1/2 -translate-y-1/2 -left-4 md:-left-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#1d3470] transition-all pointer-events-auto cursor-pointer z-20"
                   >
                     <span className="material-symbols-outlined font-bold">chevron_left</span>
                   </button>
                   <button
                     onClick={() => handleManualScroll("right")}
-                    className="absolute top-1/2 -translate-y-1/2 -right-4 md:-right-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#254a7c] transition-all pointer-events-auto cursor-pointer z-20"
+                    className="absolute top-1/2 -translate-y-1/2 -right-4 md:-right-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#1d3470] transition-all pointer-events-auto cursor-pointer z-20"
                   >
                     <span className="material-symbols-outlined font-bold">chevron_right</span>
                   </button>

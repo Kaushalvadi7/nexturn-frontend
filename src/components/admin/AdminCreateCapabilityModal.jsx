@@ -1,4 +1,5 @@
 import React, { useMemo } from 'react';
+import EscapeToClose from './EscapeToClose';
 
 const AdminCreateCapabilityModal = ({
   isOpen,
@@ -26,13 +27,14 @@ const AdminCreateCapabilityModal = ({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-[120] flex items-start sm:items-center justify-center p-4 sm:p-6">
+    <div role="dialog" aria-modal="true" className="fixed inset-0 z-[120] flex items-start sm:items-center justify-center p-4 sm:p-6">
+      <EscapeToClose onClose={onClose} />
       <div
         className="absolute inset-0 bg-black/60 backdrop-blur-sm animate-in fade-in duration-300"
         onClick={onClose}
       ></div>
 
-      <div className="relative bg-white rounded-[2.5rem] w-full max-w-2xl max-h-[90vh] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.35)] animate-in zoom-in-95 fade-in duration-300 ring-1 ring-black/5">
+      <div className="relative bg-white rounded-2xl w-full max-w-2xl max-h-[90vh] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.35)] animate-in zoom-in-95 fade-in duration-300 ring-1 ring-black/5">
         <div className="max-h-[90vh] overflow-y-auto p-6 sm:p-10 space-y-8 custom-scrollbar">
           <div className="flex items-start justify-between gap-6">
             <div className="space-y-2">
@@ -68,7 +70,7 @@ const AdminCreateCapabilityModal = ({
                   value={form.title}
                   onChange={(e) => onChange('title', e.target.value)}
                   placeholder="e.g. CNC Turning"
-                  className={`w-full bg-slate-50 border rounded-2xl px-6 py-4 text-sm font-black text-black outline-none focus:bg-white focus:ring-4 transition-all ${
+                  className={`w-full bg-slate-50 border rounded-2xl px-6 py-4 text-sm font-black text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:ring-4 transition-all ${
                     errors.title ? 'border-red-200 focus:border-red-300 focus:ring-red-500/10' : 'border-slate-100 focus:border-orange-200 focus:ring-orange-500/10'
                   }`}
                 />
@@ -86,7 +88,7 @@ const AdminCreateCapabilityModal = ({
                   onChange={(e) => onChange('description', e.target.value)}
                   placeholder="Short summary shown under the capability title..."
                   rows={5}
-                  className={`w-full bg-slate-50 border rounded-2xl px-6 py-4 text-sm font-semibold text-slate-700 outline-none focus:bg-white focus:ring-4 transition-all resize-none leading-relaxed ${
+                  className={`w-full bg-slate-50 border rounded-2xl px-6 py-4 text-sm font-semibold text-slate-700 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:ring-4 transition-all resize-none leading-relaxed ${
                     errors.description ? 'border-red-200 focus:border-red-300 focus:ring-red-500/10' : 'border-slate-100 focus:border-orange-200 focus:ring-orange-500/10'
                   }`}
                 />
@@ -114,7 +116,7 @@ const AdminCreateCapabilityModal = ({
                         type="text"
                         value={form.icon}
                         onChange={(e) => onChange('icon', e.target.value)}
-                        className="w-full bg-transparent outline-none text-sm font-black text-[#1b365d] truncate"
+                        className="w-full bg-transparent outline-none text-sm font-black text-[#0d1b3e] truncate"
                         placeholder="e.g. precision_manufacturing"
                       />
                     </div>
@@ -135,7 +137,7 @@ const AdminCreateCapabilityModal = ({
               <div className="bg-slate-50 border border-slate-100 rounded-2xl px-6 py-5 flex items-center justify-between gap-4">
                 <div>
                   <p className="text-xs font-black text-slate-400 uppercase tracking-widest">Visibility</p>
-                  <p className="text-sm font-black text-[#1b365d] mt-1">
+                  <p className="text-sm font-black text-[#0d1b3e] mt-1">
                     {form.isActive ? 'Active on site' : 'Hidden (draft)'}
                   </p>
                 </div>

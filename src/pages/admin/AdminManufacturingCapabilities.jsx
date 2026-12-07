@@ -382,14 +382,14 @@ const AdminManufacturingCapabilities = () => {
         onSubmit={handleCreateCapability}
       />
 
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-12">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-12">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-4">
           <div className="space-y-4">
             <div className="flex items-center gap-2 text-black font-black text-xs tracking-widest uppercase">
               <span className="material-symbols-outlined text-base text-orange-600">precision_manufacturing</span>
               CAPABILITIES HUB
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Manufacturing Capabilities</h1>
+            <h1 className="ds-h2 mb-6">Manufacturing Capabilities</h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
               Define and manage the core technical processes and manufacturing strengths of the facility.
             </p>
@@ -415,14 +415,14 @@ const AdminManufacturingCapabilities = () => {
         )}
 
         {isLoading && (
-          <div className="rounded-[2rem] border border-slate-200 bg-white px-6 py-5 text-sm font-bold text-slate-500 shadow-sm">
+          <div className="rounded-2xl border border-slate-200 bg-white px-6 py-5 text-sm font-bold text-slate-500 shadow-sm">
             Loading manufacturing capabilities...
           </div>
         )}
 
         <div className="grid grid-cols-1 gap-8">
           {!isLoading && capabilities.map((cap) => (
-            <div key={cap.id} className="bg-white rounded-[2.5rem] border border-slate-200 overflow-hidden shadow-sm flex flex-col group/card hover:border-orange-200 transition-all duration-300">
+            <div key={cap.id} className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col group/card hover:border-orange-200 transition-all duration-300">
               <div className="p-8 md:p-10 space-y-10">
                 <div className="flex items-start justify-between">
                   <div className="flex items-center gap-6">
@@ -451,29 +451,29 @@ const AdminManufacturingCapabilities = () => {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
                   <div className="space-y-8">
                     <div className="space-y-3">
-                      <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">CAPABILITY TITLE</label>
+                      <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">CAPABILITY TITLE</label>
                       <input
                         type="text"
                         value={cap.title}
                         placeholder="e.g. Precision CNC Turning"
                         onChange={(e) => updateCapability(cap.id, 'title', e.target.value)}
-                        className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-6 py-4 text-xl font-black text-black outline-none focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/5 transition-all shadow-sm"
+                        className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-6 py-4 text-xl font-black text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/5 transition-all shadow-sm"
                       />
                     </div>
                     <div className="space-y-3">
-                      <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">PROCESS DESCRIPTION</label>
+                      <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">PROCESS DESCRIPTION</label>
                       <textarea
                         value={cap.description}
                         placeholder="Describe the technical process..."
                         onChange={(e) => updateCapability(cap.id, 'description', e.target.value)}
-                        className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-6 py-5 text-sm font-medium text-slate-600 outline-none focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/5 transition-all min-h-[140px] leading-relaxed shadow-sm resize-none"
+                        className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-6 py-5 text-sm font-medium text-slate-600 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/5 transition-all min-h-[140px] leading-relaxed shadow-sm resize-none"
                       />
                     </div>
                   </div>
 
                   <div className="space-y-3">
                     <div className="flex items-center justify-between mb-2">
-                      <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">KEY TECHNICAL PROPERTIES</label>
+                      <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">KEY TECHNICAL PROPERTIES</label>
                       <button
                         onClick={() => addProperty(cap.id)}
                         className="text-xs font-black text-orange-600 uppercase tracking-widest hover:text-orange-700 flex items-center gap-1 cursor-pointer"
@@ -482,7 +482,7 @@ const AdminManufacturingCapabilities = () => {
                         Add Property
                       </button>
                     </div>
-                    <div className="space-y-3 bg-slate-50/50 p-6 rounded-3xl border border-dashed border-slate-200">
+                    <div className="space-y-3 bg-slate-50/50 p-6 rounded-2xl border border-dashed border-slate-200">
                       {cap.keyProperties.map((prop, pIdx) => (
                         <div key={`${cap.id}-${pIdx}`} className="flex items-center gap-3 bg-white border border-slate-100 px-5 py-3 rounded-xl shadow-sm hover:border-orange-200 transition-all group/prop">
                           <input
@@ -506,7 +506,7 @@ const AdminManufacturingCapabilities = () => {
               </div>
 
               <div className="px-8 md:px-10 pb-8">
-                <div className="bg-slate-50 border border-slate-100 rounded-3xl p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+                <div className="bg-slate-50 border border-slate-100 rounded-2xl p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
                     <span
                       className={`w-2 h-2 rounded-full ${
@@ -515,7 +515,7 @@ const AdminManufacturingCapabilities = () => {
                     ></span>
                     <div>
                       <p className="text-xs font-black text-slate-400 uppercase tracking-widest">Status</p>
-                      <p className="text-sm font-bold text-[#1b365d]">
+                      <p className="text-sm font-bold text-[#0d1b3e]">
                         {cap.isDirty || cap.isNew ? "Unsaved changes" : "Saved"}
                       </p>
                     </div>
@@ -535,7 +535,7 @@ const AdminManufacturingCapabilities = () => {
                     }
                     className={`flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-sm uppercase tracking-widest transition-all shadow-xl active:scale-95 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed
                       ${savingIds.has(cap.id) ? "bg-slate-600 text-white shadow-slate-600/20" : ""}
-                      ${!savingIds.has(cap.id) && (cap.isDirty || cap.isNew) ? "bg-[#1b365d] hover:bg-[#2c4c7c] text-white shadow-[#1b365d]/20" : ""}
+                      ${!savingIds.has(cap.id) && (cap.isDirty || cap.isNew) ? "bg-[#0d1b3e] hover:bg-[#1d3470] text-white shadow-[#0d1b3e]/20" : ""}
                       ${!savingIds.has(cap.id) && !(cap.isDirty || cap.isNew) ? "bg-green-50 text-green-700 border border-green-200 shadow-green-500/10" : ""}
                     `}
                   >
@@ -560,7 +560,7 @@ const AdminManufacturingCapabilities = () => {
           ))}
 
           {!isLoading && capabilities.length === 0 && (
-            <div className="py-20 border-2 border-dashed border-slate-200 rounded-[3rem] flex flex-col items-center justify-center gap-4 text-center">
+            <div className="py-20 border-2 border-dashed border-slate-200 rounded-2xl flex flex-col items-center justify-center gap-4 text-center">
               <div className="w-20 h-20 bg-slate-50 rounded-full flex items-center justify-center text-slate-300">
                 <span className="material-symbols-outlined text-4xl">inventory_2</span>
               </div>
@@ -572,7 +572,7 @@ const AdminManufacturingCapabilities = () => {
           )}
         </div>
 
-        <div className="bg-white border border-slate-200 p-8 rounded-[2.5rem] shadow-sm flex items-center justify-center mt-12">
+        <div className="bg-white border border-slate-200 p-8 rounded-2xl shadow-sm flex items-center justify-center mt-12">
           <div className="max-w-[1440px] w-full flex items-center justify-between px-4">
             <div className="hidden md:flex items-center gap-6">
               <div className="flex flex-col">

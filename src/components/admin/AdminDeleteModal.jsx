@@ -1,10 +1,12 @@
 import React from 'react';
+import EscapeToClose from './EscapeToClose';
 
 const AdminDeleteModal = ({ isOpen, onClose, onConfirm, title = "Delete Item", message = "Are you sure you want to remove this? This action cannot be undone." }) => {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
+    <div role="alertdialog" aria-modal="true" aria-label={title} className="fixed inset-0 z-[100] flex items-center justify-center p-4">
+      <EscapeToClose onClose={onClose} />
       {/* Backdrop */}
       <div 
         className="absolute inset-0 bg-black/60 backdrop-blur-sm animate-in fade-in duration-300"
@@ -12,7 +14,7 @@ const AdminDeleteModal = ({ isOpen, onClose, onConfirm, title = "Delete Item", m
       ></div>
 
       {/* Modal Card */}
-      <div className="relative bg-white rounded-3xl w-full max-w-md overflow-hidden shadow-2xl animate-in zoom-in-95 fade-in duration-300">
+      <div className="relative bg-white rounded-2xl w-full max-w-md overflow-hidden shadow-2xl animate-in zoom-in-95 fade-in duration-300">
         <div className="p-8">
           <div className="w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center mb-6">
             <span className="material-symbols-outlined text-red-600 text-3xl">delete_forever</span>

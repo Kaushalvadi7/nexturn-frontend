@@ -90,7 +90,7 @@ const Capabilities = () => {
       ref={sectionRef}
       className="bg-slate-50 text-slate-900 py-24 overflow-hidden"
     >
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="ds-container">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 mb-16 lg:mb-24 items-center">
           <div className="reveal-on-scroll reveal-hidden flex flex-col items-center text-center space-y-3 transition-all duration-300 hover:-translate-y-1 group cursor-default">
             <span className="material-symbols-outlined text-slate-900 group-hover:text-primary transition-colors text-3xl">
@@ -150,7 +150,7 @@ const Capabilities = () => {
           id="capabilities"
           className="scroll-mt-24 reveal-on-scroll reveal-hidden text-center mb-8 lg:mb-10 max-w-5xl mx-auto"
         >
-          <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+          <h2 className="ds-h2 mb-6">
             Manufacturing Capabilities
           </h2>
           <p className="text-[18px] text-slate-600 leading-relaxed">
@@ -227,7 +227,7 @@ const Capabilities = () => {
 
           <div className="flex flex-col space-y-8">
             <div className="reveal-on-scroll reveal-hidden [animation-delay:200ms] space-y-6">
-              <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+              <h2 className="ds-h2 mb-6">
                 Precision Engineering for International Standards
               </h2>
               <p className="text-slate-600 leading-relaxed">

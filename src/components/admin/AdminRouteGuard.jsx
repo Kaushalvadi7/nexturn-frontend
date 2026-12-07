@@ -36,7 +36,11 @@ const AdminRouteGuard = () => {
     return <Navigate to="/admin/login" replace />;
   }
 
-  return <Outlet />;
+  return (
+    <div className="admin-shell lg:pl-72 min-h-screen bg-surface">
+      <Outlet />
+    </div>
+  );
 };
 
 export default AdminRouteGuard;

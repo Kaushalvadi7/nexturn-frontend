@@ -62,7 +62,7 @@ const AboutHero = () => {
     >
 
 
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="ds-container relative z-10">
         <div className="grid lg:grid-cols-2 gap-16 items-start">
            
           {/* Left Content */}

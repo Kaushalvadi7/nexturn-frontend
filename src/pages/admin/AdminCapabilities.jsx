@@ -382,7 +382,7 @@ const AdminCapabilities = () => {
         message={`Are you sure you want to remove "${deleteModal.title}"? This action cannot be undone.`}
       />
       
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-12">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-12">
         {/* Header Section */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-4">
           <div className="space-y-4">
@@ -390,7 +390,7 @@ const AdminCapabilities = () => {
                <span className="material-symbols-outlined text-base">home_repair_service</span>
                SITE OPERATIONS
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Infrastructure & Compliance Center</h1>
+            <h1 className="ds-h2 mb-6">Infrastructure & Compliance Center</h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
               Manage manufacturing hardware assets and regulatory documentation to maintain peak operational standards.
             </p>
@@ -404,7 +404,7 @@ const AdminCapabilities = () => {
           
           {/* Left Column (Certifications) */}
           <div className="lg:col-span-4 space-y-8">
-            <div className="bg-white rounded-[2rem] border border-slate-200 p-8 shadow-sm flex flex-col gap-6">
+            <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm flex flex-col gap-6">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <span className="material-symbols-outlined text-black">verified</span>
@@ -412,7 +412,7 @@ const AdminCapabilities = () => {
                 </div>
                 <button 
                   onClick={() => setShowAddCertForm(!showAddCertForm)}
-                  className="flex items-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg font-bold text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-lg shadow-blue-600/20 cursor-pointer"
+                  className="flex items-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg font-bold text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-lg shadow-primary/20 cursor-pointer"
                 >
                   <span className="material-symbols-outlined text-sm">{showAddCertForm ? 'close' : 'add'}</span>
                   {showAddCertForm ? 'Cancel' : 'Add New'}
@@ -421,7 +421,7 @@ const AdminCapabilities = () => {
 
               {/* Add New Cert Form */}
               {showAddCertForm && (
-                <div className="p-6 border-2 border-blue-100 rounded-3xl bg-blue-50/20 space-y-5 animate-in fade-in slide-in-from-top-4 duration-300">
+                <div className="p-6 border-2 border-blue-100 rounded-2xl bg-blue-50/20 space-y-5 animate-in fade-in slide-in-from-top-4 duration-300">
                    <div className="space-y-3">
                       <label className="text-xs font-black text-black/50 uppercase tracking-widest block pl-1">CERTIFICATE NAME</label>
                       <input 
@@ -436,7 +436,7 @@ const AdminCapabilities = () => {
                    <button 
                     onClick={handleAddCert}
                     disabled={!newCert.name.trim() || isSavingCert}
-                    className="w-full bg-blue-600 text-white py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-lg shadow-blue-600/20 disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="w-full bg-blue-600 text-white py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-lg shadow-primary/20 disabled:opacity-50 disabled:cursor-not-allowed"
                    >
                     {isSavingCert ? "Saving..." : "Save Certificate"}
                    </button>
@@ -484,7 +484,7 @@ const AdminCapabilities = () => {
 
           {/* Right Column (Manufacturing Infrastructure) */}
           <div className="lg:col-span-8 space-y-8">
-          <div className="bg-white rounded-[2.5rem] border border-slate-200 p-8 md:p-12 shadow-sm flex flex-col gap-10">
+          <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm flex flex-col gap-10">
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
               <div className="flex items-center gap-3">
                 <span className="material-symbols-outlined text-black text-2xl md:text-3xl">manufacturing</span>
@@ -492,7 +492,7 @@ const AdminCapabilities = () => {
               </div>
               <button
                 onClick={openCreateAssetModal}
-                className="flex items-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg font-bold text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-lg shadow-blue-600/20 cursor-pointer w-full sm:w-auto justify-center"
+                className="flex items-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg font-bold text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-lg shadow-primary/20 cursor-pointer w-full sm:w-auto justify-center"
               >
                 <span className="material-symbols-outlined text-sm">add</span>
                 Add Infra
@@ -517,7 +517,7 @@ const AdminCapabilities = () => {
                   </div>
                 )}
                 {assets.map((asset) => (
-                  <div key={asset.id} className="space-y-10 border border-slate-100 rounded-[2.5rem] p-8 md:p-10 hover:border-blue-100 transition-all shadow-sm">
+                  <div key={asset.id} className="space-y-10 border border-slate-100 rounded-2xl p-8 md:p-10 hover:border-blue-100 transition-all shadow-sm">
                     <div className="grid grid-cols-1 gap-12">
                       <div className="space-y-8">
                         <div className="space-y-3">
@@ -583,7 +583,7 @@ const AdminCapabilities = () => {
                               !asset.isDirty ||
                               hasInfrastructureErrors(getInfrastructureErrors(asset))
                             }
-                            className="flex items-center gap-2 bg-[#1b365d] hover:bg-[#2c4c7c] text-white text-xs font-black uppercase tracking-widest px-6 py-3 rounded-xl transition-all shadow-lg shadow-[#1b365d]/20 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed ml-auto"
+                            className="flex items-center gap-2 bg-[#0d1b3e] hover:bg-[#1d3470] text-white text-xs font-black uppercase tracking-widest px-6 py-3 rounded-xl transition-all shadow-lg shadow-[#0d1b3e]/20 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed ml-auto"
                           >
                             <span className="material-symbols-outlined text-base">save</span>
                             {asset.isDirty ? "Save Changes" : "Saved"}

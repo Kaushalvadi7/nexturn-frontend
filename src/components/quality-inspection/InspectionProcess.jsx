@@ -208,7 +208,7 @@ const InspectionProcess = () => {
       {/* Mobile Header (Scrolls away) */}
       <div className="block md:hidden container mx-auto px-6 mb-8">
         <div className="scroll-mt-24 reveal-on-scroll reveal-hidden text-center max-w-7xl mx-auto">
-          <h2 className="text-3xl font-bold text-slate-900 mb-4 tracking-tight">
+          <h2 className="ds-h2 mb-4">
             Six-Stage Inspection Process
           </h2>
           <p className="text-lg text-slate-600 leading-relaxed mx-auto">

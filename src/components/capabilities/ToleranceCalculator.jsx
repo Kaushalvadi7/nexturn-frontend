@@ -68,8 +68,8 @@ const ToleranceCalculator = () => {
   return (
     <section className="px-4 sm:px-6 lg:px-8 max-w-[1440px] mx-auto mb-12">
       <div className="bg-white p-8 md:p-12 rounded-[2rem] border border-slate-100 shadow-sm space-y-10">
-        <div className="flex items-center gap-4 text-[#1b365d]">
-          <span className="material-symbols-outlined font-black text-[#e17000]">
+        <div className="flex items-center gap-4 text-[#0d1b3e]">
+          <span className="material-symbols-outlined font-black text-[#ff6a1a]">
             calculate
           </span>
           <h2 className="text-xl font-black tracking-tight">
@@ -81,7 +81,7 @@ const ToleranceCalculator = () => {
           {/* Input Block */}
           <div className="space-y-6">
             <div className="space-y-3">
-              <label className="text-[11px] font-black text-[#1b365d]/70 uppercase tracking-widest pl-1">
+              <label className="text-[11px] font-black text-[#0d1b3e]/70 uppercase tracking-widest pl-1">
                 Nominal Diameter (mm)
               </label>
               <input
@@ -89,19 +89,19 @@ const ToleranceCalculator = () => {
                 value={diameter}
                 onChange={(e) => setDiameter(e.target.value)}
                 placeholder="Enter diameter (e.g. 12)"
-                className="w-full bg-[#fafbfc] border border-slate-100 rounded-xl py-4 px-6 text-slate-600 font-bold focus:outline-none focus:border-[#1b365d] focus:bg-white transition-all shadow-sm"
+                className="w-full bg-[#fafbfc] border border-slate-100 rounded-xl py-4 px-6 text-slate-600 font-bold focus:outline-none focus:border-[#0d1b3e] focus:bg-white transition-all shadow-sm"
               />
             </div>
 
             <div className="space-y-3">
-              <label className="text-[11px] font-black text-[#1b365d]/70 uppercase tracking-widest pl-1">
+              <label className="text-[11px] font-black text-[#0d1b3e]/70 uppercase tracking-widest pl-1">
                 Tolerance Grade
               </label>
               <div className="relative">
                 <select
                   value={grade}
                   onChange={(e) => setGrade(e.target.value)}
-                  className="w-full appearance-none bg-[#fafbfc] border border-slate-100 rounded-xl py-4 px-6 text-slate-600 font-bold focus:outline-none focus:border-[#1b365d] focus:bg-white transition-all cursor-pointer shadow-sm"
+                  className="w-full appearance-none bg-[#fafbfc] border border-slate-100 rounded-xl py-4 px-6 text-slate-600 font-bold focus:outline-none focus:border-[#0d1b3e] focus:bg-white transition-all cursor-pointer shadow-sm"
                 >
                   <option value="IT6">IT6 (High Precision)</option>
                   <option value="IT7">IT7 (Precision)</option>
@@ -116,13 +116,13 @@ const ToleranceCalculator = () => {
             <div className="flex items-center gap-6 pt-2">
               <button
                 onClick={calculateTolerance}
-                className="flex-1 bg-[#1b365d] hover:bg-[#12243d] text-white py-4 rounded-xl font-black text-xs uppercase tracking-widest transition-all shadow-lg cursor-pointer"
+                className="flex-1 bg-[#0d1b3e] hover:bg-[#0a1630] text-white py-4 rounded-xl font-black text-xs uppercase tracking-widest transition-all shadow-lg cursor-pointer"
               >
                 Calculate
               </button>
               <button
                 onClick={handleReset}
-                className="px-8 py-4 text-slate-400 hover:text-[#1b365d] font-black text-xs uppercase tracking-widest transition-colors cursor-pointer"
+                className="px-8 py-4 text-slate-400 hover:text-[#0d1b3e] font-black text-xs uppercase tracking-widest transition-colors cursor-pointer"
               >
                 Reset
               </button>
@@ -132,7 +132,7 @@ const ToleranceCalculator = () => {
           {/* Results Block */}
           {results && (
             <div className="mt-4 p-8 bg-[#fafbfc] rounded-[1.5rem] border border-slate-100 animate-fade-in space-y-6">
-              <h4 className="text-sm font-black text-[#1b365d] uppercase tracking-widest border-b border-slate-200 pb-4">
+              <h4 className="text-sm font-black text-[#0d1b3e] uppercase tracking-widest border-b border-slate-200 pb-4">
                 Calculation Results
               </h4>
               <div className="space-y-4">
@@ -140,7 +140,7 @@ const ToleranceCalculator = () => {
                   <span className="text-sm font-bold text-slate-500">
                     Upper Limit:
                   </span>
-                  <span className="text-sm font-black text-[#1b365d]">
+                  <span className="text-sm font-black text-[#0d1b3e]">
                     {results.upper} mm
                   </span>
                 </div>
@@ -148,7 +148,7 @@ const ToleranceCalculator = () => {
                   <span className="text-sm font-bold text-slate-500">
                     Lower Limit:
                   </span>
-                  <span className="text-sm font-black text-[#1b365d]">
+                  <span className="text-sm font-black text-[#0d1b3e]">
                     {results.lower} mm
                   </span>
                 </div>

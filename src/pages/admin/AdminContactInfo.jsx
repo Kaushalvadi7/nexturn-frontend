@@ -57,7 +57,7 @@ const SocialIcon = ({ path }) => (
   </svg>
 );
 
-const FieldCard = ({ label, value, onChange, placeholder, type = 'text', isTextArea = false, accentClass = 'from-[#1b365d] to-[#2c4c7c]', ringClass = 'focus:ring-blue-500/10 focus:border-blue-200' }) => (
+const FieldCard = ({ label, value, onChange, placeholder, type = 'text', isTextArea = false, accentClass = 'from-[#0d1b3e] to-[#1d3470]', ringClass = 'focus:ring-blue-500/10 focus:border-blue-200' }) => (
   <div className="rounded-2xl border border-slate-100 bg-white shadow-sm overflow-hidden">
     <div className={`h-1 w-full bg-gradient-to-r ${accentClass}`} />
     <div className="p-4 space-y-3">
@@ -70,7 +70,7 @@ const FieldCard = ({ label, value, onChange, placeholder, type = 'text', isTextA
           onChange={onChange}
           placeholder={placeholder}
           rows={4}
-          className={`w-full bg-slate-50 border border-slate-100 rounded-2xl px-4 py-3 text-sm font-semibold text-slate-700 outline-none focus:bg-white focus:ring-4 transition-all resize-none leading-relaxed ${ringClass}`}
+          className={`w-full bg-slate-50 border border-slate-100 rounded-2xl px-4 py-3 text-sm font-semibold text-slate-700 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:ring-4 transition-all resize-none leading-relaxed ${ringClass}`}
         />
       ) : (
         <input
@@ -78,7 +78,7 @@ const FieldCard = ({ label, value, onChange, placeholder, type = 'text', isTextA
           value={value}
           onChange={onChange}
           placeholder={placeholder}
-          className={`w-full bg-slate-50 border border-slate-100 rounded-2xl px-4 py-3 text-sm font-semibold text-slate-700 outline-none focus:bg-white focus:ring-4 transition-all ${ringClass}`}
+          className={`w-full bg-slate-50 border border-slate-100 rounded-2xl px-4 py-3 text-sm font-semibold text-slate-700 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:ring-4 transition-all ${ringClass}`}
         />
       )}
     </div>
@@ -224,14 +224,14 @@ const AdminContactInfo = () => {
     <div className="min-h-screen bg-slate-50 flex flex-col font-['Inter',sans-serif]">
       <AdminNavbar />
 
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-10">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-2">
           <div className="space-y-4">
             <div className="flex items-center gap-2 text-black font-black text-xs tracking-widest uppercase">
               <span className="material-symbols-outlined text-base text-blue-600">contact_phone</span>
               SITE SETTINGS
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Contact Info</h1>
+            <h1 className="ds-h2 mb-6">Contact Info</h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
               Update the public contact details used across the website.
             </p>
@@ -244,7 +244,7 @@ const AdminContactInfo = () => {
             className={`flex items-center justify-center gap-3 text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl active:scale-95 w-full md:w-auto ${
               isSaving || isLoading || !isDirty
                 ? 'bg-blue-400/70 shadow-blue-300/30 cursor-not-allowed'
-                : 'bg-[#1b365d] hover:bg-[#2c4c7c] shadow-[#1b365d]/20 cursor-pointer'
+                : 'bg-[#0d1b3e] hover:bg-[#1d3470] shadow-[#0d1b3e]/20 cursor-pointer'
             }`}
           >
             <span className="material-symbols-outlined text-xl">{isSaving ? 'sync' : 'save'}</span>
@@ -269,8 +269,8 @@ const AdminContactInfo = () => {
             Loading contact info...
           </div>
         ) : (
-          <div className="bg-white rounded-[2.5rem] border border-slate-200 p-8 md:p-12 shadow-sm space-y-10">
-            <section className="rounded-3xl border border-slate-100 bg-gradient-to-r from-slate-50 via-white to-slate-50 p-6 md:p-8 space-y-6">
+          <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm space-y-10">
+            <section className="rounded-2xl border border-slate-100 bg-gradient-to-r from-slate-50 via-white to-slate-50 p-6 md:p-8 space-y-6">
               <div className="space-y-1">
                 <h2 className="text-lg md:text-xl font-black tracking-tight text-slate-900">Primary Contact</h2>
                 <p className="text-xs font-semibold text-slate-500">
@@ -324,14 +324,14 @@ const AdminContactInfo = () => {
                   />
                 </div>
                 <div className="lg:col-span-2 rounded-2xl border border-slate-100 bg-white shadow-sm overflow-hidden">
-                  <div className="h-1 w-full bg-gradient-to-r from-[#1b365d] to-[#2c4c7c]" />
+                  <div className="h-1 w-full bg-gradient-to-r from-[#0d1b3e] to-[#1d3470]" />
                   <div className="p-4 space-y-4">
                     <label className="text-xs font-black text-slate-700 uppercase tracking-widest block">
                       Company Profile (PDF)
                     </label>
 
                     <div className="flex flex-col sm:flex-row sm:items-center gap-3">
-                      <label className="inline-flex items-center justify-center gap-2 bg-[#1b365d] hover:bg-[#2c4c7c] text-white px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest cursor-pointer transition-all">
+                      <label className="inline-flex items-center justify-center gap-2 bg-[#0d1b3e] hover:bg-[#1d3470] text-white px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest cursor-pointer transition-all">
                         <span className="material-symbols-outlined text-base">upload_file</span>
                         {isUploadingProfile ? 'Uploading...' : 'Upload PDF'}
                         <input
@@ -365,7 +365,7 @@ const AdminContactInfo = () => {
               </div>
             </section>
 
-            <section className="rounded-3xl border border-slate-100 bg-gradient-to-r from-slate-50 via-white to-slate-50 p-6 md:p-8 space-y-6">
+            <section className="rounded-2xl border border-slate-100 bg-gradient-to-r from-slate-50 via-white to-slate-50 p-6 md:p-8 space-y-6">
               <div className="space-y-1">
                 <h2 className="text-lg md:text-xl font-black tracking-tight text-slate-900">Social Media</h2>
                 <p className="text-xs font-semibold text-slate-500">
@@ -389,7 +389,7 @@ const AdminContactInfo = () => {
                         value={form[item.key]}
                         onChange={(e) => updateField(item.key, e.target.value)}
                         placeholder={item.placeholder}
-                        className={`w-full bg-slate-50 border border-slate-100 rounded-2xl px-4 py-3 text-sm font-semibold text-slate-700 outline-none focus:bg-white focus:ring-4 transition-all ${item.ringClass}`}
+                        className={`w-full bg-slate-50 border border-slate-100 rounded-2xl px-4 py-3 text-sm font-semibold text-slate-700 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:ring-4 transition-all ${item.ringClass}`}
                       />
                     </div>
                   </div>
@@ -397,7 +397,7 @@ const AdminContactInfo = () => {
               </div>
             </section>
 
-            <div className="mt-10 bg-slate-50 border border-slate-100 rounded-3xl p-5 flex items-start gap-3">
+            <div className="mt-10 bg-slate-50 border border-slate-100 rounded-2xl p-5 flex items-start gap-3">
               <span className="material-symbols-outlined text-blue-600">info</span>
               <div className="space-y-1">
                 <p className="text-xs font-black text-slate-400 uppercase tracking-widest">Note</p>

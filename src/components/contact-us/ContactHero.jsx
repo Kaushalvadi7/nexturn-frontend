@@ -18,7 +18,7 @@ const ContactHero = () => {
       {/* Dark Overlay for better text readability */}
       <div className="absolute inset-0 bg-slate-900/70 z-10 pointer-events-none"></div>
       
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
+      <div className="ds-container relative z-20">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
            
           {/* Left Content */}

@@ -33,7 +33,7 @@ const DiameterRangeTab = () => {
   return (
     <div className="bg-[#f7f7f7] rounded-[2rem] border border-slate-100 p-10 md:p-16 space-y-12 animate-fade-in">
       <div className="space-y-6 max-w-4xl">
-        <h2 className="text-2xl font-black text-[#1b365d]">Diameter Range Capabilities</h2>
+        <h2 className="text-2xl font-black text-[#0d1b3e]">Diameter Range Capabilities</h2>
         <p className="text-slate-500 text-sm md:text-base leading-relaxed font-medium">
           Our manufacturing capabilities span from micro components at 3mm diameter to large industrial parts up to 100mm, covering a comprehensive range of applications across multiple industries.
         </p>
@@ -43,8 +43,8 @@ const DiameterRangeTab = () => {
         {ranges.map((item, index) => (
           <div key={index} className="bg-[#fafbfc] rounded-2xl p-8 border border-slate-50 space-y-8">
             <div className="flex justify-between items-end">
-              <h3 className="text-lg font-black text-[#1b365d]">{item.title}</h3>
-              <span className="text-xs font-black text-[#1b365d] uppercase tracking-widest">{item.range}</span>
+              <h3 className="text-lg font-black text-[#0d1b3e]">{item.title}</h3>
+              <span className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest">{item.range}</span>
             </div>
 
             <div className="relative">
@@ -52,7 +52,7 @@ const DiameterRangeTab = () => {
               <div className="h-6 bg-slate-100 rounded-full overflow-hidden">
                 {/* Visual Progress Bar */}
                 <div 
-                  className="h-full bg-gradient-to-r from-[#1b365d] via-[#1b365d] to-[#e17000] rounded-full transition-all duration-1000"
+                  className="h-full bg-gradient-to-r from-[#0d1b3e] via-[#0d1b3e] to-[#ff6a1a] rounded-full transition-all duration-1000"
                   style={{ width: item.percent }}
                 ></div>
               </div>

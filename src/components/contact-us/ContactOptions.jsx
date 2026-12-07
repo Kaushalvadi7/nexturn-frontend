@@ -58,9 +58,9 @@ const ContactOptions = () => {
 
   return (
     <section className="pt-8 pb-5 bg-white">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="ds-container">
         <div className="text-center mb-20">
-          <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+          <h2 className="ds-h2 mb-6">
             Multiple Ways to Connect
           </h2>
           <p className="text-[18px] text-slate-600 leading-relaxed">

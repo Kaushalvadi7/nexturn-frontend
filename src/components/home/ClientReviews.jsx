@@ -174,7 +174,7 @@ const ClientReviews = () => {
 
   return (
     <section ref={sectionRef} className="py-16 md:py-24 relative overflow-hidden bg-slate-50">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="ds-container relative z-10">
         
         {/* Header */}
         <div className="text-center mb-12 md:mb-16 reveal-on-scroll reveal-hidden">
@@ -210,13 +210,13 @@ const ClientReviews = () => {
 
                 <button
                   onClick={() => handleManualScroll("left")}
-                  className="absolute top-1/2 -translate-y-1/2 -left-4 md:-left-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#254a7c] transition-all pointer-events-auto cursor-pointer z-20"
+                  className="absolute top-1/2 -translate-y-1/2 -left-4 md:-left-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#1d3470] transition-all pointer-events-auto cursor-pointer z-20"
                 >
                   <span className="material-symbols-outlined font-bold">chevron_left</span>
                 </button>
                 <button
                   onClick={() => handleManualScroll("right")}
-                  className="absolute top-1/2 -translate-y-1/2 -right-4 md:-right-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#254a7c] transition-all pointer-events-auto cursor-pointer z-20"
+                  className="absolute top-1/2 -translate-y-1/2 -right-4 md:-right-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#1d3470] transition-all pointer-events-auto cursor-pointer z-20"
                 >
                   <span className="material-symbols-outlined font-bold">chevron_right</span>
                 </button>

@@ -187,8 +187,8 @@ const Footer = () => {
     <>
       <CTACatalogueSection />
 
-      <footer className="bg-[#0A1628] text-white pt-16 pb-8 border-t border-slate-800">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <footer className="bg-[#0A1628] text-white pt-16 pb-24 md:pb-8 border-t border-slate-800">
+        <div className="ds-container">
           {/* Top Section: 4-Column Grid */}
           <div className="grid grid-cols-2 lg:grid-cols-12 gap-x-8 gap-y-10 mb-16 items-start">
             {/* Column 1: Branding */}
@@ -331,7 +331,7 @@ const Footer = () => {
                           <Link
                             to="/product-list"
                             state={{ categoryId: cat.id, categoryName }}
-                            className="text-slate-400 hover:text-white transition-colors group text-sm font-medium min-w-0"
+                            className="block overflow-hidden text-slate-400 hover:text-white transition-colors group text-sm font-medium min-w-0"
                           >
                             <span className="truncate">{categoryName}</span>
                           </Link>

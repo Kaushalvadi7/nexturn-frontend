@@ -80,7 +80,7 @@ const HomeSection = () => {
   return (
     <main className="relative home-hero-bg-premium min-h-[calc(100vh-64px)] overflow-hidden">
       <div className="absolute inset-0 bg-black/10 mix-blend-overlay pointer-events-none"></div>
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-[100px] pb-7 lg:pt-24 lg:pb-12 relative z-10">
+      <div className="ds-container pt-[100px] pb-7 lg:pt-24 lg:pb-12 relative z-10">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           <div className="space-y-6 animate-fade-in-up reveal-visible">
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 rounded-full px-4 py-1.5 text-sm font-medium text-white shadow-sm">

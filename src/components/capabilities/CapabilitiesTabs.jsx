@@ -17,7 +17,7 @@ const CapabilitiesTabs = ({ activeTab, onTabChange }) => {
             onClick={() => onTabChange(tab.name)}
             className={`flex items-center gap-2.5 px-6 py-3.5 rounded-xl text-[11px] font-black uppercase tracking-widest transition-all duration-300 cursor-pointer ${
               activeTab === tab.name
-                ? "bg-[#1b365d] text-white shadow-lg shadow-[#1b365d]/20"
+                ? "bg-[#0d1b3e] text-white shadow-lg shadow-[#0d1b3e]/20"
                 : "bg-white text-black border border-slate-100 hover:border-slate-200 hover:bg-slate-50"
             }`}
           >

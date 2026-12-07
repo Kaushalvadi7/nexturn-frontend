@@ -31,7 +31,7 @@ const ProductHero = () => {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,#1a237e,#0d1117)] pointer-events-none"></div>
       <div className="absolute inset-0 bg-black/20 mix-blend-overlay pointer-events-none"></div>
 
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full pt-4 pb-10 md:py-3">
+      <div className="ds-container relative z-10 w-full pt-4 pb-10 md:py-3">
         {/* Breadcrumbs - Moved to the starting edge of the screen container */}
         <nav className="flex items-center gap-3 text-white/40 text-sm font-medium animate-fade-in-up mb-10 md:mb-24">
           <Link to="/" className="hover:text-white transition-colors">Home</Link>

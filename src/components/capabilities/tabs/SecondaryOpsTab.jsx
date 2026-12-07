@@ -47,7 +47,7 @@ const SecondaryOpsTab = () => {
   return (
     <div className="bg-[#f7f7f7] rounded-[2rem] border border-slate-100 p-10 md:p-16 space-y-12 animate-fade-in">
       <div className="space-y-6 max-w-4xl">
-        <h2 className="text-2xl font-black text-[#1b365d]">Secondary Operations Matrix</h2>
+        <h2 className="text-2xl font-black text-[#0d1b3e]">Secondary Operations Matrix</h2>
         <p className="text-slate-500 text-sm md:text-base leading-relaxed font-medium">
           Comprehensive secondary operations performed in-house to deliver complete, ready-to-assemble components. All operations maintain the same quality standards as primary machining.
         </p>
@@ -57,7 +57,7 @@ const SecondaryOpsTab = () => {
         {operations.map((op, index) => (
           <div key={index} className="bg-[#fafbfc] rounded-2xl p-8 border border-slate-50 space-y-6 hover:shadow-md transition-shadow group">
             <div className="flex justify-between items-start">
-              <h3 className="text-lg font-black text-[#1b365d] group-hover:text-[#e17000] transition-colors">{op.title}</h3>
+              <h3 className="text-lg font-black text-[#0d1b3e] group-hover:text-[#ff6a1a] transition-colors">{op.title}</h3>
               <span className="text-[10px] font-bold text-green-600 uppercase tracking-widest bg-green-50 px-3 py-1 rounded-full">
                 {op.time}
               </span>
@@ -68,8 +68,8 @@ const SecondaryOpsTab = () => {
             </p>
 
             <div className="pt-2">
-              <span className="text-[11px] font-black text-[#1b365d]/70 uppercase tracking-widest">
-                {op.capability.split(':')[0]}: <span className="text-[#e17000]">{op.capability.split(':')[1]}</span>
+              <span className="text-[11px] font-black text-[#0d1b3e]/70 uppercase tracking-widest">
+                {op.capability.split(':')[0]}: <span className="text-[#ff6a1a]">{op.capability.split(':')[1]}</span>
               </span>
             </div>
           </div>

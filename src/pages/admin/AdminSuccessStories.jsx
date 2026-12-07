@@ -360,7 +360,7 @@ const AdminSuccessStories = () => {
         message="Are you sure you want to remove this success story? This will permanently delete all associated data."
       />
 
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-12">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-12">
         {/* Header Section */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-4">
           <div className="space-y-4">
@@ -368,7 +368,7 @@ const AdminSuccessStories = () => {
                <span className="material-symbols-outlined text-base text-blue-600">public</span>
                GLOBAL PARTNERSHIPS
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">International Success Stories</h1>
+            <h1 className="ds-h2 mb-6">International Success Stories</h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
               Document and showcase how Nexturn solves complex engineering challenges for international clients.
             </p>
@@ -376,7 +376,7 @@ const AdminSuccessStories = () => {
           
           <button 
             onClick={openCreateStoryModal}
-            className="flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer w-full md:w-auto"
+            className="flex items-center justify-center gap-3 bg-primary hover:bg-brand-blue text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer w-full md:w-auto"
           >
             <span className="material-symbols-outlined text-xl">add_circle</span>
             Add Success Story
@@ -396,37 +396,37 @@ const AdminSuccessStories = () => {
             </div>
           )}
           {stories.map((story) => (
-            <div key={story.id} className="bg-white rounded-[3rem] border border-slate-200 overflow-hidden shadow-sm flex flex-col hover:border-blue-200 transition-all duration-300 group/card relative">
+            <div key={story.id} className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col hover:border-blue-200 transition-all duration-300 group/card relative">
 
               <div className="p-10 md:p-16 space-y-12">
                 {/* Header Input Group */}
                 <div className="space-y-8">
                   <div className="flex flex-col md:flex-row gap-8 items-start justify-between">
                     <div className="flex-1 space-y-3 w-full">
-                      <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">Client / Case Title</label>
+                      <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">Client / Case Title</label>
                       <input 
                         type="text" 
                         value={story.title}
                         placeholder="e.g. European Automotive Tier-1 Supplier"
                         onChange={(e) => updateStory(story.id, 'title', e.target.value)}
-                        className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-8 py-5 text-2xl font-black text-[#1b365d] outline-none focus:bg-white focus:border-blue-400 transition-all shadow-sm placeholder:text-slate-200"
+                        className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-8 py-5 text-2xl font-black text-[#0d1b3e] outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-blue-400 transition-all shadow-sm placeholder:text-slate-200"
                       />
                     </div>
                     <div className="w-full md:w-64 space-y-3">
-                      <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">Duration / Year</label>
+                      <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">Duration / Year</label>
                       <input 
                         type="number"
                         value={story.year}
                         placeholder="e.g. 2022"
                         onChange={(e) => updateStory(story.id, 'year', e.target.value)}
-                        className="w-full bg-orange-50/50 border border-orange-100 rounded-2xl px-6 py-5 text-sm font-black text-orange-600 uppercase tracking-widest outline-none focus:bg-white focus:border-orange-400 transition-all shadow-sm placeholder:text-orange-200 text-center"
+                        className="w-full bg-orange-50/50 border border-orange-100 rounded-2xl px-6 py-5 text-sm font-black text-orange-600 uppercase tracking-widest outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-orange-400 transition-all shadow-sm placeholder:text-orange-200 text-center"
                       />
                     </div>
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                     <div className="space-y-3">
-                      <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">Industry / Product</label>
+                      <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">Industry / Product</label>
                       <div className="flex items-center gap-4 bg-slate-50 border border-slate-100 rounded-2xl px-6 py-4 focus-within:bg-white focus-within:border-blue-400 transition-all shadow-sm">
                         <span className="material-symbols-outlined text-slate-400">category</span>
                         <input 
@@ -439,7 +439,7 @@ const AdminSuccessStories = () => {
                       </div>
                     </div>
                     <div className="space-y-3">
-                      <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">Regional Market</label>
+                      <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">Regional Market</label>
                       <div className="flex items-center gap-4 bg-slate-50 border border-slate-100 rounded-2xl px-6 py-4 focus-within:bg-white focus-within:border-blue-400 transition-all shadow-sm">
                         <span className="material-symbols-outlined text-blue-500">public</span>
                         <input 
@@ -447,7 +447,7 @@ const AdminSuccessStories = () => {
                           value={story.country}
                           placeholder="e.g. GERMANY"
                           onChange={(e) => updateStory(story.id, 'country', e.target.value)}
-                          className="flex-1 bg-transparent text-sm font-black text-[#1b365d] uppercase tracking-widest outline-none placeholder:text-slate-200"
+                          className="flex-1 bg-transparent text-sm font-black text-[#0d1b3e] uppercase tracking-widest outline-none placeholder:text-slate-200"
                         />
                       </div>
                     </div>
@@ -460,33 +460,33 @@ const AdminSuccessStories = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                   <div className="space-y-4">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 bg-slate-50 rounded-xl flex items-center justify-center text-[#1b365d]">
+                      <div className="w-10 h-10 bg-slate-50 rounded-xl flex items-center justify-center text-[#0d1b3e]">
                         <span className="material-symbols-outlined text-xl">warning</span>
                       </div>
-                      <h3 className="text-base font-black text-[#1b365d]">Challenge</h3>
+                      <h3 className="text-base font-black text-[#0d1b3e]">Challenge</h3>
                     </div>
                     <textarea 
                       value={story.challenge}
                       placeholder="Describe the initial technical roadblock or requirement..."
                       onChange={(e) => updateStory(story.id, 'challenge', e.target.value)}
                       rows="4"
-                      className="w-full bg-slate-50 border border-slate-100 rounded-3xl px-8 py-6 text-base font-semibold text-slate-600 outline-none focus:bg-white focus:border-blue-400 transition-all leading-relaxed shadow-sm resize-none"
+                      className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-8 py-6 text-base font-semibold text-slate-600 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-blue-400 transition-all leading-relaxed shadow-sm resize-none"
                     />
                   </div>
 
                   <div className="space-y-4">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 bg-slate-50 rounded-xl flex items-center justify-center text-[#1b365d]">
+                      <div className="w-10 h-10 bg-slate-50 rounded-xl flex items-center justify-center text-[#0d1b3e]">
                         <span className="material-symbols-outlined text-xl">lightbulb</span>
                       </div>
-                      <h3 className="text-base font-black text-[#1b365d]">Solution</h3>
+                      <h3 className="text-base font-black text-[#0d1b3e]">Solution</h3>
                     </div>
                     <textarea 
                       value={story.solution}
                       placeholder="Explain Nexturn's engineering approach and implementation..."
                       onChange={(e) => updateStory(story.id, 'solution', e.target.value)}
                       rows="4"
-                      className="w-full bg-slate-50 border border-slate-100 rounded-3xl px-8 py-6 text-base font-semibold text-slate-600 outline-none focus:bg-white focus:border-blue-400 transition-all leading-relaxed shadow-sm resize-none"
+                      className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-8 py-6 text-base font-semibold text-slate-600 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-blue-400 transition-all leading-relaxed shadow-sm resize-none"
                     />
                   </div>
                 </div>
@@ -495,10 +495,10 @@ const AdminSuccessStories = () => {
                 <div className="space-y-6">
                    <div className="flex items-center justify-between">
                      <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 bg-slate-50 rounded-xl flex items-center justify-center text-[#1b365d]">
+                        <div className="w-10 h-10 bg-slate-50 rounded-xl flex items-center justify-center text-[#0d1b3e]">
                           <span className="material-symbols-outlined text-xl">bar_chart</span>
                         </div>
-                        <h3 className="text-base font-black text-[#1b365d]">Measurable Results</h3>
+                        <h3 className="text-base font-black text-[#0d1b3e]">Measurable Results</h3>
                       </div>
                       <button 
                         onClick={() => addResult(story.id)}
@@ -534,7 +534,7 @@ const AdminSuccessStories = () => {
                 </div>
 
                 <div className="pt-2">
-                  <div className="bg-slate-50 border border-slate-100 rounded-3xl p-6 md:p-7 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-5">
+                  <div className="bg-slate-50 border border-slate-100 rounded-2xl p-6 md:p-7 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-5">
                     <div className="flex items-center gap-3">
                       <span
                         className={`w-2.5 h-2.5 rounded-full ${
@@ -545,7 +545,7 @@ const AdminSuccessStories = () => {
                         <p className="text-xs font-black text-slate-400 uppercase tracking-widest">
                           Status
                         </p>
-                        <p className="text-sm font-bold text-[#1b365d]">
+                        <p className="text-sm font-bold text-[#0d1b3e]">
                           {story.isDirty || story.isNew ? "Unsaved changes" : "Saved"}
                         </p>
                       </div>
@@ -564,7 +564,7 @@ const AdminSuccessStories = () => {
                         }
                         className={`flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-sm uppercase tracking-widest transition-all shadow-xl active:scale-95 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed
                           ${savingIds.has(story.id) ? "bg-slate-600 text-white shadow-slate-600/20" : ""}
-                          ${!savingIds.has(story.id) && (story.isDirty || story.isNew) ? "bg-[#1b365d] hover:bg-[#2c4c7c] text-white shadow-[#1b365d]/20" : ""}
+                          ${!savingIds.has(story.id) && (story.isDirty || story.isNew) ? "bg-[#0d1b3e] hover:bg-[#1d3470] text-white shadow-[#0d1b3e]/20" : ""}
                           ${!savingIds.has(story.id) && !(story.isDirty || story.isNew) ? "bg-green-50 text-green-700 border border-green-200 shadow-green-500/10" : ""}
                         `}
                       >
@@ -599,17 +599,17 @@ const AdminSuccessStories = () => {
           ))}
 
           {!isLoadingStories && stories.length === 0 && (
-            <div className="py-24 border-2 border-dashed border-slate-200 rounded-[3rem] flex flex-col items-center justify-center gap-6 text-center bg-white/50">
+            <div className="py-24 border-2 border-dashed border-slate-200 rounded-2xl flex flex-col items-center justify-center gap-6 text-center bg-white/50">
                <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center text-slate-300 shadow-xl border border-slate-100">
                   <span className="material-symbols-outlined text-4xl">travel_explore</span>
                </div>
                <div className="space-y-1">
-                  <h3 className="text-xl font-black text-[#1b365d]">No Success Stories</h3>
+                  <h3 className="text-xl font-black text-[#0d1b3e]">No Success Stories</h3>
                   <p className="text-sm font-medium text-slate-400 max-w-xs">Start documenting your global engineering victories.</p>
                </div>
                <button 
                 onClick={openCreateStoryModal}
-                className="mt-4 bg-blue-600 text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer"
+                className="mt-4 bg-blue-600 text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer"
                >
                  Create First Story
                </button>
@@ -618,7 +618,7 @@ const AdminSuccessStories = () => {
         </div>
 
         {/* Action Bar Footer */}
-        <div className="bg-white border border-slate-200 p-8 rounded-[2.5rem] shadow-sm flex items-center justify-center mt-12 mb-20">
+        <div className="bg-white border border-slate-200 p-8 rounded-2xl shadow-sm flex items-center justify-center mt-12 mb-20">
           <div className="w-full flex items-center justify-between px-4">
              <div className="hidden md:flex items-center gap-10">
                 <div className="flex flex-col">

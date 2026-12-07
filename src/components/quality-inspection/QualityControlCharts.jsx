@@ -41,7 +41,7 @@ const QualityControlCharts = () => {
 
   return (
     <section className="py-24 bg-white">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="ds-container">
         <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden p-8 md:p-12">
           {/* Header */}
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-6">
@@ -49,7 +49,7 @@ const QualityControlCharts = () => {
               Quality Control Charts
             </h2>
             <div className="flex p-1 rounded-xl gap-2">
-              <div className="px-6 py-2.5 rounded-lg text-sm font-bold bg-[#203657] text-white shadow-sm">
+              <div className="px-6 py-2.5 rounded-lg text-sm font-bold bg-[#0d1b3e] text-white shadow-sm">
                 SPC Chart
               </div>
             </div>
@@ -93,7 +93,7 @@ const QualityControlCharts = () => {
                               <p className="text-xs font-bold text-red-500">
                                 Lower Control Limit : <span className="font-medium">{lcl}</span>
                               </p>
-                              <p className="text-xs font-bold text-[#203657] pt-1 border-t border-slate-100 mt-1">
+                              <p className="text-xs font-bold text-[#0d1b3e] pt-1 border-t border-slate-100 mt-1">
                                 Actual Measurement : <span className="font-medium">{payload[0].value}</span>
                               </p>
                             </div>
@@ -113,9 +113,9 @@ const QualityControlCharts = () => {
                     name="Actual Measurement"
                     type="monotone"
                     dataKey="value"
-                    stroke="#203657"
+                    stroke="#0d1b3e"
                     strokeWidth={3}
-                    dot={{ fill: '#203657', r: 6, strokeWidth: 2, stroke: '#fff' }}
+                    dot={{ fill: '#0d1b3e', r: 6, strokeWidth: 2, stroke: '#fff' }}
                     activeDot={{ r: 8 }}
                   />
                   

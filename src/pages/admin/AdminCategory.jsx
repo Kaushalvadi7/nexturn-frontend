@@ -480,7 +480,7 @@ const AdminCategory = () => {
     const items = editingCategory?.[field] || [];
 
     return (
-      <div className="relative overflow-hidden bg-white/95 rounded-3xl md:rounded-[2.5rem] p-6 md:p-10 border border-slate-200 shadow-[0_20px_45px_-25px_rgba(15,23,42,0.25)] ring-1 ring-slate-100 space-y-8 transition-all">
+      <div className="relative overflow-hidden bg-white/95 rounded-2xl md:rounded-2xl p-6 md:p-10 border border-slate-200 shadow-[0_20px_45px_-25px_rgba(15,23,42,0.25)] ring-1 ring-slate-100 space-y-8 transition-all">
         <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-blue-500/50 via-sky-400/40 to-indigo-500/50"></div>
         <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-100 pb-5 gap-4">
           <h4 className="text-xs font-black text-black uppercase tracking-[0.2em]">
@@ -496,10 +496,10 @@ const AdminCategory = () => {
             {addLabel}
           </button>
         </div>
-        <div className="border border-slate-200 rounded-2xl md:rounded-[2rem] overflow-hidden shadow-sm overflow-x-auto">
+        <div className="border border-slate-200 rounded-2xl md:rounded-2xl overflow-hidden shadow-sm overflow-x-auto">
           <table className="w-full text-left border-collapse min-w-[520px]">
             <thead>
-              <tr className="bg-[#1b365d] text-white">
+              <tr className="bg-[#0d1b3e] text-white">
                 <th className="px-8 py-5 text-xs font-black uppercase tracking-widest">
                   Point
                 </th>
@@ -573,7 +573,7 @@ const AdminCategory = () => {
       />
       <AdminNavbar />
 
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-10">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-10">
         {!isEditing ? (
           <>
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-8 pb-4">
@@ -594,7 +594,7 @@ const AdminCategory = () => {
               </div>
               <button
                 onClick={handleAddNew}
-                className="w-full sm:w-auto bg-blue-600 text-white px-8 py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer flex items-center justify-center gap-2"
+                className="w-full sm:w-auto bg-blue-600 text-white px-8 py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer flex items-center justify-center gap-2"
               >
                 <span className="material-symbols-outlined text-sm">add</span>
                 Create New Category
@@ -626,10 +626,10 @@ const AdminCategory = () => {
               {categories.map((cat) => (
                 <div
                   key={cat.id}
-                  className="bg-white rounded-3xl md:rounded-[2.5rem] border border-slate-200 overflow-hidden flex flex-col hover:border-blue-300 transition-all group shadow-sm"
+                  className="bg-white rounded-2xl md:rounded-2xl border border-slate-200 overflow-hidden flex flex-col hover:border-blue-300 transition-all group shadow-sm"
                 >
                   <div className="p-6 md:p-8 flex flex-col sm:flex-row gap-6 md:gap-8">
-                    <div className="w-full sm:w-32 md:w-40 aspect-square sm:aspect-auto sm:h-32 md:h-40 bg-slate-100 rounded-2xl md:rounded-3xl overflow-hidden flex-shrink-0">
+                    <div className="w-full sm:w-32 md:w-40 aspect-square sm:aspect-auto sm:h-32 md:h-40 bg-slate-100 rounded-2xl md:rounded-2xl overflow-hidden flex-shrink-0">
                       <img
                         src={cat.image}
                         className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
@@ -737,7 +737,7 @@ const AdminCategory = () => {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
               {/* Left Column: Basic Info */}
               <div className="lg:col-span-12 space-y-10">
-                <div className="relative overflow-hidden bg-white/95 rounded-3xl md:rounded-[2.5rem] p-6 md:p-10 border border-slate-200 shadow-[0_20px_45px_-25px_rgba(15,23,42,0.35)] ring-1 ring-slate-100 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 transition-all">
+                <div className="relative overflow-hidden bg-white/95 rounded-2xl md:rounded-2xl p-6 md:p-10 border border-slate-200 shadow-[0_20px_45px_-25px_rgba(15,23,42,0.35)] ring-1 ring-slate-100 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 transition-all">
                   <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-blue-500/60 via-sky-400/40 to-indigo-500/60"></div>
                   <div className="md:col-span-4 space-y-6">
                     <label className="text-xs font-black text-black uppercase tracking-[0.2em] block pl-1">
@@ -745,7 +745,7 @@ const AdminCategory = () => {
                     </label>
                     <div
                       onClick={() => document.getElementById("cat-img").click()}
-                      className="aspect-square w-full sm:w-64 md:w-full mx-auto rounded-3xl md:rounded-[2rem] border-2 border-dashed border-blue-100 bg-blue-50/20 flex flex-col items-center justify-center text-center gap-4 cursor-pointer hover:bg-blue-50 transition-all overflow-hidden relative group"
+                      className="aspect-square w-full sm:w-64 md:w-full mx-auto rounded-2xl md:rounded-2xl border-2 border-dashed border-blue-100 bg-blue-50/20 flex flex-col items-center justify-center text-center gap-4 cursor-pointer hover:bg-blue-50 transition-all overflow-hidden relative group"
                     >
                       {editingCategory.image ? (
                         <img
@@ -802,7 +802,7 @@ const AdminCategory = () => {
                 </div>
 
                 {/* Applications Section - Commented out as requested
-                <div className="relative overflow-hidden bg-white/95 rounded-3xl md:rounded-[2.5rem] p-6 md:p-10 border border-slate-200 shadow-[0_20px_45px_-25px_rgba(15,23,42,0.25)] ring-1 ring-slate-100 space-y-8 transition-all">
+                <div className="relative overflow-hidden bg-white/95 rounded-2xl md:rounded-2xl p-6 md:p-10 border border-slate-200 shadow-[0_20px_45px_-25px_rgba(15,23,42,0.25)] ring-1 ring-slate-100 space-y-8 transition-all">
                   <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-blue-500/50 via-cyan-400/40 to-sky-500/50"></div>
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-100 pb-5 gap-4">
                     <h4 className="text-xs font-black text-black uppercase tracking-[0.2em]">
@@ -822,7 +822,7 @@ const AdminCategory = () => {
                     {editingCategory.applications.map((app, idx) => (
                       <div
                         key={idx}
-                        className="bg-slate-50 rounded-3xl p-6 space-y-4 relative border border-transparent hover:border-blue-100 transition-all group/app"
+                        className="bg-slate-50 rounded-2xl p-6 space-y-4 relative border border-transparent hover:border-blue-100 transition-all group/app"
                       >
                         <button
                           onClick={() => openApplicationDelete(idx)}
@@ -866,7 +866,7 @@ const AdminCategory = () => {
                 })}
 
                 {/* Materials Table Section - Commented out as requested
-                <div className="relative overflow-hidden bg-white/95 rounded-3xl md:rounded-[2.5rem] p-6 md:p-10 border border-slate-200 shadow-[0_20px_45px_-25px_rgba(15,23,42,0.25)] ring-1 ring-slate-100 space-y-8 transition-all">
+                <div className="relative overflow-hidden bg-white/95 rounded-2xl md:rounded-2xl p-6 md:p-10 border border-slate-200 shadow-[0_20px_45px_-25px_rgba(15,23,42,0.25)] ring-1 ring-slate-100 space-y-8 transition-all">
                   <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-emerald-500/50 via-teal-400/40 to-blue-500/50"></div>
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-100 pb-5 gap-4">
                     <h4 className="text-xs font-black text-black uppercase tracking-[0.2em]">
@@ -882,10 +882,10 @@ const AdminCategory = () => {
                       Add Material
                     </button>
                   </div>
-                  <div className="border border-slate-200 rounded-2xl md:rounded-[2rem] overflow-hidden shadow-sm overflow-x-auto">
+                  <div className="border border-slate-200 rounded-2xl md:rounded-2xl overflow-hidden shadow-sm overflow-x-auto">
                     <table className="w-full text-left border-collapse min-w-[600px]">
                       <thead>
-                        <tr className="bg-[#1b365d] text-white">
+                        <tr className="bg-[#0d1b3e] text-white">
                           <th className="px-8 py-5 text-xs font-black uppercase tracking-widest">
                             Material Grade
                           </th>
@@ -985,7 +985,7 @@ const AdminCategory = () => {
                     {linkedProducts.map((p) => (
                       <div
                         key={p.id}
-                        className="bg-white rounded-3xl md:rounded-[2.5rem] border border-slate-100 overflow-hidden flex flex-col group hover:shadow-2xl hover:shadow-blue-500/5 transition-all duration-500"
+                        className="bg-white rounded-2xl md:rounded-2xl border border-slate-100 overflow-hidden flex flex-col group hover:shadow-2xl hover:shadow-blue-500/5 transition-all duration-500"
                       >
                         {/* Card Image */}
                         <div className="aspect-[4/3] bg-slate-100 relative overflow-hidden">
@@ -1063,7 +1063,7 @@ const AdminCategory = () => {
                       </div>
                     ))}
                     {linkedProducts.length === 0 && (
-                      <div className="lg:col-span-3 py-20 bg-slate-50/50 border-2 border-dashed border-slate-100 rounded-[3rem] text-center">
+                      <div className="lg:col-span-3 py-20 bg-slate-50/50 border-2 border-dashed border-slate-100 rounded-2xl text-center">
                         <span className="material-symbols-outlined text-black/50 text-6xl mb-4 block">
                           inventory_2
                         </span>

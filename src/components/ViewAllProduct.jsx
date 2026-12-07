@@ -160,7 +160,7 @@ const ViewAllProduct = () => {
                     </span>
                   </div>
                 )}
-                <p className="text-[#1b365d] text-[13px] font-bold leading-relaxed pt-1 break-words whitespace-pre-wrap flex-1 min-w-0">
+                <p className="text-[#0d1b3e] text-[13px] font-bold leading-relaxed pt-1 break-words whitespace-pre-wrap flex-1 min-w-0">
                   {items[firstIndex]}
                 </p>
               </div>
@@ -174,7 +174,7 @@ const ViewAllProduct = () => {
                       </span>
                     </div>
                   )}
-                  <p className="text-[#1b365d] text-[13px] font-bold leading-relaxed pt-1 break-words whitespace-pre-wrap flex-1 min-w-0">
+                  <p className="text-[#0d1b3e] text-[13px] font-bold leading-relaxed pt-1 break-words whitespace-pre-wrap flex-1 min-w-0">
                     {items[secondIndex]}
                   </p>
                 </div>
@@ -199,7 +199,7 @@ const ViewAllProduct = () => {
           <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 items-start">
             <Link
               to="/products#available-materials"
-              className="w-fit flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 text-[#1b365d] rounded-xl font-bold text-sm hover:bg-slate-50 transition-all shadow-sm group cursor-pointer"
+              className="w-fit flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 text-[#0d1b3e] rounded-xl font-bold text-sm hover:bg-slate-50 transition-all shadow-sm group cursor-pointer"
             >
               <span className="material-symbols-outlined text-lg group-hover:-translate-x-1 transition-transform">
                 arrow_back
@@ -208,11 +208,11 @@ const ViewAllProduct = () => {
             </Link>
             <div className="h-10 w-[1px] bg-slate-200 hidden sm:block"></div>
             <div className="space-y-1">
-              <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-[#1b365d] tracking-tight">
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-[#0d1b3e] tracking-tight">
                 {category?.name || "Industrial Products"}
               </h2>
               <p className="text-[10px] sm:text-xs font-bold uppercase tracking-widest flex items-center gap-2 text-slate-500">
-                <span className="w-3 sm:w-4 h-[1.5px] sm:h-[2px] bg-[#e17000]"></span>
+                <span className="w-3 sm:w-4 h-[1.5px] sm:h-[2px] bg-[#ff6a1a]"></span>
                 Showing {filteredProducts.length} products
                 {category ? ` in ${category.name}` : ""}
               </p>
@@ -256,7 +256,7 @@ const ViewAllProduct = () => {
                 />
 
                 {/* <div className="absolute top-8 left-8 flex items-center gap-2 px-4 py-2 bg-black/40 backdrop-blur-md border border-white/20 rounded-lg">
-                  <div className="w-2 h-2 rounded-full bg-[#e17000]"></div>
+                  <div className="w-2 h-2 rounded-full bg-[#ff6a1a]"></div>
                   <span className="text-[10px] font-black text-white uppercase tracking-widest">
                     {category.name}
                   </span>
@@ -265,15 +265,15 @@ const ViewAllProduct = () => {
 
               <div className="lg:w-[55%] pt-5 pb-8 px-8 lg:pt-10 lg:pb-14 lg:px-14 flex flex-col min-w-0">
                 <div className="space-y-3 flex-1 min-w-0">
-                  <div className="flex items-center gap-2 text-[#e17000]">
-                    <div className="w-2 h-2 rounded-full bg-[#e17000]"></div>
+                  <div className="flex items-center gap-2 text-[#ff6a1a]">
+                    <div className="w-2 h-2 rounded-full bg-[#ff6a1a]"></div>
                     <span className="text-[10px] font-bold uppercase tracking-[0.2em]">
                       Custom Machined Export Grade
                     </span>
                   </div>
 
                   <div className="space-y-4">
-                    <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+                    <h1 className="ds-h2 mb-6">
                       {category.name}
                     </h1>
                     <p className="text-slate-500 text-[15px] leading-relaxed font-medium max-w-2xl break-words whitespace-pre-wrap">
@@ -287,7 +287,7 @@ const ViewAllProduct = () => {
                       <button
                         key={tab.id}
                         onClick={() => setActiveTab(tab.id)}
-                        className={`pb-4 text-[9px] md:text-[11px] font-black uppercase tracking-widest transition-all relative cursor-pointer ${activeTab === tab.id ? "text-[#e17000]" : "text-slate-400 hover:text-slate-600"}`}
+                        className={`pb-4 text-[9px] md:text-[11px] font-black uppercase tracking-widest transition-all relative cursor-pointer ${activeTab === tab.id ? "text-[#ff6a1a]" : "text-slate-400 hover:text-slate-600"}`}
                       >
                         {tab.label}
                       </button>
@@ -315,7 +315,7 @@ const ViewAllProduct = () => {
                                         check_circle
                                       </span>
                                     </div>
-                                    <p className="text-[#1b365d] text-[13px] font-bold leading-relaxed pt-1 break-words whitespace-pre-wrap flex-1 min-w-0">
+                                    <p className="text-[#0d1b3e] text-[13px] font-bold leading-relaxed pt-1 break-words whitespace-pre-wrap flex-1 min-w-0">
                                       {applications[firstIndex]}
                                     </p>
                                   </div>
@@ -327,7 +327,7 @@ const ViewAllProduct = () => {
                                           check_circle
                                         </span>
                                       </div>
-                                      <p className="text-[#1b365d] text-[13px] font-bold leading-relaxed pt-1 break-words whitespace-pre-wrap flex-1 min-w-0">
+                                      <p className="text-[#0d1b3e] text-[13px] font-bold leading-relaxed pt-1 break-words whitespace-pre-wrap flex-1 min-w-0">
                                         {applications[secondIndex]}
                                       </p>
                                     </div>
@@ -348,7 +348,7 @@ const ViewAllProduct = () => {
                       <div className="overflow-hidden rounded-xl border border-slate-100 shadow-sm">
                         <table className="w-full text-left border-collapse">
                           <thead>
-                            <tr className="bg-[#12243d]">
+                            <tr className="bg-[#0a1630]">
                               <th className="px-5 py-3 text-[10px] font-black text-white uppercase tracking-widest">
                                 Grade
                               </th>
@@ -370,7 +370,7 @@ const ViewAllProduct = () => {
                                     : "bg-slate-50/50 hover:bg-slate-100 border-b border-slate-50"
                                 }
                               >
-                                <td className="px-5 py-2 text-[11px] font-black text-[#1b365d]">
+                                <td className="px-5 py-2 text-[11px] font-black text-[#0d1b3e]">
                                   {grade.grade}
                                 </td>
                                 <td className="px-5 py-2 text-[11px] font-bold text-slate-500 italic">
@@ -412,7 +412,7 @@ const ViewAllProduct = () => {
                 <div className="pt-10 flex flex-col sm:flex-row items-center gap-8">
                   <Link
                     to="/contact-us#quote-form"
-                    className="w-full sm:w-auto flex items-center justify-between gap-12 pl-10 pr-6 py-5 bg-[#e17000] hover:bg-[#ff8c00] text-white rounded-xl transition-all shadow-xl shadow-[#e17000]/20 group cursor-pointer"
+                    className="w-full sm:w-auto flex items-center justify-between gap-12 pl-10 pr-6 py-5 bg-[#ff6a1a] hover:bg-[#ff8c00] text-white rounded-xl transition-all shadow-xl shadow-[#ff6a1a]/20 group cursor-pointer"
                   >
                     <span className="text-[11px] font-black uppercase tracking-[0.2em]">
                       Request Quote
@@ -457,14 +457,14 @@ const ViewAllProduct = () => {
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                     watermarkText="NEXTURN COMPONENTCRAFT"
                   />
-                  <div className="absolute top-4 right-4 bg-[#1b365d] text-white text-[10px] font-black px-3 py-1 rounded-md uppercase tracking-widest">
+                  <div className="absolute top-4 right-4 bg-[#0d1b3e] text-white text-[10px] font-black px-3 py-1 rounded-md uppercase tracking-widest">
                     {product.name}
                   </div>
                 </div>
 
                 <div className="p-8 space-y-6 flex-1 flex flex-col">
                   <div className="space-y-3">
-                    <h3 className="text-xl font-black text-[#1b365d] break-words">
+                    <h3 className="text-xl font-black text-[#0d1b3e] break-words">
                       {product.name}
                     </h3>
                     <p className="text-slate-500 text-sm leading-relaxed font-medium break-words whitespace-pre-wrap">
@@ -474,7 +474,7 @@ const ViewAllProduct = () => {
                   </div>
 
                   {/* <div className="space-y-4">
-                    <div className="flex items-center gap-2 text-[#1b365d]">
+                    <div className="flex items-center gap-2 text-[#0d1b3e]">
                       <span className="material-symbols-outlined text-lg">
                         science
                       </span>
@@ -490,7 +490,7 @@ const ViewAllProduct = () => {
                             <span className="text-[10px] text-slate-400 font-bold uppercase tracking-tighter">
                               {key}
                             </span>
-                            <p className="text-xs font-black text-[#1b365d] break-words">
+                            <p className="text-xs font-black text-[#0d1b3e] break-words">
                               {String(value)}
                             </p>
                           </div>
@@ -512,7 +512,7 @@ const ViewAllProduct = () => {
                           product.category_id ?? product.category?.id ?? null,
                         categoryName: product.category?.name ?? "",
                       }}
-                      className="w-full bg-[#1b365d] hover:bg-[#12243d] text-white py-3 rounded-xl font-black text-xs uppercase tracking-widest transition-all shadow-lg cursor-pointer flex items-center justify-center gap-2"
+                      className="w-full bg-[#0d1b3e] hover:bg-[#0a1630] text-white py-3 rounded-xl font-black text-xs uppercase tracking-widest transition-all shadow-lg cursor-pointer flex items-center justify-center gap-2"
                     >
                       <span className="material-symbols-outlined text-sm">
                         visibility

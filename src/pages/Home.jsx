@@ -5,6 +5,7 @@ import QualitySystem from '../components/home/QualitySystem';
 import ClientReviews from '../components/home/ClientReviews';
 import ExportExperience from '../components/home/ExportExperience';
 import RequestQuote from '../components/home/RequestQuote';
+import TrustMarquee from '../components/home/TrustMarquee';
 import ForSeo from "../components/ForSeo";
 
 const Home = () => {
@@ -24,6 +25,7 @@ const Home = () => {
         <div id="hero" className="scroll-mt-32">
           <HomeSection />
         </div>
+        <TrustMarquee />
         <div className="scroll-mt-32">
           <Capabilities />
         </div>

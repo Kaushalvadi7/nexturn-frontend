@@ -7,7 +7,7 @@ const AdminAboutUs = () => {
     <div className="min-h-screen bg-slate-50 flex flex-col font-['Inter',sans-serif]">
       <AdminNavbar />
 
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div className="space-y-4">
             <div className="flex items-center gap-2 text-black">
@@ -16,7 +16,7 @@ const AdminAboutUs = () => {
                 Nexturn CMS
               </span>
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+            <h1 className="ds-h2 mb-6">
               About Us Content Hub
             </h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
@@ -27,7 +27,7 @@ const AdminAboutUs = () => {
 
           <button
             onClick={() => console.log("Publishing all changes...")}
-            className="flex items-center gap-3 bg-[#1b365d] hover:bg-[#2c4c7c] text-white px-8 py-3.5 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-[#1b365d]/20 active:scale-95 cursor-pointer"
+            className="flex items-center gap-3 bg-[#0d1b3e] hover:bg-[#1d3470] text-white px-8 py-3.5 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-[#0d1b3e]/20 active:scale-95 cursor-pointer"
           >
             <span className="material-symbols-outlined text-xl">save</span>
             Publish Changes

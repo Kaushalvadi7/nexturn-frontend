@@ -215,7 +215,7 @@ const AdminInspectionEquipment = () => {
         onSelect={handleSelectIcon}
       />
       
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-12">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-12">
         {/* Header Section */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-4">
           <div className="space-y-4">
@@ -223,7 +223,7 @@ const AdminInspectionEquipment = () => {
                <span className="material-symbols-outlined text-base text-blue-600">biotech</span>
                QUALITY ASSURANCE
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Inspection Equipment Specifications</h1>
+            <h1 className="ds-h2 mb-6">Inspection Equipment Specifications</h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
               Manage the metrology assets and precision measurement tools used for quality verification and quality control.
             </p>
@@ -231,7 +231,7 @@ const AdminInspectionEquipment = () => {
           
           <button 
             onClick={handleAddEquipment}
-            className="flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer w-full md:w-auto"
+            className="flex items-center justify-center gap-3 bg-primary hover:bg-brand-blue text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer w-full md:w-auto"
           >
             <span className="material-symbols-outlined text-xl">add_box</span>
             Add New Equipment
@@ -251,13 +251,13 @@ const AdminInspectionEquipment = () => {
             </div>
           )}
           {inspectionEquipment.map((equip) => (
-            <div key={equip.id} className="relative group/card bg-white border border-slate-200 rounded-[2.5rem] p-8 md:p-10 space-y-8 hover:border-blue-200 hover:shadow-2xl hover:shadow-blue-500/5 transition-all duration-300">
+            <div key={equip.id} className="relative group/card bg-white border border-slate-200 rounded-2xl p-8 md:p-10 space-y-8 hover:border-blue-200 hover:shadow-2xl hover:shadow-blue-500/5 transition-all duration-300">
               <div className="flex items-start justify-between gap-6">
                 <div className="flex items-start gap-5 flex-1 min-w-0">
                 <button
                   type="button"
                   onClick={() => openIconPicker(equip.id)}
-                  className="relative w-16 h-16 bg-slate-50 border border-slate-100 rounded-2xl flex items-center justify-center text-[#1b365d] shrink-0 group-hover/card:bg-blue-600 group-hover/card:text-white transition-all duration-500 cursor-pointer group/icon shadow-sm hover:shadow-xl hover:shadow-blue-600/15"
+                  className="relative w-16 h-16 bg-slate-50 border border-slate-100 rounded-2xl flex items-center justify-center text-[#0d1b3e] shrink-0 group-hover/card:bg-blue-600 group-hover/card:text-white transition-all duration-500 cursor-pointer group/icon shadow-sm hover:shadow-xl hover:shadow-blue-600/15"
                   title="Select icon"
                 >
                   <span className="material-symbols-outlined text-3xl transition-transform group-hover/icon:scale-110">
@@ -269,17 +269,17 @@ const AdminInspectionEquipment = () => {
                 </button>
                 <div className="flex-1 space-y-4">
                   <div className="space-y-2">
-                    <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">Equipment Title</label>
+                    <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">Equipment Title</label>
                     <input 
                       type="text"
                       value={equip.title}
                       placeholder="e.g. Micrometer Set"
                       onChange={(e) => handleUpdateEquipment(equip.id, 'title', e.target.value)}
-                      className="w-full bg-white border-b-2 border-slate-100 px-1 py-1 text-base font-black text-[#1b365d] outline-none focus:border-blue-400 transition-all placeholder:text-slate-200"
+                      className="w-full bg-white border-b-2 border-slate-100 px-1 py-1 text-base font-black text-[#0d1b3e] outline-none focus:border-blue-400 transition-all placeholder:text-slate-200"
                     />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">Measurement Range</label>
+                    <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">Measurement Range</label>
                     <input 
                       type="text"
                       value={equip.range}
@@ -302,29 +302,29 @@ const AdminInspectionEquipment = () => {
 
               <div className="space-y-6">
                 <div className="space-y-2">
-                  <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">Accuracy / Tolerance</label>
+                  <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">Accuracy / Tolerance</label>
                   <input 
                     type="text"
                     value={equip.accuracy}
                     placeholder="e.g. Â±0.001mm"
                     onChange={(e) => handleUpdateEquipment(equip.id, 'accuracy', e.target.value)}
-                    className="w-full bg-slate-50 border border-slate-100 rounded-xl px-5 py-3 text-xs font-bold text-slate-700 outline-none focus:bg-white focus:border-blue-100 transition-all"
+                    className="w-full bg-slate-50 border border-slate-100 rounded-xl px-5 py-3 text-xs font-bold text-slate-700 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-blue-100 transition-all"
                   />
                 </div>
                 <div className="space-y-2">
-                  <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest block pl-1 opacity-70">Typical Applications</label>
+                  <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest block pl-1 opacity-70">Typical Applications</label>
                   <textarea 
                     value={equip.application}
                     placeholder="Comma-separated applications..."
                     onChange={(e) => handleUpdateEquipment(equip.id, 'application', e.target.value)}
                     rows="3"
-                    className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-xs font-semibold text-slate-600 outline-none focus:bg-white focus:border-blue-100 transition-all resize-none leading-relaxed"
+                    className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-xs font-semibold text-slate-600 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-blue-100 transition-all resize-none leading-relaxed"
                   />
                 </div>
               </div>
 
               <div className="pt-2">
-                <div className="bg-slate-50 border border-slate-100 rounded-3xl p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+                <div className="bg-slate-50 border border-slate-100 rounded-2xl p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
                     <span
                       className={`w-2 h-2 rounded-full ${
@@ -335,7 +335,7 @@ const AdminInspectionEquipment = () => {
                       <p className="text-xs font-black text-slate-400 uppercase tracking-widest">
                         Status
                       </p>
-                      <p className="text-sm font-bold text-[#1b365d]">
+                      <p className="text-sm font-bold text-[#0d1b3e]">
                         {equip.isDirty || equip.isNew ? "Unsaved changes" : "Saved"}
                       </p>
                     </div>
@@ -352,7 +352,7 @@ const AdminInspectionEquipment = () => {
                     }
                     className={`flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-black text-sm uppercase tracking-widest transition-all shadow-xl active:scale-95 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed
                       ${savingIds.has(equip.id) ? "bg-slate-600 text-white shadow-slate-600/20" : ""}
-                      ${!savingIds.has(equip.id) && (equip.isDirty || equip.isNew) ? "bg-[#1b365d] hover:bg-[#2c4c7c] text-white shadow-[#1b365d]/20" : ""}
+                      ${!savingIds.has(equip.id) && (equip.isDirty || equip.isNew) ? "bg-[#0d1b3e] hover:bg-[#1d3470] text-white shadow-[#0d1b3e]/20" : ""}
                       ${!savingIds.has(equip.id) && !(equip.isDirty || equip.isNew) ? "bg-green-50 text-green-700 border border-green-200 shadow-green-500/10" : ""}
                     `}
                   >
@@ -377,17 +377,17 @@ const AdminInspectionEquipment = () => {
           ))}
 
           {!isLoadingEquipment && inspectionEquipment.length === 0 && (
-            <div className="col-span-full py-24 border-2 border-dashed border-slate-200 rounded-[3rem] flex flex-col items-center justify-center gap-6 text-center bg-white/50">
+            <div className="col-span-full py-24 border-2 border-dashed border-slate-200 rounded-2xl flex flex-col items-center justify-center gap-6 text-center bg-white/50">
                <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center text-slate-300 shadow-xl border border-slate-100">
                   <span className="material-symbols-outlined text-4xl">straighten</span>
                </div>
                <div className="space-y-1">
-                  <h3 className="text-xl font-black text-[#1b365d]">No Equipment Defined</h3>
+                  <h3 className="text-xl font-black text-[#0d1b3e]">No Equipment Defined</h3>
                   <p className="text-sm font-medium text-slate-400 max-w-xs">Start by adding your metrology assets into the specifications system.</p>
                </div>
                <button 
                 onClick={handleAddEquipment}
-                className="mt-4 bg-blue-600 text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer"
+                className="mt-4 bg-blue-600 text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer"
                >
                  Add First Asset
                </button>
@@ -396,7 +396,7 @@ const AdminInspectionEquipment = () => {
         </div>
 
         {/* Action Bar */}
-        <div className="bg-white border border-slate-200 p-8 rounded-[2.5rem] shadow-sm flex items-center justify-center mt-12 mb-20">
+        <div className="bg-white border border-slate-200 p-8 rounded-2xl shadow-sm flex items-center justify-center mt-12 mb-20">
           <div className="w-full flex items-center justify-between px-4">
              <div className="hidden md:flex items-center gap-10">
                 <div className="flex flex-col">

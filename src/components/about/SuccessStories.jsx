@@ -126,7 +126,7 @@ const SuccessStories = () => {
 
   return (
     <section ref={sectionRef} className="pt-6 pb-12 bg-[#fafbfc] overflow-hidden font-['Source_Sans_3',sans-serif]">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="ds-container">
         
         {/* Header */}
         <div className="scroll-mt-24 reveal-on-scroll reveal-hidden text-center mb-8 lg:mb-10 max-w-7xl mx-auto ">
@@ -149,12 +149,12 @@ const SuccessStories = () => {
               style={{ transitionDelay: `${index * 100}ms` }}
             >
               <div className="w-12 h-12 bg-slate-50 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                <span className="material-symbols-outlined text-[#1b365d] text-2xl font-light">
+                <span className="material-symbols-outlined text-[#0d1b3e] text-2xl font-light">
                   {stat.icon}
                 </span>
               </div>
-              <h4 className="text-xl font-black text-[#1b365d] mb-1">{stat.name}</h4>
-              <p className="text-[#e17000] text-xs font-black uppercase tracking-widest">{stat.count}</p>
+              <h4 className="text-xl font-black text-[#0d1b3e] mb-1">{stat.name}</h4>
+              <p className="text-[#ff6a1a] text-xs font-black uppercase tracking-widest">{stat.count}</p>
             </div>
           ))}
         </div> */}
@@ -190,14 +190,14 @@ const SuccessStories = () => {
                       {study.title}
                     </h3>
                     <div className="flex flex-wrap gap-6 items-center">
-                      <p className="text-[#1b365d] font-bold text-sm">{study.category}</p>
+                      <p className="text-[#0d1b3e] font-bold text-sm">{study.category}</p>
                       <div className="flex items-center gap-2 text-cyan-700 font-black text-sm uppercase tracking-widest">
                         <span className="material-symbols-outlined text-sm">public</span>
                         {study.location}
                       </div>
                     </div>
                   </div>
-                  <div className="bg-[#e17000]/10 text-[#e17000] px-6 py-2 rounded-full text-xs font-black tracking-widest uppercase self-start md:self-center">
+                  <div className="bg-[#ff6a1a]/10 text-[#ff6a1a] px-6 py-2 rounded-full text-xs font-black tracking-widest uppercase self-start md:self-center">
                     {study.year}
                   </div>
                 </div>

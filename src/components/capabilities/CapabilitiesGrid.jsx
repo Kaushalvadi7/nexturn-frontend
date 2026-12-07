@@ -55,12 +55,12 @@ const CapabilitiesGrid = () => {
             className="bg-white p-8 md:p-10 rounded-[1.5rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group"
           >
             <div className="flex items-start gap-6">
-              <div className="w-12 h-12 bg-slate-50 rounded-xl flex items-center justify-center text-[#1b365d] group-hover:bg-[#1b365d] group-hover:text-white transition-colors duration-500">
+              <div className="w-12 h-12 bg-slate-50 rounded-xl flex items-center justify-center text-[#0d1b3e] group-hover:bg-[#0d1b3e] group-hover:text-white transition-colors duration-500">
                 <span className="material-symbols-outlined text-2xl">{cap.icon}</span>
               </div>
               <div className="space-y-6 flex-1">
                 <div className="space-y-2">
-                  <h3 className="text-xl font-black text-[#1b365d]">{cap.title}</h3>
+                  <h3 className="text-xl font-black text-[#0d1b3e]">{cap.title}</h3>
                   <p className="text-slate-400 text-xs font-medium leading-relaxed">
                     {cap.desc}
                   </p>
@@ -70,10 +70,10 @@ const CapabilitiesGrid = () => {
                   {cap.specs.map((spec, i) => (
                     <div key={i} className="flex items-center justify-between group/spec">
                       <div className="flex items-center gap-3">
-                        <div className="w-1 h-1 bg-[#e17000] rounded-full"></div>
+                        <div className="w-1 h-1 bg-[#ff6a1a] rounded-full"></div>
                         <span className="text-xs font-bold text-slate-500 uppercase tracking-widest">{spec.label}</span>
                       </div>
-                      <span className="text-xs font-black text-[#1b365d]">{spec.value}</span>
+                      <span className="text-xs font-black text-[#0d1b3e]">{spec.value}</span>
                     </div>
                   ))}
                 </div>

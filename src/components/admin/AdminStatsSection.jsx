@@ -32,7 +32,7 @@ const AdminStatsSection = () => {
               value={stats.years}
               onChange={(e) => setStats({...stats, years: e.target.value})}
               onWheel={(e) => e.target.blur()}
-              className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-4 pr-32 py-4 text-2xl font-black text-black outline-none group-hover:border-[#1b365d]/20 transition-all focus:border-[#1b365d] focus:bg-white"
+              className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-4 pr-32 py-4 text-2xl font-black text-black outline-none group-hover:border-[#0d1b3e]/20 transition-all focus:border-[#0d1b3e] focus:bg-white"
             />
             <span className="absolute right-12 top-1/2 -translate-y-1/2 text-black/50 font-bold select-none">Years</span>
           </div>
@@ -49,7 +49,7 @@ const AdminStatsSection = () => {
               value={stats.countries}
               onChange={(e) => setStats({...stats, countries: e.target.value})}
               onWheel={(e) => e.target.blur()}
-              className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-4 pr-32 py-4 text-2xl font-black text-black outline-none group-hover:border-[#1b365d]/20 transition-all focus:border-[#1b365d] focus:bg-white"
+              className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-4 pr-32 py-4 text-2xl font-black text-black outline-none group-hover:border-[#0d1b3e]/20 transition-all focus:border-[#0d1b3e] focus:bg-white"
             />
             <span className="absolute right-12 top-1/2 -translate-y-1/2 text-black/50 font-bold select-none">Nations</span>
           </div>
@@ -66,7 +66,7 @@ const AdminStatsSection = () => {
               type="text" 
               value={stats.volume}
               onChange={(e) => setStats({...stats, volume: e.target.value})}
-              className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-4 pr-32 py-4 text-2xl font-black text-black outline-none group-hover:border-[#1b365d]/20 transition-all focus:border-[#1b365d] focus:bg-white"
+              className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-4 pr-32 py-4 text-2xl font-black text-black outline-none group-hover:border-[#0d1b3e]/20 transition-all focus:border-[#0d1b3e] focus:bg-white"
             />
             <span className="absolute right-12 top-1/2 -translate-y-1/2 text-black/50 font-bold select-none">Units</span>
           </div>
@@ -74,7 +74,7 @@ const AdminStatsSection = () => {
 
           {/* <button 
             onClick={handleUpdate}
-            className="w-full bg-[#1b365d] text-white py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#2c4c7c] transition-all shadow-xl shadow-[#1b365d]/20 active:scale-[0.98] cursor-pointer mt-4"
+            className="w-full bg-[#0d1b3e] text-white py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#1d3470] transition-all shadow-xl shadow-[#0d1b3e]/20 active:scale-[0.98] cursor-pointer mt-4"
           >
             Update Stats
           </button> */}

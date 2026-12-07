@@ -138,7 +138,7 @@ const QuoteForm = () => {
       <div className="container mx-auto px-5 max-w-[1440px]">
         {/* Header */}
         <div className="text-center mb-2">
-          <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+          <h2 className="ds-h2 mb-6">
             Request a Quote
           </h2>
           

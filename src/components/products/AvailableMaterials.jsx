@@ -91,14 +91,14 @@ const AvailableMaterials = () => {
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                   watermarkText="NEXTURN COMPONENTCRAFT"
                 />
-                <div className="absolute top-4 right-4 bg-[#1b365d] text-white text-[10px] font-black px-3 py-1 rounded-md uppercase tracking-widest">
+                <div className="absolute top-4 right-4 bg-[#0d1b3e] text-white text-[10px] font-black px-3 py-1 rounded-md uppercase tracking-widest">
                   {category.name}
                 </div>
               </div>
 
               <div className="p-8 space-y-6 flex-1 flex flex-col min-w-0">
                 <div className="space-y-3">
-                  <h3 className="text-xl font-black text-[#1b365d] break-words">
+                  <h3 className="text-xl font-black text-[#0d1b3e] break-words">
                     {category.name}
                   </h3>
                   <p className="text-slate-500 text-sm leading-relaxed font-medium break-words whitespace-pre-wrap">
@@ -114,7 +114,7 @@ const AvailableMaterials = () => {
                     state={{
                       material: { id: category.id, name: category.name, image },
                     }}
-                    className="flex-1 bg-white border-2 border-[#1b365d] hover:bg-[#1b365d] hover:text-white text-[#1b365d] py-3 rounded-xl font-black text-xs uppercase tracking-widest transition-all cursor-pointer text-center"
+                    className="flex-1 bg-white border-2 border-[#0d1b3e] hover:bg-[#0d1b3e] hover:text-white text-[#0d1b3e] py-3 rounded-xl font-black text-xs uppercase tracking-widest transition-all cursor-pointer text-center"
                   >
                     Gallery
                   </Link>
@@ -125,7 +125,7 @@ const AvailableMaterials = () => {
                       categoryId: category.id,
                       categoryName: category.name,
                     }}
-                    className="flex-1 bg-[#e17000] hover:bg-[#ff8c00] text-white py-3 rounded-xl font-black text-xs uppercase tracking-widest transition-all shadow-lg shadow-[#e17000]/20 cursor-pointer text-center flex items-center justify-center"
+                    className="flex-1 bg-[#ff6a1a] hover:bg-[#ff8c00] text-white py-3 rounded-xl font-black text-xs uppercase tracking-widest transition-all shadow-lg shadow-[#ff6a1a]/20 cursor-pointer text-center flex items-center justify-center"
                   >
                     View All Product
                   </Link>
@@ -136,9 +136,9 @@ const AvailableMaterials = () => {
         })}
       </div>
 
-      {/* <div className="bg-gradient-to-r from-[#1b365d] via-[#12243d] to-[#1b365d] rounded-[2.5rem] p-12 md:p-16 text-center text-white relative overflow-hidden shadow-2xl">
+      {/* <div className="bg-gradient-to-r from-[#0d1b3e] via-[#0a1630] to-[#0d1b3e] rounded-[2.5rem] p-12 md:p-16 text-center text-white relative overflow-hidden shadow-2xl">
         <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl pointer-events-none"></div>
-        <div className="absolute bottom-0 left-0 w-48 h-48 bg-[#e17000]/10 rounded-full translate-y-1/2 -translate-x-1/2 blur-3xl pointer-events-none"></div>
+        <div className="absolute bottom-0 left-0 w-48 h-48 bg-[#ff6a1a]/10 rounded-full translate-y-1/2 -translate-x-1/2 blur-3xl pointer-events-none"></div>
 
         <div className="relative z-10 space-y-8 max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-black tracking-tight leading-tight">
@@ -150,11 +150,11 @@ const AvailableMaterials = () => {
             detailed technical specifications.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-4">
-            <button className="w-full sm:w-auto px-10 py-4 bg-[#e17000] text-white rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#ff8c00] transition-all hover:scale-105 shadow-lg shadow-[#e17000]/20 cursor-pointer flex items-center justify-center gap-3">
+            <button className="w-full sm:w-auto px-10 py-4 bg-[#ff6a1a] text-white rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#ff8c00] transition-all hover:scale-105 shadow-lg shadow-[#ff6a1a]/20 cursor-pointer flex items-center justify-center gap-3">
               <span className="material-symbols-outlined text-sm">chat</span>
               Contact Engineering Team
             </button>
-            <button className="w-full sm:w-auto px-10 py-4 bg-white text-[#1b365d] rounded-xl font-black text-xs uppercase tracking-widest hover:bg-slate-50 transition-all hover:scale-105 shadow-lg cursor-pointer flex items-center justify-center gap-3">
+            <button className="w-full sm:w-auto px-10 py-4 bg-white text-[#0d1b3e] rounded-xl font-black text-xs uppercase tracking-widest hover:bg-slate-50 transition-all hover:scale-105 shadow-lg cursor-pointer flex items-center justify-center gap-3">
               <span className="material-symbols-outlined text-sm">
                 visibility
               </span>

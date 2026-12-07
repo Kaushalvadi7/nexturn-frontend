@@ -117,9 +117,9 @@ const MaterialSpecializations = () => {
       ref={sectionRef}
       className="bg-slate-50 pt-0 pb-22 overflow-hidden"
     >
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="ds-container">
         <div className="scroll-mt-24 text-center mb-8 lg:mb-10 max-w-7xl mx-auto">
-          <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+          <h2 className="ds-h2 mb-6">
             Materials Specialization
           </h2>
           <p className="text-[18px] text-slate-600 leading-relaxed">
@@ -249,7 +249,7 @@ const MaterialSpecializations = () => {
         <div className="flex justify-center pb-12">
           <Link
             to="/products"
-            className="group flex items-center gap-3 bg-[#1b365d] text-white px-12 py-5 rounded-2xl font-black text-sm uppercase tracking-widest hover:bg-[#1b365d] transition-all shadow-2xl active:scale-95 cursor-pointer"
+            className="group flex items-center gap-3 bg-[#0d1b3e] text-white px-12 py-5 rounded-2xl font-black text-sm uppercase tracking-widest hover:bg-[#0d1b3e] transition-all shadow-2xl active:scale-95 cursor-pointer"
           >
             <span>Explore All Products</span>
             <span className="material-symbols-outlined text-xl transition-transform group-hover:translate-x-1">

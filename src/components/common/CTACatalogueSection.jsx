@@ -155,7 +155,7 @@ const CTACatalogueSection = () => {
               style={{
                 fontSize: "11px",
                 letterSpacing: "3px",
-                color: "#f5a623",
+                color: "#ff8a3d",
                 fontWeight: "600",
                 textTransform: "uppercase",
                 display: "inline-block",
@@ -257,7 +257,7 @@ const CTACatalogueSection = () => {
                     >
                       <motion.div 
                         className="w-10 h-10 rounded-full flex items-center justify-center mb-4 relative"
-                        style={{ background: "#f5a623" }}
+                        style={{ background: "#ff8a3d" }}
                         variants={{
                           hover: {
                             scale: 1.15,
@@ -268,7 +268,7 @@ const CTACatalogueSection = () => {
                       >
                         {/* Pulse ring heartbeat */}
                         <motion.div
-                          className="absolute inset-0 rounded-full border border-[#f5a623]"
+                          className="absolute inset-0 rounded-full border border-[#ff8a3d]"
                           animate={{
                             scale: [1, 1.4, 1],
                             opacity: [0.4, 0, 0.4],
@@ -294,7 +294,7 @@ const CTACatalogueSection = () => {
             <div className="flex flex-row gap-2 sm:gap-4 pt-1">
               <Link
                 to="/contact-us#quote-form"
-                className="flex-1 sm:flex-none flex items-center justify-center gap-1.5 sm:gap-2 bg-[#f5a623] hover:bg-orange-700 text-white px-3 py-3.5 sm:px-8 sm:py-4 rounded-lg font-semibold text-sm sm:text-lg shadow-xl shadow-orange-900/20 hover:shadow-orange-500/40 transition-all duration-300 transform hover:-translate-y-1 cursor-pointer"
+                className="flex-1 sm:flex-none flex items-center justify-center gap-1.5 sm:gap-2 bg-[#ff8a3d] hover:bg-orange-700 text-white px-3 py-3.5 sm:px-8 sm:py-4 rounded-lg font-semibold text-sm sm:text-lg shadow-xl shadow-orange-900/20 hover:shadow-orange-500/40 transition-all duration-300 transform hover:-translate-y-1 cursor-pointer"
               >
                 <span className="material-symbols-outlined text-xl sm:text-2xl">description</span>
                 <span className="whitespace-nowrap">Request Quote</span>
@@ -343,7 +343,7 @@ const CTACatalogueSection = () => {
                 style={{
                   fontSize: "11px",
                   letterSpacing: "3px",
-                  color: "#f5a623",
+                  color: "#ff8a3d",
                   fontWeight: "600",
                   textTransform: "uppercase",
                   display: "inline-block",
@@ -393,7 +393,7 @@ const CTACatalogueSection = () => {
                 className="group flex items-center gap-2 w-fit relative"
                 style={{
                   background: "transparent",
-                  color: "#f5a623",
+                  color: "#ff8a3d",
                   fontSize: "13px",
                   fontWeight: "700",
                   letterSpacing: "1.5px",
@@ -418,7 +418,7 @@ const CTACatalogueSection = () => {
                 </motion.span>
                 {/* Underline animation */}
                 <motion.div
-                  className="absolute bottom-0 left-0 h-[2px] bg-[#f5a623] w-full"
+                  className="absolute bottom-0 left-0 h-[2px] bg-[#ff8a3d] w-full"
                   style={{ transformOrigin: "left" }}
                   initial={{ scaleX: 0.6 }}
                   variants={{ hover: { scaleX: 1 } }}
@@ -428,7 +428,7 @@ const CTACatalogueSection = () => {
               
               {downloadNotice && (
                 <p className={`mt-4 text-[11px] font-bold uppercase tracking-widest ${
-                  downloadNoticeType === "error" ? "text-red-400" : "text-[#f5a623] animate-pulse"
+                  downloadNoticeType === "error" ? "text-red-400" : "text-[#ff8a3d] animate-pulse"
                 }`}>
                   {downloadNotice}
                 </p>
@@ -482,7 +482,7 @@ const CTACatalogueSection = () => {
           className="mt-8"
           style={{
             height: "3px",
-            background: "linear-gradient(to right, transparent, #f5a623 20%, #f5a623 80%, transparent)",
+            background: "linear-gradient(to right, transparent, #ff8a3d 20%, #ff8a3d 80%, transparent)",
             width: "60%",
             margin: "40px auto 0",
             transformOrigin: "center",

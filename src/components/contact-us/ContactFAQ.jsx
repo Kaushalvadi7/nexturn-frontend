@@ -37,7 +37,7 @@ import { useContactInfo } from '../common/contactInfo';
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+          <h2 className="ds-h2 mb-6">
             Frequently Asked Questions
           </h2>
           <p className="text-[18px] text-slate-600 leading-relaxed">

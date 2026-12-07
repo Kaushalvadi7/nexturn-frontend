@@ -281,7 +281,7 @@ const AdminHome = () => {
         onSelect={handleSelectIcon}
       />
       
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-12">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-12">
         {/* Header Section */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-4">
           <div className="space-y-4">
@@ -289,7 +289,7 @@ const AdminHome = () => {
                <span className="material-symbols-outlined text-base">home</span>
                HOME PAGE MANAGEMENT
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Main Hero & Key Metrics</h1>
+            <h1 className="ds-h2 mb-6">Main Hero & Key Metrics</h1>
           <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
               Control the first impression of your site by managing the hero slider images and the high-level performance statistics.
             </p>
@@ -297,7 +297,7 @@ const AdminHome = () => {
         </div>
 
         {/* Hero Images Slider Management */}
-        <div className="bg-white rounded-[2.5rem] border border-slate-200 p-8 md:p-12 shadow-sm space-y-10">
+        <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm space-y-10">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
             <div className="flex items-center gap-3">
               <span className="material-symbols-outlined text-black text-2xl md:text-3xl">gallery_thumbnail</span>
@@ -316,7 +316,7 @@ const AdminHome = () => {
               <button
                 type="button"
                 onClick={() => document.getElementById("hero-slider-upload")?.click()}
-                className="bg-blue-600 text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-blue-600/20 flex items-center gap-2 active:scale-95 cursor-pointer justify-center"
+                className="bg-blue-600 text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-primary/20 flex items-center gap-2 active:scale-95 cursor-pointer justify-center"
               >
                 <span className="material-symbols-outlined text-sm">add_photo_alternate</span>
                 Select Images (Max 7)
@@ -325,7 +325,7 @@ const AdminHome = () => {
                 type="button"
                 onClick={saveHeroImages}
                 disabled={isSavingHero || pendingHeroImages.length === 0}
-                className="bg-[#1b365d] text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#2c4c7c] transition-all shadow-xl shadow-[#1b365d]/20 flex items-center gap-2 active:scale-95 cursor-pointer justify-center disabled:opacity-50 disabled:cursor-not-allowed"
+                className="bg-[#0d1b3e] text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#1d3470] transition-all shadow-xl shadow-[#0d1b3e]/20 flex items-center gap-2 active:scale-95 cursor-pointer justify-center disabled:opacity-50 disabled:cursor-not-allowed"
                 title="Add selected images to current hero slider"
               >
                 <span className="material-symbols-outlined text-sm">{isSavingHero ? "sync" : "save"}</span>
@@ -347,7 +347,7 @@ const AdminHome = () => {
           )}
 
           {pendingHeroImages.length > 0 && (
-            <div className="bg-slate-50 border border-slate-100 rounded-3xl p-6 space-y-4">
+            <div className="bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-4">
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                 <div className="space-y-1">
                   <p className="text-xs font-black text-black uppercase tracking-widest">
@@ -371,7 +371,7 @@ const AdminHome = () => {
                 {pendingHeroImages.map((img, idx) => (
                   <div
                     key={img.id}
-                    className="relative group/img bg-white rounded-3xl border border-slate-100 overflow-hidden transition-all hover:shadow-xl hover:-translate-y-1"
+                    className="relative group/img bg-white rounded-2xl border border-slate-100 overflow-hidden transition-all hover:shadow-xl hover:-translate-y-1"
                   >
                     <button
                       type="button"
@@ -412,12 +412,12 @@ const AdminHome = () => {
               </div>
             )}
             {!isLoadingHero && heroImages.length === 0 && !heroError && (
-              <div className="md:col-span-2 lg:col-span-4 py-16 border-2 border-dashed border-slate-200 rounded-[2rem] flex flex-col items-center justify-center gap-4 text-center bg-slate-50/40">
+              <div className="md:col-span-2 lg:col-span-4 py-16 border-2 border-dashed border-slate-200 rounded-2xl flex flex-col items-center justify-center gap-4 text-center bg-slate-50/40">
                 <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center text-slate-300 shadow-md border border-slate-100">
                   <span className="material-symbols-outlined text-3xl">gallery_thumbnail</span>
                 </div>
                 <div className="space-y-1">
-                  <h4 className="text-lg font-black text-[#1b365d]">No Slider Images</h4>
+                  <h4 className="text-lg font-black text-[#0d1b3e]">No Slider Images</h4>
                   <p className="text-xs font-bold text-black/40">Select up to 7 images and save to publish.</p>
                 </div>
               </div>
@@ -426,7 +426,7 @@ const AdminHome = () => {
             {heroImages.map((img, idx) => (
               <div
                 key={img.id || img.public_url || `${idx}`}
-                className="relative group/img bg-slate-50 rounded-3xl border border-slate-100 overflow-hidden transition-all hover:shadow-xl hover:-translate-y-1"
+                className="relative group/img bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden transition-all hover:shadow-xl hover:-translate-y-1"
               >
                 <button
                   type="button"
@@ -461,7 +461,7 @@ const AdminHome = () => {
         </div>
 
         {/* Key Metrics Management */}
-        <div className="bg-white rounded-[2.5rem] border border-slate-200 p-8 md:p-12 shadow-sm space-y-10">
+        <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm space-y-10">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
             <div className="flex items-center gap-3">
               <span className="material-symbols-outlined text-black text-2xl md:text-3xl">query_stats</span>
@@ -500,7 +500,7 @@ const AdminHome = () => {
               </div>
             )}
             {stats.map((stat) => (
-              <div key={stat.id} className="relative group/stat bg-[#1b365d] rounded-3xl p-8 space-y-6 shadow-2xl shadow-slate-900/10 transition-all hover:-translate-y-2 border border-white/5">
+              <div key={stat.id} className="relative group/stat bg-[#0d1b3e] rounded-2xl p-8 space-y-6 shadow-2xl shadow-slate-900/10 transition-all hover:-translate-y-2 border border-white/5">
                 <button 
                   onClick={() => openDeleteModal(stat.id, 'stat', stat.label)}
                   className="absolute -top-3 -right-3 w-9 h-9 bg-white text-slate-400 hover:text-white hover:bg-red-500 rounded-full flex items-center justify-center shadow-lg transition-all opacity-100 lg:opacity-0 lg:group-hover/stat:opacity-100 cursor-pointer z-10"

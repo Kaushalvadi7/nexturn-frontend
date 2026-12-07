@@ -23,15 +23,15 @@ const ProductFeatures = () => {
         {features.map((feature, index) => (
           <div 
             key={index}
-            className="bg-white p-10 rounded-2xl flex items-center gap-8 shadow-sm border border-slate-100/50 hover:shadow-xl hover:border-[#1b365d]/20 transition-all duration-500 group"
+            className="bg-white p-10 rounded-2xl flex items-center gap-8 shadow-sm border border-slate-100/50 hover:shadow-xl hover:border-[#0d1b3e]/20 transition-all duration-500 group"
           >
-            <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:bg-[#1b365d]/5 transition-colors">
-              <span className="material-symbols-outlined text-[#1b365d] text-2xl font-light">
+            <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:bg-[#0d1b3e]/5 transition-colors">
+              <span className="material-symbols-outlined text-[#0d1b3e] text-2xl font-light">
                 {feature.icon}
               </span>
             </div>
             <div className="space-y-2">
-              <h3 className="text-lg font-black text-[#1b365d]">{feature.title}</h3>
+              <h3 className="text-lg font-black text-[#0d1b3e]">{feature.title}</h3>
               <p className="text-slate-500 text-xs font-medium leading-relaxed">
                 {feature.desc}
               </p>

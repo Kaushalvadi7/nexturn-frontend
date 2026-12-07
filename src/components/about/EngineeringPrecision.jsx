@@ -45,7 +45,7 @@ const EngineeringPrecision = () => {
         <div className="absolute bottom-[-10%] lg:bottom-[-20%] right-[10%] w-[40%] h-[40%] bg-orange-50 rounded-full blur-[100px]"></div>
       </div>
 
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="ds-container relative z-10">
         <div>
           <div className="flex flex-col items-center text-center">
             {/* Heritage Badge */}
@@ -56,13 +56,13 @@ const EngineeringPrecision = () => {
             {/* Main Heading */}
             <h2 className="reveal-on-scroll reveal-hidden text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-4 tracking-tight leading-[1.15]">
               Engineering Precision{" "}
-              <span className="text-[#e17000]">Since 2010</span>
+              <span className="text-[#ff6a1a]">Since 2010</span>
             </h2>
 
             {/* Decorative Divider */}
             <div className="reveal-on-scroll reveal-hidden flex items-center gap-4 mb-6">
               <div className="w-8 h-[2px] bg-slate-200"></div>
-              <div className="w-3 h-3 rounded-full border-2 border-[#e17000]"></div>
+              <div className="w-3 h-3 rounded-full border-2 border-[#ff6a1a]"></div>
               <div className="w-48 h-[2px] bg-gradient-to-r from-slate-200 to-transparent"></div>
             </div>
 
@@ -77,7 +77,7 @@ const EngineeringPrecision = () => {
                 expectations. What started as a small precision turning
                 operation has evolved into a trusted partner for procurement
                 professionals across{" "}
-                <span className="text-slate-900 font-extrabold border-b-4 border-[#e17000]/20 pb-0.5">
+                <span className="text-slate-900 font-extrabold border-b-4 border-[#ff6a1a]/20 pb-0.5">
                   Europe and North America.
                 </span>
               </p>
@@ -98,7 +98,7 @@ const EngineeringPrecision = () => {
                 in technology, unwavering commitment to quality, and deep
                 understanding of our clients' technical requirements. We don't
                 just manufacture components—we solve{" "}
-                <span className="text-[#e17000] font-bold">
+                <span className="text-[#ff6a1a] font-bold">
                   engineering challenges
                 </span>{" "}
                 with precision, reliability, and technical expertise.

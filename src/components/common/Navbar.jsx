@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import LanguageSelector from "./LanguageSelector";
 import { useContactInfo } from "./contactInfo";
@@ -9,6 +9,14 @@ const Navbar = () => {
   const location = useLocation();
   const navigate = useNavigate();
   const { hrefs } = useContactInfo();
+
+  // Escape closes the mobile menu; the menu also closes on route change
+  useEffect(() => {
+    if (!isMenuOpen) return;
+    const onKey = (e) => e.key === "Escape" && setIsMenuOpen(false);
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [isMenuOpen]);
 
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
@@ -103,8 +111,8 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 bg-white shadow-sm border-b border-slate-200 dark:border-slate-800">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+    <nav aria-label="Main navigation" className="fixed top-2 sm:top-3 inset-x-2 sm:inset-x-4 xl:inset-x-8 z-50 rounded-2xl bg-white/92 backdrop-blur-xl border border-white/70 shadow-[0_10px_40px_rgb(13_27_62/0.14)] ring-1 ring-slate-900/5">
+      <div className="px-3 sm:px-5 lg:px-6">
         <div className="flex justify-between items-center h-16">
           <Link
             to="/"
@@ -151,7 +159,7 @@ const Navbar = () => {
                   </Link>
 
                   {item.children && (
-                    <div className="absolute top-16 left-0 w-64 bg-white border border-slate-100 shadow-2xl rounded-2xl p-2 opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300 z-50">
+                    <div className="absolute top-full left-0 w-64 bg-white border border-slate-100 shadow-2xl rounded-2xl p-2 opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:translate-y-0 group-focus-within:pointer-events-auto transition-all duration-300 z-50">
                       <div className="space-y-1">
                         {item.children.map((child) => (
                           <Link
@@ -196,13 +204,16 @@ const Navbar = () => {
             </a>
             <Link
               to="/contact-us#quote-form"
-              className="hidden sm:block bg-accent hover:bg-orange-700 text-white px-3 xl:px-6 py-2 sm:py-2.5 rounded font-bold text-xs xl:text-sm shadow-lg hover:shadow-orange-500/30 transition-all duration-300 transform hover:-translate-y-0.5 cursor-pointer whitespace-nowrap"
+              className="btn btn-primary hidden sm:inline-flex !px-3 xl:!px-6 !text-xs xl:!text-sm"
             >
               Request Quote
             </Link>
             <button
               onClick={toggleMenu}
-              className="lg:hidden p-2 text-black cursor-pointer"
+              aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+              aria-expanded={isMenuOpen}
+              aria-controls="mobile-menu"
+              className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-primary hover:bg-slate-100 cursor-pointer"
             >
               <span className="material-symbols-outlined">
                 {isMenuOpen ? "close" : "menu"}
@@ -214,7 +225,7 @@ const Navbar = () => {
 
       {/* Mobile Menu Overlay */}
       {isMenuOpen && (
-        <div className="lg:hidden bg-white border-t border-slate-100 absolute w-full shadow-xl animate-fade-in-up [animation-duration:300ms]">
+        <div id="mobile-menu" className="lg:hidden bg-white border border-slate-100 absolute left-0 top-full mt-2 w-full rounded-2xl shadow-2xl max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain animate-fade-in-up [animation-duration:300ms]">
           <div className="px-4 pt-2 pb-6 space-y-1">
             {navItems.map((item) => {
               const isActive = isActiveLink(item.href);
@@ -236,7 +247,9 @@ const Navbar = () => {
                     {item.children && (
                       <button
                         onClick={() => toggleMobileSubmenu(item.name)}
-                        className="px-4 py-4 text-slate-400 hover:text-accent focus:outline-none transition-colors"
+                        aria-label={`${isSubmenuOpen ? "Collapse" : "Expand"} ${item.name} submenu`}
+                        aria-expanded={isSubmenuOpen}
+                        className="min-w-11 px-4 py-4 text-slate-400 hover:text-accent focus:outline-none transition-colors"
                       >
                         <span className={`material-symbols-outlined transition-transform duration-300 ${isSubmenuOpen ? 'rotate-180' : ''}`}>
                           expand_more

@@ -148,7 +148,7 @@ const AdminIconPicker = ({ isOpen, onClose, onSelect }) => {
   return (
     <div className="fixed inset-0 z-[130] flex items-center justify-center p-4">
       <div className="absolute inset-0 bg-black/60 backdrop-blur-sm shadow-2xl animate-in fade-in duration-300" onClick={onClose}></div>
-      <div className="relative bg-white rounded-[2.5rem] w-full max-w-2xl overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.3)] animate-in zoom-in-95 duration-300 ring-1 ring-black/5">
+      <div className="relative bg-white rounded-2xl w-full max-w-2xl overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.3)] animate-in zoom-in-95 duration-300 ring-1 ring-black/5">
         <div className="p-8 sm:p-10 space-y-8">
           {/* Header & Search */}
           <div className="flex flex-col gap-6">
@@ -172,7 +172,7 @@ const AdminIconPicker = ({ isOpen, onClose, onSelect }) => {
                 placeholder="Search over 400 icons..." 
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full bg-slate-50 border border-slate-100 rounded-2xl pl-12 pr-6 py-4 text-sm font-semibold outline-none focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/10 transition-all placeholder:text-slate-300"
+                className="w-full bg-slate-50 border border-slate-100 rounded-2xl pl-12 pr-6 py-4 text-sm font-semibold outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/10 transition-all placeholder:text-slate-300"
                 autoFocus
               />
             </div>

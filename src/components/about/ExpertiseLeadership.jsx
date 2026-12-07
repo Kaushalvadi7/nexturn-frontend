@@ -103,7 +103,7 @@ const ExpertiseLeadership = () => {
 
   return (
     <section ref={sectionRef} className="pt-8 pb-5 bg-white overflow-hidden font-['Source_Sans_3',sans-serif]">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="ds-container">
         
         {/* Leadership Header */}
         <div className=" scroll-mt-24 reveal-on-scroll reveal-hidden text-center mb-8 lg:mb-10 max-w-7xl mx-auto ">
@@ -138,7 +138,7 @@ const ExpertiseLeadership = () => {
           {leaders.map((leader, index) => (
             <div 
               key={leader.id || index}
-              className="reveal-on-scroll reveal-hidden flex flex-col bg-[#f4f6f8] rounded-[1.5rem] overflow-hidden hover:shadow-2xl hover:shadow-[#1b365d]/5 hover:border-[#1b365d] border border-transparent transition-all duration-500 group"
+              className="reveal-on-scroll reveal-hidden flex flex-col bg-[#f4f6f8] rounded-[1.5rem] overflow-hidden hover:shadow-2xl hover:shadow-[#0d1b3e]/5 hover:border-[#0d1b3e] border border-transparent transition-all duration-500 group"
               style={{ transitionDelay: `${index * 150}ms` }}
             >
               <div className="aspect-[4/3] overflow-hidden bg-slate-200">
@@ -157,8 +157,8 @@ const ExpertiseLeadership = () => {
               </div>
               <div className="px-6 py-3 space-y-2">
                 <div className="min-w-0">
-                  <h3 className="text-2xl font-black text-[#1b365d] mb-2 break-words">{leader.name}</h3>
-                  <p className="text-[#e17000] font-black text-sm uppercase tracking-wider break-words">{leader.role}</p>
+                  <h3 className="text-2xl font-black text-[#0d1b3e] mb-2 break-words">{leader.name}</h3>
+                  <p className="text-[#ff6a1a] font-black text-sm uppercase tracking-wider break-words">{leader.role}</p>
                 </div>
                 <div className="space-y-4 min-w-0 pt-2">
                   {leader.countryRepresentative && (
@@ -181,7 +181,7 @@ const ExpertiseLeadership = () => {
                   {leader.education && (
                     <div className="flex gap-4 items-start">
                       <div className="w-6 flex justify-center shrink-0">
-                        <span className="material-symbols-outlined text-[#1b365d] text-xl font-light">
+                        <span className="material-symbols-outlined text-[#0d1b3e] text-xl font-light">
                           engineering
                         </span>
                       </div>
@@ -193,7 +193,7 @@ const ExpertiseLeadership = () => {
                   {leader.experience && (
                     <div className="flex gap-4 items-start">
                       <div className="w-6 flex justify-center shrink-0">
-                        <span className="material-symbols-outlined text-[#1b365d] text-xl font-light">
+                        <span className="material-symbols-outlined text-[#0d1b3e] text-xl font-light">
                           work_history
                         </span>
                       </div>
@@ -210,7 +210,7 @@ const ExpertiseLeadership = () => {
 
         {/* Team Structure */}
         {/* <div className="text-center mb-16 reveal-on-scroll reveal-hidden">
-          <h3 className="text-3xl md:text-4xl font-black text-[#1b365d] tracking-tight">
+          <h3 className="text-3xl md:text-4xl font-black text-[#0d1b3e] tracking-tight">
             Our Team Structure
           </h3>
         </div>
@@ -219,16 +219,16 @@ const ExpertiseLeadership = () => {
           {teams.map((team, index) => (
             <div 
               key={index}
-              className="reveal-on-scroll reveal-hidden bg-[#f4f6f8] p-10 rounded-[1.5rem] flex flex-col items-center text-center hover:bg-white hover:shadow-xl hover:border-[#1b365d] border border-transparent transition-all duration-500 group"
+              className="reveal-on-scroll reveal-hidden bg-[#f4f6f8] p-10 rounded-[1.5rem] flex flex-col items-center text-center hover:bg-white hover:shadow-xl hover:border-[#0d1b3e] border border-transparent transition-all duration-500 group"
               style={{ transitionDelay: `${index * 100}ms` }}
             >
               <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center mb-8 border border-slate-100 group-hover:scale-110 transition-transform">
-                <span className="material-symbols-outlined text-[#1b365d] text-3xl font-light">
+                <span className="material-symbols-outlined text-[#0d1b3e] text-3xl font-light">
                   {team.icon}
                 </span>
               </div>
-              <h4 className="text-xl font-black text-[#1b365d] mb-2">{team.name}</h4>
-              <p className="text-[#e17000] font-black text-sm mb-4">{team.count}</p>
+              <h4 className="text-xl font-black text-[#0d1b3e] mb-2">{team.name}</h4>
+              <p className="text-[#ff6a1a] font-black text-sm mb-4">{team.count}</p>
               <p className="text-slate-400 text-xs md:text-sm font-medium leading-relaxed">
                 {team.description}
               </p>
@@ -268,7 +268,7 @@ const ExpertiseLeadership = () => {
                     workspace_premium
                   </span>
                 </div>
-                <p className="text-[#1b365d] font-bold text-sm md:text-base leading-tight">
+                <p className="text-[#0d1b3e] font-bold text-sm md:text-base leading-tight">
                   {cert.name || cert.title}
                 </p>
               </div>

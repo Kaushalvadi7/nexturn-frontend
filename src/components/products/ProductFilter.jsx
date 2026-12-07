@@ -16,13 +16,13 @@ const ProductFilter = () => {
       <div className="bg-white p-8 md:p-12 rounded-[2rem] border border-slate-100 shadow-sm space-y-10">
         {/* Filter Title */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div className="flex items-center gap-4 text-[#1b365d]">
+          <div className="flex items-center gap-4 text-[#0d1b3e]">
             <span className="material-symbols-outlined font-black">filter_list</span>
             <h2 className="text-xl font-black tracking-tight">Filter Materials</h2>
           </div>
           <button 
             onClick={handleClear}
-            className="flex items-center gap-2 text-[#1b365d] text-[10px] font-black uppercase tracking-widest hover:text-[#e17000] transition-colors cursor-pointer"
+            className="flex items-center gap-2 text-[#0d1b3e] text-[10px] font-black uppercase tracking-widest hover:text-[#ff6a1a] transition-colors cursor-pointer"
           >
             <span className="material-symbols-outlined text-lg">cancel</span>
             Clear Selection
@@ -31,11 +31,11 @@ const ProductFilter = () => {
 
         {/* Search */}
         <div className="space-y-3">
-          <label className="text-[11px] font-black text-[#1b365d]/70 uppercase tracking-widest pl-1">
+          <label className="text-[11px] font-black text-[#0d1b3e]/70 uppercase tracking-widest pl-1">
             Search Materials
           </label>
           <div className="relative group">
-            <span className="absolute left-6 top-1/2 -translate-y-1/2 material-symbols-outlined text-slate-400 group-focus-within:text-[#1b365d] transition-colors text-xl">
+            <span className="absolute left-6 top-1/2 -translate-y-1/2 material-symbols-outlined text-slate-400 group-focus-within:text-[#0d1b3e] transition-colors text-xl">
               search
             </span>
             <input 
@@ -43,7 +43,7 @@ const ProductFilter = () => {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search by material name or grade..."
-              className="w-full bg-[#fafbfc] border border-slate-100 rounded-xl py-3.5 pl-14 pr-8 text-slate-600 font-medium text-sm focus:outline-none focus:border-[#1b365d] focus:bg-white transition-all shadow-sm"
+              className="w-full bg-[#fafbfc] border border-slate-100 rounded-xl py-3.5 pl-14 pr-8 text-slate-600 font-medium text-sm focus:outline-none focus:border-[#0d1b3e] focus:bg-white transition-all shadow-sm"
             />
           </div>
         </div>
@@ -51,14 +51,14 @@ const ProductFilter = () => {
         {/* Selectors */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-2">
           <div className="space-y-3">
-            <label className="text-[11px] font-black text-[#1b365d]/70 uppercase tracking-widest pl-1">
+            <label className="text-[11px] font-black text-[#0d1b3e]/70 uppercase tracking-widest pl-1">
               Material Category
             </label>
             <div className="relative">
               <select 
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
-                className="w-full appearance-none bg-[#fafbfc] border border-slate-100 rounded-xl py-3.5 px-6 text-slate-600 font-bold text-sm focus:outline-none focus:border-[#1b365d] focus:bg-white transition-all cursor-pointer shadow-sm"
+                className="w-full appearance-none bg-[#fafbfc] border border-slate-100 rounded-xl py-3.5 px-6 text-slate-600 font-bold text-sm focus:outline-none focus:border-[#0d1b3e] focus:bg-white transition-all cursor-pointer shadow-sm"
               >
                 <option>All Categories</option>
                 <option>Free-Cutting Metal (2)</option>
@@ -73,14 +73,14 @@ const ProductFilter = () => {
             </div>
           </div>
           <div className="space-y-3">
-            <label className="text-[11px] font-black text-[#1b365d]/70 uppercase tracking-widest pl-1">
+            <label className="text-[11px] font-black text-[#0d1b3e]/70 uppercase tracking-widest pl-1">
               Application Type
             </label>
             <div className="relative">
               <select 
                 value={application}
                 onChange={(e) => setApplication(e.target.value)}
-                className="w-full appearance-none bg-[#fafbfc] border border-slate-100 rounded-xl py-3.5 px-6 text-slate-600 font-bold text-sm focus:outline-none focus:border-[#1b365d] focus:bg-white transition-all cursor-pointer shadow-sm"
+                className="w-full appearance-none bg-[#fafbfc] border border-slate-100 rounded-xl py-3.5 px-6 text-slate-600 font-bold text-sm focus:outline-none focus:border-[#0d1b3e] focus:bg-white transition-all cursor-pointer shadow-sm"
               >
                 <option>All Applications</option>
                 <option>Plumbing & Fittings (3)</option>

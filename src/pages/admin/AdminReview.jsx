@@ -173,7 +173,7 @@ const AdminReview = () => {
         message={`Are you sure you want to remove "${deleteStoryModal.title}"? This action cannot be undone.`}
       />
 
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-10">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-10">
         {/* Header Section */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-4">
@@ -183,7 +183,7 @@ const AdminReview = () => {
               </span>
               CLIENT SUCCESS
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+            <h1 className="ds-h2 mb-6">
               Client Review
             </h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
@@ -193,7 +193,7 @@ const AdminReview = () => {
           </div>
         </div>
         {/* Client Success Stories */}
-        <div className="bg-white rounded-[2.5rem] border border-slate-200 p-8 md:p-12 shadow-sm space-y-10">
+        <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm space-y-10">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
             <div className="flex items-center gap-3">
               <span className="material-symbols-outlined text-black text-2xl md:text-3xl">
@@ -231,7 +231,7 @@ const AdminReview = () => {
           {/* Stories List */}
           <div className="grid gap-6">
             {!isLoadingStories && stories.length === 0 && !storyError && (
-              <div className="text-xs font-bold text-slate-500 py-12 text-center bg-slate-50/50 rounded-3xl border border-dashed border-slate-200">
+              <div className="text-xs font-bold text-slate-500 py-12 text-center bg-slate-50/50 rounded-2xl border border-dashed border-slate-200">
                 No success stories yet. Bring some life to your platform!
               </div>
             )}
@@ -244,7 +244,7 @@ const AdminReview = () => {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.95 }}
                   transition={{ delay: index * 0.05 }}
-                  className="p-8 border border-slate-100 rounded-3xl bg-white shadow-sm hover:shadow-xl hover:border-accent/10 transition-all relative group flex flex-col md:flex-row gap-6 items-start overflow-hidden min-w-0 w-full"
+                  className="p-8 border border-slate-100 rounded-2xl bg-white shadow-sm hover:shadow-xl hover:border-accent/10 transition-all relative group flex flex-col md:flex-row gap-6 items-start overflow-hidden min-w-0 w-full"
                 >
                   {/* Decorative Quote Icon in background */}
                   <div className="absolute top-4 right-16 opacity-[0.03] pointer-events-none select-none">

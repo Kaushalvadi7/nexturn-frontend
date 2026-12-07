@@ -121,13 +121,13 @@ const Gallery = () => {
         }}
       />
       <div className="bg-[#fafbfc] min-h-screen pt-18 pb-20 font-['Source_Sans_3',sans-serif]">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="ds-container">
           {/* Header */}
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
             <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 items-start">
               <button
                 onClick={() => navigate(-1)}
-                className="w-fit flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 text-[#1b365d] rounded-xl font-bold text-sm hover:bg-slate-50 transition-all shadow-sm group cursor-pointer"
+                className="w-fit flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 text-[#0d1b3e] rounded-xl font-bold text-sm hover:bg-slate-50 transition-all shadow-sm group cursor-pointer"
               >
                 <span className="material-symbols-outlined text-lg group-hover:-translate-x-1 transition-transform">
                   arrow_back
@@ -136,11 +136,11 @@ const Gallery = () => {
               </button>
               <div className="h-10 w-[1px] bg-slate-200 hidden sm:block"></div>
               <div className="space-y-1">
-                <h1 className="text-xl sm:text-2xl md:text-3xl font-black text-[#1b365d] tracking-tight">
+                <h1 className="text-xl sm:text-2xl md:text-3xl font-black text-[#0d1b3e] tracking-tight">
                   {material.name}
                 </h1>
                 <p className="text-[10px] sm:text-xs font-bold uppercase tracking-widest flex items-center gap-2 text-slate-500">
-                  <span className="w-3 sm:w-4 h-[1.5px] sm:h-[2px] bg-[#e17000]"></span>
+                  <span className="w-3 sm:w-4 h-[1.5px] sm:h-[2px] bg-[#ff6a1a]"></span>
                   {isLoading
                     ? "Loading images..."
                     : `Showing ${galleryItems.length} images from ${filteredProducts.length} Category`}

@@ -1,4 +1,5 @@
 import React, { useMemo } from "react";
+import EscapeToClose from './EscapeToClose';
 
 const isValidStars = (value) => {
   if (value === "" || value === null || value === undefined) return true;
@@ -23,13 +24,14 @@ const AdminCreateReviewModal = ({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-[120] flex items-start sm:items-center justify-center p-4 sm:p-6">
+    <div role="dialog" aria-modal="true" className="fixed inset-0 z-[120] flex items-start sm:items-center justify-center p-4 sm:p-6">
+      <EscapeToClose onClose={onClose} />
       <div
         className="absolute inset-0 bg-black/60 backdrop-blur-sm animate-in fade-in duration-300"
         onClick={onClose}
       ></div>
 
-      <div className="relative bg-white rounded-[2.5rem] w-full max-w-3xl max-h-[90vh] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.35)] animate-in zoom-in-95 fade-in duration-300 ring-1 ring-black/5">
+      <div className="relative bg-white rounded-2xl w-full max-w-3xl max-h-[90vh] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.35)] animate-in zoom-in-95 fade-in duration-300 ring-1 ring-black/5">
         <div className="max-h-[90vh] overflow-y-auto p-6 sm:p-10 space-y-8 custom-scrollbar">
           <div className="flex items-start justify-between gap-6">
             <div className="space-y-2">
@@ -70,7 +72,7 @@ const AdminCreateReviewModal = ({
                 value={form.client_name}
                 onChange={(e) => onChange("client_name", e.target.value)}
                 placeholder="e.g. European Automotive Tier-1"
-                className={`w-full bg-slate-50 border rounded-2xl px-5 py-4 text-sm font-black text-black outline-none focus:bg-white focus:ring-4 transition-all ${
+                className={`w-full bg-slate-50 border rounded-2xl px-5 py-4 text-sm font-black text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:ring-4 transition-all ${
                   errors.client_name
                     ? "border-red-200 focus:border-red-300 focus:ring-red-500/10"
                     : "border-slate-100 focus:border-orange-200 focus:ring-orange-500/10"
@@ -90,7 +92,7 @@ const AdminCreateReviewModal = ({
                 value={form.client_position}
                 onChange={(e) => onChange("client_position", e.target.value)}
                 placeholder="e.g. Procurement Director"
-                className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-sm font-bold text-black outline-none focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/10 transition-all"
+                className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-sm font-bold text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/10 transition-all"
               />
             </div>
 
@@ -103,7 +105,7 @@ const AdminCreateReviewModal = ({
                 value={form.client_city}
                 onChange={(e) => onChange("client_city", e.target.value)}
                 placeholder="e.g. Germany"
-                className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-sm font-bold text-black outline-none focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/10 transition-all"
+                className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-sm font-bold text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/10 transition-all"
               />
             </div>
 
@@ -116,7 +118,7 @@ const AdminCreateReviewModal = ({
                 value={form.client_purchase}
                 onChange={(e) => onChange("client_purchase", e.target.value)}
                 placeholder="e.g. Automotive Components"
-                className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-sm font-bold text-black outline-none focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/10 transition-all"
+                className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-sm font-bold text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/10 transition-all"
               />
             </div>
 
@@ -129,7 +131,7 @@ const AdminCreateReviewModal = ({
                 onChange={(e) => onChange("description", e.target.value)}
                 placeholder="Short client story or feedback..."
                 rows={5}
-                className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-sm font-medium text-black outline-none focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/10 transition-all resize-none"
+                className="w-full bg-slate-50 border border-slate-100 rounded-2xl px-5 py-4 text-sm font-medium text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-orange-200 focus:ring-4 focus:ring-orange-500/10 transition-all resize-none"
               />
             </div>
 
@@ -143,7 +145,7 @@ const AdminCreateReviewModal = ({
                 max="5"
                 value={form.stars}
                 onChange={(e) => onChange("stars", e.target.value)}
-                className={`w-full bg-slate-50 border rounded-2xl px-5 py-4 text-sm font-bold text-black outline-none focus:bg-white focus:ring-4 transition-all ${
+                className={`w-full bg-slate-50 border rounded-2xl px-5 py-4 text-sm font-bold text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:ring-4 transition-all ${
                   errors.stars
                     ? "border-red-200 focus:border-red-300 focus:ring-red-500/10"
                     : "border-slate-100 focus:border-orange-200 focus:ring-orange-500/10"

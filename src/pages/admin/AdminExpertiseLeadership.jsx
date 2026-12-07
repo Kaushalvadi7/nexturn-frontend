@@ -288,7 +288,7 @@ const AdminExpertiseLeadership = () => {
         onSubmit={handleCreateLeader}
       />
 
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-12">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-12">
         {/* Header Section */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-4">
           <div className="space-y-4">
@@ -296,7 +296,7 @@ const AdminExpertiseLeadership = () => {
                <span className="material-symbols-outlined text-base text-blue-600">groups</span>
                TEAM MANAGEMENT
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Engineering Expertise & Leadership</h1>
+            <h1 className="ds-h2 mb-6">Engineering Expertise & Leadership</h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
               Manage the leadership profiles that showcase the technical expertise and experience driving Nexturn's excellence.
             </p>
@@ -304,7 +304,7 @@ const AdminExpertiseLeadership = () => {
           
           <button 
             onClick={openCreateModal}
-            className="flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer w-full md:w-auto"
+            className="flex items-center justify-center gap-3 bg-primary hover:bg-brand-blue text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer w-full md:w-auto"
           >
             <span className="material-symbols-outlined text-xl">person_add</span>
             Add New Profile
@@ -324,7 +324,7 @@ const AdminExpertiseLeadership = () => {
             </div>
           )}
           {leaders.map((leader) => (
-            <div key={leader.id} className="bg-white rounded-[2.5rem] border border-slate-200 overflow-hidden shadow-sm flex flex-col md:flex-row hover:border-blue-200 transition-all duration-300 group/card">
+            <div key={leader.id} className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col md:flex-row hover:border-blue-200 transition-all duration-300 group/card">
               {/* Image Section */}
               <div className="md:w-[40%] aspect-[4/5] relative bg-slate-100 overflow-hidden shrink-0">
                 {leader.imagePreview || leader.image ? (
@@ -368,17 +368,17 @@ const AdminExpertiseLeadership = () => {
                   {/* Name & Role */}
                   <div className="space-y-6">
                     <div className="space-y-2">
-                       <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest ml-1 opacity-70">FULL NAME</label>
+                       <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest ml-1 opacity-70">FULL NAME</label>
                        <input 
                         type="text" 
                         value={leader.name}
                         placeholder="EnterLeader Name"
                         onChange={(e) => updateLeader(leader.id, 'name', e.target.value)}
-                        className="w-full bg-white border-b-2 border-slate-100 px-1 py-2 text-xl font-black text-[#1b365d] outline-none focus:border-blue-400 transition-all placeholder:text-slate-200"
+                        className="w-full bg-white border-b-2 border-slate-100 px-1 py-2 text-xl font-black text-[#0d1b3e] outline-none focus:border-blue-400 transition-all placeholder:text-slate-200"
                        />
                     </div>
                     <div className="space-y-2">
-                       <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest ml-1 opacity-70">DESIGNATION / ROLE</label>
+                       <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest ml-1 opacity-70">DESIGNATION / ROLE</label>
                        <input
                         type="text"
                         value={leader.role}
@@ -388,7 +388,7 @@ const AdminExpertiseLeadership = () => {
                        />
                     </div>
                     <div className="space-y-2">
-                       <label className="text-xs font-black text-[#1b365d] uppercase tracking-widest ml-1 opacity-70">COUNTRY REPRESENTATIVE</label>
+                       <label className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest ml-1 opacity-70">COUNTRY REPRESENTATIVE</label>
                        <select
                         value={leader.countryRepresentative || ""}
                         onChange={(e) => updateLeader(leader.id, 'countryRepresentative', e.target.value)}
@@ -407,11 +407,11 @@ const AdminExpertiseLeadership = () => {
                   {/* Bio Details */}
                   <div className="space-y-6 pt-4">
                     <div className="flex gap-4 items-start group/field">
-                      <div className="w-10 h-10 bg-slate-50 border border-slate-100 rounded-xl flex items-center justify-center text-[#1b365d] shrink-0">
+                      <div className="w-10 h-10 bg-slate-50 border border-slate-100 rounded-xl flex items-center justify-center text-[#0d1b3e] shrink-0">
                          <span className="material-symbols-outlined text-xl font-light">school</span>
                       </div>
                       <div className="flex-1 space-y-2">
-                         <p className="text-xs font-black text-[#1b365d] uppercase tracking-widest opacity-80">Education & Expertise</p>
+                         <p className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest opacity-80">Education & Expertise</p>
                          <textarea 
                            value={leader.education}
                            placeholder="Mechanical Engineering, Export Management..."
@@ -423,11 +423,11 @@ const AdminExpertiseLeadership = () => {
                     </div>
 
                     <div className="flex gap-4 items-start group/field">
-                      <div className="w-10 h-10 bg-slate-50 border border-slate-100 rounded-xl flex items-center justify-center text-[#1b365d] shrink-0">
+                      <div className="w-10 h-10 bg-slate-50 border border-slate-100 rounded-xl flex items-center justify-center text-[#0d1b3e] shrink-0">
                          <span className="material-symbols-outlined text-xl font-light">history_edu</span>
                       </div>
                       <div className="flex-1 space-y-2">
-                         <p className="text-xs font-black text-[#1b365d] uppercase tracking-widest opacity-80">Professional Experience</p>
+                         <p className="text-xs font-black text-[#0d1b3e] uppercase tracking-widest opacity-80">Professional Experience</p>
                          <textarea 
                            value={leader.experience}
                            placeholder="20+ years in precision manufacturing..."
@@ -449,7 +449,7 @@ const AdminExpertiseLeadership = () => {
                       !String(leader.name || "").trim() ||
                       !String(leader.role || "").trim()
                     }
-                    className="flex items-center justify-center gap-3 bg-[#1b365d] hover:bg-[#2c4c7c] text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest transition-all shadow-xl shadow-[#1b365d]/20 active:scale-95 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="flex items-center justify-center gap-3 bg-[#0d1b3e] hover:bg-[#1d3470] text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest transition-all shadow-xl shadow-[#0d1b3e]/20 active:scale-95 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     <span className="material-symbols-outlined text-lg">save</span>
                     {savingIds.has(leader.id)
@@ -470,17 +470,17 @@ const AdminExpertiseLeadership = () => {
           ))}
 
           {!isLoadingLeaders && leaders.length === 0 && (
-            <div className="col-span-full py-24 border-2 border-dashed border-slate-200 rounded-[3rem] flex flex-col items-center justify-center gap-6 text-center bg-white/50">
+            <div className="col-span-full py-24 border-2 border-dashed border-slate-200 rounded-2xl flex flex-col items-center justify-center gap-6 text-center bg-white/50">
                <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center text-slate-300 shadow-xl border border-slate-100">
                   <span className="material-symbols-outlined text-4xl">person_off</span>
                </div>
                <div className="space-y-1">
-                  <h3 className="text-xl font-black text-[#1b365d]">No Leadership Profiles</h3>
+                  <h3 className="text-xl font-black text-[#0d1b3e]">No Leadership Profiles</h3>
                   <p className="text-sm font-medium text-slate-400 max-w-xs">Start by adding the first profile to showcase your team's expertise.</p>
                </div>
                <button 
                 onClick={openCreateModal}
-                className="mt-4 bg-blue-600 text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer"
+                className="mt-4 bg-blue-600 text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer"
                >
                  Create First Profile
                </button>

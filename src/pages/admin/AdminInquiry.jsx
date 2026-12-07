@@ -415,7 +415,7 @@ const AdminInquiry = () => {
     <div className="min-h-screen bg-slate-50 flex flex-col font-['Inter',sans-serif]">
       <AdminNavbar />
       
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-10">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-10">
         {/* Header Section */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-4">
@@ -423,7 +423,7 @@ const AdminInquiry = () => {
                <span className="material-symbols-outlined text-base">mail</span>
                INCOMING REQUESTS
             </div>
-            <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Client Inquiries Hub</h1>
+            <h1 className="ds-h2 mb-6">Client Inquiries Hub</h1>
             <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
               Review and manage technical specifications from potential global clients.
             </p>
@@ -433,7 +433,7 @@ const AdminInquiry = () => {
         {/* Analytics Card & Filter */}
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
            {/* Chart Section */}
-           <div className="lg:col-span-3 bg-white rounded-[2.5rem] border border-slate-200 p-8 shadow-sm space-y-6">
+           <div className="lg:col-span-3 bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-6">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                  <div className="space-y-1 w-full sm:w-auto">
                     <h3 className="text-xl font-black text-black leading-tight sm:leading-none">Inquiry Volume Trends</h3>
@@ -503,7 +503,7 @@ const AdminInquiry = () => {
 
            {/* Stats Summary Panel */}
            <div className="space-y-6">
-              <div className="bg-[#1b365d] rounded-[2.5rem] p-8 text-white shadow-xl shadow-[#1b365d]/20 relative overflow-hidden group">
+              <div className="bg-[#0d1b3e] rounded-2xl p-8 text-white shadow-xl shadow-[#0d1b3e]/20 relative overflow-hidden group">
                  <div className="relative z-10 space-y-1">
                     <p className="text-xs font-black text-blue-200/50 uppercase tracking-[0.2em]">Total Lifecycle</p>
                     <h4 className="text-4xl font-black">{inquiries.length}</h4>
@@ -514,7 +514,7 @@ const AdminInquiry = () => {
                  </div>
               </div>
 
-              <div className="bg-white rounded-[2.5rem] p-8 border border-slate-200 shadow-sm space-y-6">
+              <div className="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm space-y-6">
                  <div className="space-y-4">
                     <div className="flex items-center justify-between border-b border-slate-50 pb-4">
                        <span className="text-xs font-black text-black/50 uppercase">Today's Arrival</span>
@@ -540,7 +540,7 @@ const AdminInquiry = () => {
         </div>
 
         {/* Inquiry List Area */}
-        <div className="bg-white rounded-[2.5rem] border border-slate-200 overflow-hidden shadow-sm">
+        <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
           {loadError && (
             <div className="px-8 py-6 text-sm font-semibold text-red-600 bg-red-50 border-b border-red-100">
               {loadError}
@@ -618,7 +618,7 @@ const AdminInquiry = () => {
 
         {/* Detailed Modal (when an inquiry is selected) */}
         {selectedInquiry && (
-          <div className="fixed inset-0 bg-[#1b365d]/40 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-in fade-in duration-300">
+          <div className="fixed inset-0 bg-[#0d1b3e]/40 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-in fade-in duration-300">
              <div className="bg-white rounded-none w-full max-w-4xl max-h-[77vh] overflow-y-auto shadow-2xl relative p-8 md:p-12 space-y-10 animate-in zoom-in-95 duration-300">
                 <button 
                   onClick={() => setSelectedInquiry(null)}
@@ -688,7 +688,7 @@ const AdminInquiry = () => {
                    <div className="space-y-6">
                       <h4 className="text-xs font-black text-blue-500 uppercase tracking-[0.2em] border-b border-blue-50 pb-2">Technical Support</h4>
                       <div className="space-y-5">
-                         <div className="p-5 border border-slate-100 rounded-3xl bg-slate-50/50 space-y-4">
+                         <div className="p-5 border border-slate-100 rounded-2xl bg-slate-50/50 space-y-4">
                             <p className="text-xs font-black text-black/50 uppercase mb-3">Supporting Files</p>
                             <div className="flex items-center gap-3">
                                <div className="w-10 h-10 bg-white rounded-xl flex items-center justify-center text-black shadow-sm">
@@ -719,7 +719,7 @@ const AdminInquiry = () => {
                    </div>
                 </div>
 
-                <div className="bg-blue-50/30 p-8 rounded-[2rem] border border-blue-100/50 space-y-4">
+                <div className="bg-blue-50/30 p-8 rounded-2xl border border-blue-100/50 space-y-4">
                    <h4 className="text-xs font-black text-black/50 uppercase tracking-widest">Additional Requirements</h4>
                    <p className="text-sm font-medium text-slate-600 leading-relaxed italic">
                       "{selectedInquiry.details?.requirements || selectedInquiry.message || 'No additional requirements provided.'}"
@@ -727,7 +727,7 @@ const AdminInquiry = () => {
                 </div>
 
                 <div className="flex items-center gap-4 pt-4">
-                   {/* <button className="flex-1 bg-blue-600 text-white py-4 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 shadow-xl shadow-blue-600/20 transition-all active:scale-[0.98] cursor-pointer">
+                   {/* <button className="flex-1 bg-blue-600 text-white py-4 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 shadow-xl shadow-primary/20 transition-all active:scale-[0.98] cursor-pointer">
                       Mark as Proccessed
                    </button> */}
                    <button
@@ -744,7 +744,7 @@ const AdminInquiry = () => {
         {/* PDF Export Preview Modal */}
         {showExportModal && (
           <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-md z-[100] flex items-center justify-center pt-24 pb-6 px-4 animate-in fade-in duration-300">
-             <div className="bg-white rounded-[2.5rem] w-full max-w-6xl h-full overflow-hidden shadow-2xl relative flex flex-col animate-in zoom-in-95 duration-300">
+             <div className="bg-white rounded-2xl w-full max-w-6xl h-full overflow-hidden shadow-2xl relative flex flex-col animate-in zoom-in-95 duration-300">
                 {/* Modal Header */}
                 <div className="p-4 sm:p-6 border-b border-slate-100 flex flex-col md:flex-row md:items-center justify-between gap-4 shrink-0">
                    <div className="space-y-1">
@@ -807,7 +807,7 @@ const AdminInquiry = () => {
                             href={pdfUrl}
                             target="_blank"
                             rel="noreferrer"
-                            className="bg-blue-600 text-white px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 shadow-xl shadow-blue-600/20 transition-all flex items-center gap-2 active:scale-95"
+                            className="bg-blue-600 text-white px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 shadow-xl shadow-primary/20 transition-all flex items-center gap-2 active:scale-95"
                           >
                              <span className="material-symbols-outlined text-sm">open_in_new</span>
                              Open Full Preview

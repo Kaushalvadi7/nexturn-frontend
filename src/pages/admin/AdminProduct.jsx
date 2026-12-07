@@ -335,7 +335,7 @@ const AdminProduct = () => {
       />
       <AdminNavbar />
       
-      <main className="flex-1 max-w-[1440px] mx-auto w-full px-4 py-12 space-y-10">
+      <main className="flex-1 ds-container w-full py-8 sm:py-12 space-y-10">
         {!isEditing ? (
           <>
             {/* List View Header */}
@@ -345,14 +345,14 @@ const AdminProduct = () => {
                    <span className="material-symbols-outlined text-base">inventory_2</span>
                    PRODUCT
                 </div>
-                <h1 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Product Management</h1>
+                <h1 className="ds-h2 mb-6">Product Management</h1>
                 <p className="text-black font-medium max-w-2xl leading-relaxed text-sm">
                   Organize and showcase your high-precision manufacturing products with technical depth.
                 </p>
               </div>
               <button 
                 onClick={handleAddNew}
-                className="bg-blue-600 text-white px-8 py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer flex items-center gap-2"
+                className="bg-blue-600 text-white px-8 py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer flex items-center gap-2"
               >
                 <span className="material-symbols-outlined text-sm">add</span>
                 Add New Product
@@ -384,7 +384,7 @@ const AdminProduct = () => {
             {!loading && (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {products.map((prod) => (
-                <div key={prod.id} className="bg-white rounded-[2.5rem] border border-slate-200 overflow-hidden flex flex-col hover:border-blue-300 transition-all group shadow-sm">
+                <div key={prod.id} className="bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col hover:border-blue-300 transition-all group shadow-sm">
                   {/* Image Preview Container */}
                   <div className="aspect-[4/3] bg-slate-100 relative overflow-hidden">
                     {prod.images.length > 0 ? (
@@ -471,7 +471,7 @@ const AdminProduct = () => {
                   </select>
                   <button 
                     onClick={handleSave}
-                    className="bg-blue-600 text-white px-10 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-blue-600/20 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+                    className="bg-blue-600 text-white px-10 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-blue-700 transition-all shadow-xl shadow-primary/20 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
                     disabled={actionLoading}
                   >
                     {actionLoading ? "Saving..." : "Save Changes"}
@@ -503,7 +503,7 @@ const AdminProduct = () => {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                {/* Left: Core Info & Images */}
                <div className="lg:col-span-12 space-y-12">
-                  <div className="relative overflow-hidden bg-white/95 rounded-[2.5rem] p-10 md:p-12 border border-slate-200 shadow-[0_20px_45px_-25px_rgba(15,23,42,0.35)] ring-1 ring-slate-100 space-y-12">
+                  <div className="relative overflow-hidden bg-white/95 rounded-2xl p-10 md:p-12 border border-slate-200 shadow-[0_20px_45px_-25px_rgba(15,23,42,0.35)] ring-1 ring-slate-100 space-y-12">
                      <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-blue-500/60 via-sky-400/40 to-indigo-500/60"></div>
                      
                      <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
@@ -608,7 +608,7 @@ const AdminProduct = () => {
                                     placeholder="e.g. Endoscopic Tools"
                                     value={app}
                                     onChange={(e) => updateArrayItem('applications', idx, e.target.value)}
-                                    className="flex-1 bg-slate-50 border border-slate-50 rounded-xl px-4 py-3 text-xs font-bold text-black outline-none focus:bg-white focus:border-blue-200"
+                                    className="flex-1 bg-slate-50 border border-slate-50 rounded-xl px-4 py-3 text-xs font-bold text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-blue-200"
                                    />
                                    <button onClick={() => removeArrayItem('applications', idx)} className="text-slate-200 hover:text-red-400 cursor-pointer">
                                       <span className="material-symbols-outlined text-base">remove_circle</span>
@@ -629,7 +629,7 @@ const AdminProduct = () => {
                            </div>
                            
                            <div className="border border-slate-200 rounded-2xl overflow-hidden shadow-sm bg-white">
-                              <div className="hidden sm:flex bg-[#1b365d] px-8 py-4 items-center justify-between">
+                              <div className="hidden sm:flex bg-[#0d1b3e] px-8 py-4 items-center justify-between">
                                  <span className="text-xs font-black text-white uppercase tracking-widest">Parameter / Property</span>
                                  <span className="text-xs font-black text-white uppercase tracking-widest mr-12">Verified Value</span>
                               </div>
@@ -694,10 +694,10 @@ const AdminProduct = () => {
                                 Add Material
                               </button>
                            </div>
-                           <div className="border border-slate-200 rounded-2xl md:rounded-[2rem] overflow-hidden shadow-sm overflow-x-auto">
+                           <div className="border border-slate-200 rounded-2xl md:rounded-2xl overflow-hidden shadow-sm overflow-x-auto">
                               <table className="w-full text-left border-collapse min-w-[600px]">
                                 <thead>
-                                  <tr className="bg-[#1b365d] text-white">
+                                  <tr className="bg-[#0d1b3e] text-white">
                                     <th className="px-8 py-5 text-xs font-black uppercase tracking-widest">
                                       Material Grade
                                     </th>

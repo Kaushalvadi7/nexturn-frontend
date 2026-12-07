@@ -8,7 +8,7 @@ const InspectionHero = () => {
     <section className="relative pt-24 pb-24 lg:pt-24 home-hero-bg-premium text-white overflow-hidden">
       <div className="absolute inset-0 bg-black/10 mix-blend-overlay pointer-events-none"></div>
 
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="ds-container relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
           {/* Left Content */}
           <div className="space-y-10 animate-fade-in-up">

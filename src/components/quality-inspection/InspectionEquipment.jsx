@@ -203,7 +203,7 @@ const InspectionEquipment = () => {
       <div className="container mx-auto px-6 lg:px-[5%]">
         {/* Equipment Specifications Header */}
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+          <h2 className="ds-h2 mb-6">
             Inspection Equipment & Specifications
           </h2>
           <p className="text-[18px] text-slate-600 leading-relaxed">
@@ -251,13 +251,13 @@ const InspectionEquipment = () => {
                 {/* Manual Navigation Buttons - Positioned outside the cards */}
                 <button 
                   onClick={() => handleManualScroll('left')}
-                  className="absolute top-1/2 -translate-y-1/2 -left-4 md:-left-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#254a7c] transition-all pointer-events-auto cursor-pointer z-20"
+                  className="absolute top-1/2 -translate-y-1/2 -left-4 md:-left-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#1d3470] transition-all pointer-events-auto cursor-pointer z-20"
                 >
                   <span className="material-symbols-outlined font-bold">chevron_left</span>
                 </button>
                 <button 
                   onClick={() => handleManualScroll('right')}
-                  className="absolute top-1/2 -translate-y-1/2 -right-4 md:-right-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#254a7c] transition-all pointer-events-auto cursor-pointer z-20"
+                  className="absolute top-1/2 -translate-y-1/2 -right-4 md:-right-12 w-12 h-12 rounded-full bg-primary shadow-xl border border-primary flex items-center justify-center text-white hover:bg-[#1d3470] transition-all pointer-events-auto cursor-pointer z-20"
                 >
                   <span className="material-symbols-outlined font-bold">chevron_right</span>
                 </button>
@@ -290,7 +290,7 @@ const InspectionEquipment = () => {
 
         {/* Statistical Process Control */}
         <div className="text-center mb-14">
-          <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">Statistical Process Control</h2>
+          <h2 className="ds-h2 mb-6">Statistical Process Control</h2>
           <p className="text-[18px] text-slate-600 leading-relaxed">
             Data-driven quality monitoring with real-time process capability analysis and continuous improvement
             tracking.

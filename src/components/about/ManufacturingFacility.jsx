@@ -195,10 +195,10 @@ const ManufacturingFacility = () => {
                   </span>
                 </button>
 
-                <h2 className="text-2xl sm:text-3xl font-black text-[#1b365d] mb-4 tracking-tight leading-tight pr-10">
+                <h2 className="text-2xl sm:text-3xl font-black text-[#0d1b3e] mb-4 tracking-tight leading-tight pr-10">
                   {selectedFacility.title}
                 </h2>
-                <div className="w-16 h-1.5 bg-gradient-to-r from-[#e17000] to-orange-300 rounded-full"></div>
+                <div className="w-16 h-1.5 bg-gradient-to-r from-[#ff6a1a] to-orange-300 rounded-full"></div>
               </div>
 
               {/* Modal Body (Scrollable) */}
@@ -222,7 +222,7 @@ const ManufacturingFacility = () => {
               <div className="px-8 md:px-12 py-6 bg-slate-50/80 border-t border-slate-100 flex justify-end shrink-0 backdrop-blur-sm">
                 <button
                   onClick={() => setSelectedFacility(null)}
-                  className="px-8 py-3 bg-[#1b365d] text-white rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#e17000] transition-all shadow-lg active:scale-95"
+                  className="px-8 py-3 bg-[#0d1b3e] text-white rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#ff6a1a] transition-all shadow-lg active:scale-95"
                 >
                   Close Detail
                 </button>
@@ -252,7 +252,7 @@ const ManufacturingFacility = () => {
           document.body,
         )}
 
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="ds-container">
         {/* Header */}
         <div className="scroll-mt-24 reveal-on-scroll reveal-hidden text-center mb-8 lg:mb-10 max-w-7xl mx-auto ">
           <h2
@@ -276,16 +276,16 @@ const ManufacturingFacility = () => {
               className="reveal-on-scroll reveal-hidden bg-white px-4 py-8 sm:px-6 rounded-[2.5rem] flex flex-col items-center text-center border border-slate-900/5 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_40px_-12px_rgba(27,54,93,0.12)] hover:border-slate-900/10 hover:-translate-y-2 transition-all duration-500 group"
               style={{ transitionDelay: `${index * 100}ms` }}
             >
-              <div className="w-16 h-16 bg-slate-50 rounded-3xl flex items-center justify-center border border-slate-50 mb-6 group-hover:bg-[#1b365d] group-hover:border-[#1b365d] transition-all duration-500 shadow-inner">
-                <span className="material-symbols-outlined text-[#1b365d] group-hover:text-white text-3xl font-light transition-colors duration-500">
+              <div className="w-16 h-16 bg-slate-50 rounded-3xl flex items-center justify-center border border-slate-50 mb-6 group-hover:bg-[#0d1b3e] group-hover:border-[#0d1b3e] transition-all duration-500 shadow-inner">
+                <span className="material-symbols-outlined text-[#0d1b3e] group-hover:text-white text-3xl font-light transition-colors duration-500">
                   {stat.icon}
                 </span>
               </div>
               <div className="flex flex-col items-center gap-2">
-                <h4 className="text-lg md:text-xl font-black text-[#1b365d] leading-tight tracking-tight whitespace-nowrap">
+                <h4 className="text-lg md:text-xl font-black text-[#0d1b3e] leading-tight tracking-tight whitespace-nowrap">
                   {stat.value}
                 </h4>
-                <div className="w-8 h-1 bg-[#e17000]/20 rounded-full group-hover:w-12 group-hover:bg-[#e17000] transition-all duration-500"></div>
+                <div className="w-8 h-1 bg-[#ff6a1a]/20 rounded-full group-hover:w-12 group-hover:bg-[#ff6a1a] transition-all duration-500"></div>
                 <p className="text-slate-400 text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] mt-1">
                   {stat.label}
                 </p>
@@ -333,7 +333,7 @@ const ManufacturingFacility = () => {
           {items.map((item, index) => (
             <div
               key={item.id || item.title}
-              className="reveal-on-scroll reveal-hidden group bg-white border border-slate-100 rounded-[2.5rem] overflow-hidden hover:shadow-2xl hover:shadow-[#1b365d]/10 hover:border-[#1b365d] transition-all duration-700 flex flex-col shadow-sm"
+              className="reveal-on-scroll reveal-hidden group bg-white border border-slate-100 rounded-[2.5rem] overflow-hidden hover:shadow-2xl hover:shadow-[#0d1b3e]/10 hover:border-[#0d1b3e] transition-all duration-700 flex flex-col shadow-sm"
               style={{ transitionDelay: `${index * 150}ms` }}
             >
               <div className="relative aspect-[4/3] overflow-hidden">
@@ -343,12 +343,12 @@ const ManufacturingFacility = () => {
                   className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                   watermarkText="NEXTURN COMPONENTCRAFT"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#1b365d]/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0d1b3e]/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
               </div>
 
               <div className="p-8 md:p-10 flex-grow flex flex-col min-w-0">
                 <div className="flex items-start justify-between gap-4 mb-4">
-                  <h3 className="text-2xl font-black text-[#1b365d] tracking-tight group-hover:text-[#e17000] transition-colors duration-300 break-words">
+                  <h3 className="text-2xl font-black text-[#0d1b3e] tracking-tight group-hover:text-[#ff6a1a] transition-colors duration-300 break-words">
                     {item.title}
                   </h3>
                 </div>
@@ -365,10 +365,10 @@ const ManufacturingFacility = () => {
                     onClick={() => setSelectedFacility(item)}
                     className="mt-auto flex items-center gap-2 group/btn cursor-pointer w-fit"
                   >
-                    <span className="text-[10px] font-black text-[#1b365d] uppercase tracking-widest group-hover/btn:text-[#e17000] transition-colors">
+                    <span className="text-[10px] font-black text-[#0d1b3e] uppercase tracking-widest group-hover/btn:text-[#ff6a1a] transition-colors">
                       See Full Description
                     </span>
-                    <span className="material-symbols-outlined text-sm text-[#e17000] group-hover/btn:translate-x-1 transition-transform">
+                    <span className="material-symbols-outlined text-sm text-[#ff6a1a] group-hover/btn:translate-x-1 transition-transform">
                       arrow_right_alt
                     </span>
                   </button>
@@ -427,7 +427,7 @@ const ManufacturingFacility = () => {
                     check
                   </span>
                 </div>
-                <p className="text-[#1b365d] font-bold text-xs md:text-sm whitespace-nowrap">
+                <p className="text-[#0d1b3e] font-bold text-xs md:text-sm whitespace-nowrap">
                   {standard}
                 </p>
               </div>

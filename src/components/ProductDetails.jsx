@@ -63,7 +63,7 @@ const ProductDetails = () => {
       <div className="bg-[#fafbfc] min-h-screen pt-20 md:pt-32 pb-20 font-['Source_Sans_3',sans-serif]">
         <section className="px-4 sm:px-6 lg:px-8 max-w-[960px] mx-auto">
           <div className="bg-white rounded-[2rem] border border-slate-100 shadow-sm p-8 md:p-12 text-center space-y-4">
-            <h1 className="text-2xl md:text-3xl font-black text-[#1E3A5F]">
+            <h1 className="text-2xl md:text-3xl font-black text-[#16295a]">
               Product not available
             </h1>
             <p className="text-slate-500 text-sm md:text-base font-medium">
@@ -73,7 +73,7 @@ const ProductDetails = () => {
             <div className="pt-2">
               <Link
                 to="/product-list"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-[#1E3A5F] text-white rounded-xl font-black text-xs uppercase tracking-widest"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#16295a] text-white rounded-xl font-black text-xs uppercase tracking-widest"
               >
                 Back to Products
               </Link>
@@ -90,7 +90,7 @@ const ProductDetails = () => {
         <nav className="flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-4 overflow-x-auto whitespace-nowrap scrollbar-hide">
           <Link
             to="/"
-            className="hover:text-[#1E3A5F] transition-colors flex-shrink-0"
+            className="hover:text-[#16295a] transition-colors flex-shrink-0"
           >
             Home
           </Link>
@@ -100,14 +100,14 @@ const ProductDetails = () => {
           <Link
             to="/product-list"
             state={productListState}
-            className="hover:text-[#1E3A5F] transition-colors flex-shrink-0"
+            className="hover:text-[#16295a] transition-colors flex-shrink-0"
           >
             Products
           </Link>
           <span className="material-symbols-outlined text-[10px] flex-shrink-0">
             chevron_right
           </span>
-          <span className="text-[#1E3A5F] flex-shrink-0">{product.name}</span>
+          <span className="text-[#16295a] flex-shrink-0">{product.name}</span>
         </nav>
 
         <div className="space-y-8">
@@ -127,7 +127,7 @@ const ProductDetails = () => {
 
             <div className="flex shrink-0 lg:ml-8">
               {product.category?.name && (
-                <span className="text-[#e17000] text-[9px] md:text-[10px] font-black uppercase tracking-[0.2em] bg-[#e17000]/5 px-3 py-1.5 rounded-lg border border-[#e17000]/10">
+                <span className="text-[#ff6a1a] text-[9px] md:text-[10px] font-black uppercase tracking-[0.2em] bg-[#ff6a1a]/5 px-3 py-1.5 rounded-lg border border-[#ff6a1a]/10">
                   Category : {product.category.name}
                 </span>
               )}
@@ -136,7 +136,7 @@ const ProductDetails = () => {
 
           {/* Image Grid Section */}
           <div className="space-y-6">
-            <h2 className="text-[10px] font-black uppercase tracking-[0.3em] text-[#e17000] border-b border-slate-100 pb-4">
+            <h2 className="text-[10px] font-black uppercase tracking-[0.3em] text-[#ff6a1a] border-b border-slate-100 pb-4">
               Product Showcase
             </h2>
 
@@ -179,7 +179,7 @@ const ProductDetails = () => {
           <div className="flex flex-col sm:flex-row gap-4 pt-12 border-t border-slate-100">
             <Link
               to="/contact-us#quote-form"
-              className="px-10 py-5 bg-[#1E3A5F] text-white rounded-2xl font-black text-sm uppercase tracking-widest hover:bg-[#12243d] transition-all shadow-xl shadow-[#1E3A5F]/20 flex items-center justify-center gap-4 group"
+              className="px-10 py-5 bg-[#16295a] text-white rounded-2xl font-black text-sm uppercase tracking-widest hover:bg-[#0a1630] transition-all shadow-xl shadow-[#16295a]/20 flex items-center justify-center gap-4 group"
             >
               <span className="material-symbols-outlined text-xl group-hover:rotate-12 transition-transform">
                 send
@@ -189,7 +189,7 @@ const ProductDetails = () => {
             <Link
               to="/product-list"
               state={productListState}
-              className="px-10 py-5 bg-white text-[#1E3A5F] border border-slate-200 rounded-2xl font-black text-sm uppercase tracking-widest hover:bg-slate-50 transition-all flex items-center justify-center gap-4"
+              className="px-10 py-5 bg-white text-[#16295a] border border-slate-200 rounded-2xl font-black text-sm uppercase tracking-widest hover:bg-slate-50 transition-all flex items-center justify-center gap-4"
             >
               View More Products
             </Link>

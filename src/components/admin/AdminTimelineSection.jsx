@@ -149,7 +149,7 @@ const AdminTimelineSection = () => {
                     onChange={(date) => handleUpdateMilestone(index, 'year', date.getFullYear().toString())}
                     showYearPicker
                     dateFormat="yyyy"
-                    className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-sm font-black text-black outline-none focus:border-[#1b365d]"
+                    className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-sm font-black text-black outline-none focus:border-[#0d1b3e]"
                   />
                 </div>
                 <div className="flex-1">
@@ -158,7 +158,7 @@ const AdminTimelineSection = () => {
                     placeholder="Milestone Title"
                     value={milestone.title}
                     onChange={(e) => handleUpdateMilestone(index, 'title', e.target.value)}
-                    className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-sm font-black text-black outline-none focus:border-[#1b365d]"
+                    className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-sm font-black text-black outline-none focus:border-[#0d1b3e]"
                   />
                 </div>
               </div>
@@ -167,7 +167,7 @@ const AdminTimelineSection = () => {
                 value={milestone.description}
                 placeholder="Describe this milestone..."
                 onChange={(e) => handleUpdateMilestone(index, 'description', e.target.value)}
-                className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-xs font-medium text-slate-600 outline-none focus:border-[#1b365d] min-h-[80px] resize-none leading-relaxed"
+                className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-xs font-medium text-slate-600 outline-none focus:border-[#0d1b3e] min-h-[80px] resize-none leading-relaxed"
               />
             </div>
           </div>
@@ -177,7 +177,7 @@ const AdminTimelineSection = () => {
           <button 
             onClick={handleSaveTimeline}
             disabled={isSaving || !canSave}
-            className="w-full bg-[#1b365d] text-white py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#2c4c7c] transition-all shadow-xl shadow-[#1b365d]/20 active:scale-[0.98] cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+            className="w-full bg-[#0d1b3e] text-white py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#1d3470] transition-all shadow-xl shadow-[#0d1b3e]/20 active:scale-[0.98] cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
           >
             {isSaving ? "Saving..." : "Save Timeline"}
           </button>
@@ -235,12 +235,12 @@ const AdminTimelineSection = () => {
         }
         .react-datepicker__year-text:hover {
           background-color: #f8fafc !important;
-          color: #1b365d !important;
+          color: #0d1b3e !important;
           transform: translateY(-1px);
           box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
         }
         .react-datepicker__year-text--selected {
-          background-color: #1b365d !important;
+          background-color: #0d1b3e !important;
           color: white !important;
           box-shadow: 0 10px 15px -3px rgba(27, 54, 93, 0.3);
         }
@@ -264,7 +264,7 @@ const AdminTimelineSection = () => {
           border-width: 2px 2px 0 0;
         }
         .react-datepicker__navigation:hover *::before {
-          border-color: #1b365d;
+          border-color: #0d1b3e;
         }
         .react-datepicker__triangle {
           display: none;

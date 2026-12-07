@@ -1,4 +1,5 @@
 import React from 'react';
+import EscapeToClose from './EscapeToClose';
 
 const AdminCreateMaterialModal = ({
   isOpen,
@@ -25,13 +26,14 @@ const AdminCreateMaterialModal = ({
     hasApplication;
 
   return (
-    <div className="fixed inset-0 z-[120] flex items-start sm:items-center justify-center p-4 sm:p-6">
+    <div role="dialog" aria-modal="true" className="fixed inset-0 z-[120] flex items-start sm:items-center justify-center p-4 sm:p-6">
+      <EscapeToClose onClose={onClose} />
       <div
         className="absolute inset-0 bg-black/60 backdrop-blur-sm animate-in fade-in duration-300"
         onClick={onClose}
       ></div>
 
-      <div className="relative bg-white rounded-[2.5rem] w-full max-w-4xl max-h-[90vh] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.35)] animate-in zoom-in-95 fade-in duration-300 ring-1 ring-black/5">
+      <div className="relative bg-white rounded-2xl w-full max-w-4xl max-h-[90vh] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.35)] animate-in zoom-in-95 fade-in duration-300 ring-1 ring-black/5">
         <div className="max-h-[90vh] overflow-y-auto p-6 sm:p-10 space-y-8 custom-scrollbar">
           <div className="flex items-start justify-between gap-6">
             <div className="space-y-2">
@@ -59,7 +61,7 @@ const AdminCreateMaterialModal = ({
               <label className="text-xs font-black text-black/50 uppercase tracking-widest block pl-1">
                 Image <span className="text-red-500">*</span>
               </label>
-              <div className="rounded-[2rem] overflow-hidden border border-slate-200 bg-slate-50 aspect-[4/5] relative">
+              <div className="rounded-2xl overflow-hidden border border-slate-200 bg-slate-50 aspect-[4/5] relative">
                 {form.image ? (
                   <img src={form.image} alt={form.title || 'Material preview'} className="w-full h-full object-cover" />
                 ) : (
@@ -99,7 +101,7 @@ const AdminCreateMaterialModal = ({
                     value={form.title}
                     onChange={(e) => onChange('title', e.target.value)}
                     placeholder="e.g. Brass Forged Components"
-                    className={`w-full bg-slate-50 border rounded-2xl px-6 py-4 text-lg font-black text-black outline-none focus:bg-white focus:ring-4 transition-all ${
+                    className={`w-full bg-slate-50 border rounded-2xl px-6 py-4 text-lg font-black text-black outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:ring-4 transition-all ${
                       errors.title ? 'border-red-200 focus:border-red-300 focus:ring-red-500/10' : 'border-slate-100 focus:border-blue-200 focus:ring-blue-500/10'
                     }`}
                   />
@@ -115,7 +117,7 @@ const AdminCreateMaterialModal = ({
                     onChange={(e) => onChange('description', e.target.value)}
                     placeholder="Summarize the alloy expertise, production depth, or manufacturing suitability..."
                     rows={4}
-                    className={`w-full bg-slate-50 border rounded-2xl px-6 py-4 text-sm font-medium text-slate-700 outline-none focus:bg-white focus:ring-4 transition-all resize-none leading-relaxed ${
+                    className={`w-full bg-slate-50 border rounded-2xl px-6 py-4 text-sm font-medium text-slate-700 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:ring-4 transition-all resize-none leading-relaxed ${
                       errors.description ? 'border-red-200 focus:border-red-300 focus:ring-red-500/10' : 'border-slate-100 focus:border-blue-200 focus:ring-blue-500/10'
                     }`}
                   />
@@ -149,7 +151,7 @@ const AdminCreateMaterialModal = ({
                           value={grade}
                           onChange={(e) => onChange('grades', { index: idx, value: e.target.value })}
                           placeholder={`Grade ${idx + 1}`}
-                          className="flex-1 bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 text-sm font-medium text-slate-700 outline-none focus:bg-white focus:border-orange-100 transition-all"
+                          className="flex-1 bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 text-sm font-medium text-slate-700 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-orange-100 transition-all"
                         />
                         <button
                           type="button"
@@ -190,7 +192,7 @@ const AdminCreateMaterialModal = ({
                           value={app}
                           onChange={(e) => onChange('applications', { index: idx, value: e.target.value })}
                           placeholder={`Application ${idx + 1}`}
-                          className="flex-1 bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 text-sm font-medium text-slate-700 outline-none focus:bg-white focus:border-green-100 transition-all"
+                          className="flex-1 bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 text-sm font-medium text-slate-700 outline-none focus:ring-2 focus:ring-accent/30 focus:bg-white focus:border-green-100 transition-all"
                         />
                         <button
                           type="button"
@@ -221,7 +223,7 @@ const AdminCreateMaterialModal = ({
               type="button"
               onClick={onSubmit}
               disabled={!canSubmit}
-              className="flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest transition-all shadow-xl shadow-blue-600/20 active:scale-95 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+              className="flex items-center justify-center gap-3 bg-primary hover:bg-brand-blue text-white px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest transition-all shadow-xl shadow-primary/20 active:scale-95 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
             >
               <span className="material-symbols-outlined text-xl">playlist_add</span>
               Add Material

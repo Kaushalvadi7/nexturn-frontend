@@ -160,7 +160,7 @@ const ManufacturingInfrastructure = () => {
 
   return (
     <section ref={sectionRef} className="pt-8 pb-12 bg-[#fafbfc] overflow-hidden font-['Source_Sans_3',sans-serif]">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="ds-container">
         {/* Header */}
         <div className="scroll-mt-24 reveal-on-scroll reveal-hidden text-center mb-8 lg:mb-10 max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight
@@ -181,21 +181,21 @@ const ManufacturingInfrastructure = () => {
           {stats.map((stat, index) => (
             <div 
               key={index}
-              className="reveal-on-scroll reveal-hidden bg-white border border-[#e0e0e0] p-4 sm:p-8 rounded-[1.5rem] sm:rounded-[2rem] hover:shadow-xl hover:shadow-primary/5 hover:border-[#1b365d] transition-all duration-500 flex flex-col items-center text-center group h-full"
+              className="reveal-on-scroll reveal-hidden bg-white border border-[#e0e0e0] p-4 sm:p-8 rounded-[1.5rem] sm:rounded-[2rem] hover:shadow-xl hover:shadow-primary/5 hover:border-[#0d1b3e] transition-all duration-500 flex flex-col items-center text-center group h-full"
               style={{ transitionDelay: stat.delay }}
             >
               <div className="w-12 h-12 sm:w-16 sm:h-16 bg-[#f4f6f8] rounded-xl sm:rounded-2xl flex items-center justify-center mb-4 sm:mb-6 group-hover:scale-110 transition-transform duration-500">
-                <span className="material-symbols-outlined text-[#1b365d] text-2xl sm:text-3xl font-light">
+                <span className="material-symbols-outlined text-[#0d1b3e] text-2xl sm:text-3xl font-light">
                   {stat.icon}
                 </span>
               </div>
               
               <div className="space-y-2">
-                <h3 className="text-2xl sm:text-4xl font-black text-[#1b365d] tracking-tight">
+                <h3 className="text-2xl sm:text-4xl font-black text-[#0d1b3e] tracking-tight">
                   {stat.value}
                 </h3>
                 <div>
-                  <p className="text-[#1b365d] font-bold text-xs sm:text-base mb-1 leading-tight">
+                  <p className="text-[#0d1b3e] font-bold text-xs sm:text-base mb-1 leading-tight">
                     {stat.label}
                   </p>
                   <p className="text-slate-400 text-[10px] sm:text-sm font-medium leading-tight">
@@ -232,15 +232,15 @@ const ManufacturingInfrastructure = () => {
             machinery.map((item, index) => (
               <div 
                 key={item.id || index}
-                className="reveal-on-scroll reveal-hidden bg-white border border-[#e0e0e0] rounded-2xl py-6 px-8 md:py-8 md:px-12 hover:shadow-xl hover:border-[#1b365d] transition-all duration-500 flex flex-col md:flex-row items-center gap-8 group overflow-hidden w-full"
+                className="reveal-on-scroll reveal-hidden bg-white border border-[#e0e0e0] rounded-2xl py-6 px-8 md:py-8 md:px-12 hover:shadow-xl hover:border-[#0d1b3e] transition-all duration-500 flex flex-col md:flex-row items-center gap-8 group overflow-hidden w-full"
                 style={{ transitionDelay: `${index * 100}ms` }}
               >
                 <div className="flex-1 space-y-6 min-w-0 w-full">
                   <div className="flex flex-wrap items-center gap-4">
-                    <h3 className="text-2xl md:text-3xl font-black text-[#1b365d] tracking-tight break-words">
+                    <h3 className="text-2xl md:text-3xl font-black text-[#0d1b3e] tracking-tight break-words">
                       {item.title}
                     </h3>
-                    {/* <span className="px-4 py-1.5 bg-[#e17000]/5 text-[#e17000] text-sm font-black rounded-full border border-[#e17000]/10">
+                    {/* <span className="px-4 py-1.5 bg-[#ff6a1a]/5 text-[#ff6a1a] text-sm font-black rounded-full border border-[#ff6a1a]/10">
                       {item.units}
                     </span> */}
                   </div>
@@ -279,7 +279,7 @@ const ManufacturingInfrastructure = () => {
                       strokeWidth="1.5" 
                       stroke="currentColor" 
                       aria-hidden="true" 
-                      className="w-16 h-16 md:w-20 md:h-20 text-[#1b365d] group-hover:rotate-45 transition-transform duration-700"
+                      className="w-16 h-16 md:w-20 md:h-20 text-[#0d1b3e] group-hover:rotate-45 transition-transform duration-700"
                     >
                       <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12a7.5 7.5 0 0 0 15 0m-15 0a7.5 7.5 0 1 1 15 0m-15 0H3m16.5 0H21m-1.5 0H12m-8.457 3.077 1.41-.513m14.095-5.13 1.41-.513M5.106 17.785l1.15-.964m11.49-9.642 1.149-.964M7.501 19.795l.75-1.3m7.5-12.99.75-1.3m-6.063 16.658.26-1.477m2.605-14.772.26-1.477m0 17.726-.26-1.477M10.698 4.614l-.26-1.477M16.5 19.794l-.75-1.299M7.5 4.205 12 12m6.894 5.785-1.149-.964M6.256 7.178l-1.15-.964m15.352 8.864-1.41-.513M4.954 9.435l-1.41-.514M12.002 12l-3.75 6.495"></path>
                     </svg>
@@ -318,15 +318,15 @@ const ManufacturingInfrastructure = () => {
             ].map((op, index) => (
               <div 
                 key={index} 
-                className="flex flex-col items-center text-center space-y-5 group bg-white py-7 px-10 rounded-[2rem] shadow-xl shadow-[#1b365d]/5 border border-slate-100 hover:border-[#1b365d] transition-all duration-500"
+                className="flex flex-col items-center text-center space-y-5 group bg-white py-7 px-10 rounded-[2rem] shadow-xl shadow-[#0d1b3e]/5 border border-slate-100 hover:border-[#0d1b3e] transition-all duration-500"
               >
-                <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center text-[#1b365d] border border-slate-100 group-hover:scale-110 group-hover:bg-[#1b365d] group-hover:text-white transition-all duration-500">
+                <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center text-[#0d1b3e] border border-slate-100 group-hover:scale-110 group-hover:bg-[#0d1b3e] group-hover:text-white transition-all duration-500">
                   <span className="material-symbols-outlined text-3xl transition-colors">
                     {op.icon}
                   </span>
                 </div>
                 <div className="space-y-4 px-4">
-                  <h4 className="text-xl font-black text-[#1b365d] tracking-tight">
+                  <h4 className="text-xl font-black text-[#0d1b3e] tracking-tight">
                     {op.title}
                   </h4>
                   <p className="text-slate-500 text-sm font-medium leading-relaxed">

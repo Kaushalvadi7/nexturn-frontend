@@ -83,7 +83,7 @@ const ProductGrid = () => {
         {/* Grid Title */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="flex flex-col gap-1.5">
-            <div className="flex items-center gap-4 text-[#1b365d]">
+            <div className="flex items-center gap-4 text-[#0d1b3e]">
               <span className="material-symbols-outlined font-black">
                 balance
               </span>
@@ -97,7 +97,7 @@ const ProductGrid = () => {
           </div>
           <button
             onClick={() => setSelectedMaterials([])}
-            className="flex items-center gap-2 text-[#1b365d] text-[10px] font-black uppercase tracking-widest hover:text-[#e17000] transition-colors cursor-pointer"
+            className="flex items-center gap-2 text-[#0d1b3e] text-[10px] font-black uppercase tracking-widest hover:text-[#ff6a1a] transition-colors cursor-pointer"
           >
             <span className="material-symbols-outlined text-lg">cancel</span>
             Clear Selection
@@ -113,10 +113,10 @@ const ProductGrid = () => {
               className={`p-6 rounded-2xl border transition-all duration-500 cursor-pointer group relative ${
                 selectedMaterials.includes(item.id)
                   ? "bg-white border-cyan-600 shadow-xl scale-[1.02]"
-                  : "bg-[#fafbfc] border-slate-100 shadow-sm hover:shadow-lg hover:border-[#1b365d]/20"
+                  : "bg-[#fafbfc] border-slate-100 shadow-sm hover:shadow-lg hover:border-[#0d1b3e]/20"
               }`}
             >
-              <h3 className="text-base font-black text-[#1b365d] mb-1">
+              <h3 className="text-base font-black text-[#0d1b3e] mb-1">
                 {item.name}
               </h3>
               <p className="text-slate-400 text-[10px] font-black uppercase tracking-widest">
@@ -139,7 +139,7 @@ const ProductGrid = () => {
           <div className="space-y-10 pt-4">
             <button
               onClick={() => setShowTable(!showTable)}
-              className="w-full bg-[#1b365d] hover:bg-[#12243d] text-white py-4 rounded-xl font-black text-sm uppercase tracking-widest flex items-center justify-center gap-4 transition-all shadow-lg cursor-pointer"
+              className="w-full bg-[#0d1b3e] hover:bg-[#0a1630] text-white py-4 rounded-xl font-black text-sm uppercase tracking-widest flex items-center justify-center gap-4 transition-all shadow-lg cursor-pointer"
             >
               {showTable ? "Hide Comparison Table" : "Show Comparison Table"}
               <span
@@ -154,7 +154,7 @@ const ProductGrid = () => {
                 <table className="w-full text-left border-collapse">
                   <thead>
                     <tr>
-                      <th className="py-6 px-4 text-sm font-black text-[#1b365d] border-b border-slate-100 w-1/4">
+                      <th className="py-6 px-4 text-sm font-black text-[#0d1b3e] border-b border-slate-100 w-1/4">
                         Property
                       </th>
                       {selectedData.map((m) => (
@@ -163,7 +163,7 @@ const ProductGrid = () => {
                           className="py-6 px-4 border-b border-slate-100"
                         >
                           <div className="space-y-1">
-                            <span className="block text-sm font-black text-[#1b365d]">
+                            <span className="block text-sm font-black text-[#0d1b3e]">
                               {m.name}
                             </span>
                             <span className="block text-xs text-slate-400 font-bold uppercase tracking-widest">
@@ -186,7 +186,7 @@ const ProductGrid = () => {
                         key={row.key}
                         className="group hover:bg-slate-50 transition-colors"
                       >
-                        <td className="py-6 px-4 text-sm font-black text-[#1b365d]">
+                        <td className="py-6 px-4 text-sm font-black text-[#0d1b3e]">
                           {row.label}
                         </td>
                         {selectedData.map((m) => (

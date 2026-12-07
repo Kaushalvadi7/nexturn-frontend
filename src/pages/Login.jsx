@@ -46,14 +46,14 @@ const Login = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background py-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <div className="min-h-screen flex items-center justify-center hero-gradient py-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
       {/* Decorative Elements */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
-        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/10 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-accent/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1s" }}></div>
+        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-royal/30 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-accent/25 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1s" }}></div>
       </div>
 
-      <div className="max-w-md w-full space-y-8 bg-white p-10 rounded-2xl shadow-xl border border-slate-100 relative z-10 animate-fade-in-up">
+      <div className="max-w-md w-full space-y-8 bg-white/95 backdrop-blur-xl p-6 sm:p-10 rounded-3xl shadow-[0_30px_80px_rgb(0_0_0/0.45)] border border-white/20 relative z-10 animate-fade-in-up">
         <div className="flex flex-col items-center">
            <div className="home-hero-bg-premium w-12 sm:w-16 h-12 sm:h-14 rounded-lg overflow-hidden flex items-center justify-center shrink-0 border border-white/10 shadow-lg">
               <img 
@@ -164,7 +164,7 @@ const Login = () => {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-semibold rounded-xl text-white bg-primary hover:bg-brand-blue focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-all duration-300 transform hover:scale-[1.02] active:scale-[0.98]"
+              className="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-semibold rounded-xl text-white bg-gradient-to-r from-accent to-[#ff5a0a] shadow-lg shadow-accent/30 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-all duration-300 transform hover:scale-[1.02] active:scale-[0.98]"
             >
               {isSubmitting ? "Signing in..." : "Sign in"}
             </button>
@@ -172,7 +172,7 @@ const Login = () => {
         </form>
 
         <div className="pt-2 text-center">
-          <Link to="/" className="text-sm text-muted-blue hover:text-primary transition-colors flex items-center justify-center gap-1">
+          <Link to="/" className="text-sm text-muted-blue hover:text-accent transition-colors flex items-center justify-center gap-1">
             <span className="material-symbols-outlined text-base">arrow_back</span>
             Back to Home
           </Link>

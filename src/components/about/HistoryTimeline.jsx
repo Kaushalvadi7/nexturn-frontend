@@ -93,11 +93,11 @@ const HistoryTimeline = () => {
 
   return (
     <section ref={sectionRef} className="pt-8 pb-24 bg-slate-50 overflow-hidden">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="ds-container">
         
         {/* Section Header */}
         <div className="text-center mb-20 reveal-on-scroll reveal-hidden" data-animation="animate-fade-in-up">
-          <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
+          <h2 className="ds-h2 mb-6">
             Our Export Journey
           </h2>
         </div>
