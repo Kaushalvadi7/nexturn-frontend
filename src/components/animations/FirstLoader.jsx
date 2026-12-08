@@ -3,13 +3,13 @@ import { motion, useReducedMotion } from "motion/react"
 const LOGO_COLOR = "#051233"
 
 // Full-screen when the site opens; below the menu, and smaller, when moving between pages.
-const FirstLoader = ({ isPageChange = false }) => {
+const FirstLoader = ({ isPageChange = false, className = "" }) => {
     const reduceMotion = useReducedMotion()
     const drawn = { pathLength: 1, fill: LOGO_COLOR }
 
     return (
         <motion.div
-            className={`fixed inset-0 flex justify-center items-center bg-white ${isPageChange ? "z-40" : "z-[200]"}`}
+            className={`fixed inset-0 flex justify-center items-center bg-white ${isPageChange ? "z-40" : "z-[200]"} ${className}`}
             role="status"
             aria-label="Loading"
             // The short delay keeps it from flashing on pages that are ready at once

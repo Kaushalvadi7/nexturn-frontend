@@ -622,7 +622,7 @@ const AdminCategory = () => {
               </div>
             )}
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+            <div className="grid grid-cols-1 min-[1400px]:grid-cols-2 gap-8">
               {categories.map((cat) => (
                 <div
                   key={cat.id}
@@ -659,17 +659,17 @@ const AdminCategory = () => {
                           {(cat.surfaceFinishes || []).length} Surface Finishes
                         </span>
                       </div>
-                      <div className="pt-2 border-t border-slate-50 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                      <div className="pt-2 border-t border-slate-50 flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
                         <div className="flex items-center gap-3">
                           <button
                             onClick={() => handleEdit(cat)}
-                            className="flex-1 md:flex-none bg-slate-900 text-white px-6 py-2.5 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-black transition-all shadow-lg cursor-pointer"
+                            className="whitespace-nowrap bg-slate-900 text-white px-6 py-2.5 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-black transition-all shadow-lg cursor-pointer"
                           >
                             Edit Properties
                           </button>
                           <button
                             onClick={() => openDeleteConfirmation(cat.id)}
-                            className="w-10 h-10 bg-slate-50 border border-slate-100 rounded-xl flex items-center justify-center text-black/30 hover:bg-red-50 hover:text-red-600 transition-all cursor-pointer"
+                            className="w-10 h-10 shrink-0 bg-slate-50 border border-slate-100 rounded-xl flex items-center justify-center text-black/30 hover:bg-red-50 hover:text-red-600 transition-all cursor-pointer"
                             title="Delete Category"
                           >
                             <span className="material-symbols-outlined text-xl">
@@ -677,7 +677,7 @@ const AdminCategory = () => {
                             </span>
                           </button>
                         </div>
-                        <div className="text-xs font-bold text-black uppercase tracking-widest text-right">
+                        <div className="whitespace-nowrap text-xs font-bold text-black uppercase tracking-widest">
                           {
                             products.filter((p) => p.category === cat.title)
                               .length

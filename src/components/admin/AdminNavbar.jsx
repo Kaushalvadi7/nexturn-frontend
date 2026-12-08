@@ -143,17 +143,7 @@ const AdminNavbar = () => {
   );
 
   const SidebarFooter = ({ onNavigate }) => (
-    <div className="p-3 border-t border-white/10 space-y-2">
-      <div className="grid grid-cols-2 gap-2">
-        <button type="button" className="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-slate-300 text-xs font-semibold cursor-pointer">
-          <span className="material-symbols-outlined text-base">notifications</span>
-          Alerts
-        </button>
-        <button type="button" className="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-slate-300 text-xs font-semibold cursor-pointer">
-          <span className="material-symbols-outlined text-base">account_circle</span>
-          Profile
-        </button>
-      </div>
+    <div className="p-3 border-t border-white/10">
       <button
         type="button"
         onClick={() => { onNavigate?.(); handleLogout(); }}
@@ -171,14 +161,14 @@ const AdminNavbar = () => {
   return (
     <>
       {/* Desktop sidebar */}
-      <aside aria-label="Admin sidebar" className={`hidden lg:flex fixed inset-y-0 left-0 z-[110] w-72 flex-col ${sidebarSurface} border-r border-white/5`}>
+      <aside aria-label="Admin sidebar" className={`hidden xl:flex fixed inset-y-0 left-0 z-[110] w-72 flex-col ${sidebarSurface} border-r border-white/5`}>
         <div className="px-5 py-5 border-b border-white/10">{Brand()}</div>
         {NavList({})}
         {SidebarFooter({})}
       </aside>
 
       {/* Mobile / tablet top bar */}
-      <header className="lg:hidden sticky top-0 z-[110] flex items-center justify-between h-16 px-4 bg-primary border-b border-white/10 shadow-lg">
+      <header className="xl:hidden sticky top-0 z-[110] flex items-center justify-between h-16 px-4 bg-primary border-b border-white/10 shadow-lg">
         {Brand()}
         <button
           type="button"
@@ -193,12 +183,12 @@ const AdminNavbar = () => {
 
       {/* Mobile drawer */}
       <div
-        className={`fixed inset-0 bg-black/50 backdrop-blur-sm z-[115] transition-opacity duration-300 lg:hidden ${isMenuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none invisible"}`}
+        className={`fixed inset-0 bg-black/50 backdrop-blur-sm z-[115] transition-opacity duration-300 xl:hidden ${isMenuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none invisible"}`}
         onClick={() => setIsMenuOpen(false)}
       />
       <aside
         aria-label="Admin menu"
-        className={`fixed inset-y-0 left-0 z-[120] w-[min(20rem,88vw)] flex flex-col ${sidebarSurface} shadow-2xl transition-transform duration-300 lg:hidden ${isMenuOpen ? "translate-x-0" : "-translate-x-full invisible"}`}
+        className={`fixed inset-y-0 left-0 z-[120] w-[min(20rem,88vw)] flex flex-col ${sidebarSurface} shadow-2xl transition-transform duration-300 xl:hidden ${isMenuOpen ? "translate-x-0" : "-translate-x-full invisible"}`}
       >
         <div className="px-5 py-4 border-b border-white/10">{Brand()}</div>
         {NavList({ onNavigate: () => setIsMenuOpen(false) })}

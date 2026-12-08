@@ -518,3 +518,4 @@ h1, h2, .ds-h1, .ds-h2 { font-family: var(--font-family-display); }
 :is(#smooth-content > div > section:first-of-type, #hero > section:first-child)::after { mix-blend-mode: screen; }
 /* Long unbroken titles (e.g. category names) never overflow their card */
 h1, h2, h3, h4 { overflow-wrap: anywhere; }
+.admin-shell :is(h1, h2, h3, h4) { overflow-wrap: break-word; }

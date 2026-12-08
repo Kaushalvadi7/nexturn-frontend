@@ -405,7 +405,7 @@ const AdminCapabilities = () => {
           {/* Left Column (Certifications) */}
           <div className="lg:col-span-4 space-y-8">
             <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm flex flex-col gap-6">
-              <div className="flex items-center justify-between">
+              <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
                   <span className="material-symbols-outlined text-black">verified</span>
                   <h3 className="text-base font-black text-slate-800 uppercase tracking-widest">Certifications</h3>
@@ -468,7 +468,7 @@ const AdminCapabilities = () => {
                     >
                       <span className="material-symbols-outlined text-sm">delete</span>
                     </button>
-                    <div className="flex items-center justify-between">
+                    <div className="flex flex-wrap items-center justify-between gap-3">
                       <div className="w-full pr-6">
                         <div className="font-black text-black text-sm tracking-tight py-1">
                           {cert.name || cert.title}
@@ -603,7 +603,7 @@ const AdminCapabilities = () => {
 
               </div>
 
-              <div className="flex items-center justify-between pt-10 border-t border-slate-50">
+              <div className="flex flex-wrap items-center justify-between gap-3 pt-10 border-t border-slate-50">
                 <div className="flex items-center gap-8">
                    <div className="text-xs font-bold text-black/50 uppercase tracking-widest">Total Assets: <span className="text-slate-800 font-black">{assets.length}</span></div>
                    <div className="text-xs font-bold text-black/50 uppercase tracking-widest">Visibility: <span className="text-black font-black">Public Site</span></div>
