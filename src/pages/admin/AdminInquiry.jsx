@@ -168,7 +168,7 @@ const AdminInquiry = () => {
       doc.text('ATTACHED FILE NAME', margin + 4, y);
       
       const imageUrl = inq.images?.[0]?.image_url;
-      const fName = imageUrl ? imageUrl.split("/").pop() : 'No Uploads';
+      const fName = imageUrl ? imageUrl.split("?")[0].split("/").pop() : 'No Uploads';
       
       doc.setFont('helvetica', 'normal');
       doc.setFontSize(10);
@@ -697,7 +697,7 @@ const AdminInquiry = () => {
                                <div className="flex flex-col">
                                   <span className="text-sm font-black text-slate-700 truncate max-w-[120px]">
                                     {selectedInquiry.images?.[0]?.image_url
-                                      ? selectedInquiry.images[0].image_url.split("/").pop()
+                                      ? selectedInquiry.images[0].image_url.split("?")[0].split("/").pop()
                                       : "No file uploaded"}
                                   </span>
                                   {selectedInquiry.images?.[0]?.image_url ? (
