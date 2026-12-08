@@ -120,7 +120,7 @@ const Gallery = () => {
             "Visual gallery showcasing our high-quality CNC machined and custom metal components.",
         }}
       />
-      <div className="bg-[#fafbfc] min-h-screen pt-18 pb-20 font-['Source_Sans_3',sans-serif]">
+      <div className="bg-[#fafbfc] min-h-screen pt-18 pb-20">
         <div className="ds-container">
           {/* Header */}
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">

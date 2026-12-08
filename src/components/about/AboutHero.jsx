@@ -93,19 +93,19 @@ const AboutHero = () => {
 
             {/* Stats Cards */}
             {aboutMetrics.length > 0 && (
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3 gap-4">
                 {aboutMetrics.map((metric) => (
                   <div
                     key={metric.id}
                     className="bg-white/10 backdrop-blur border border-white/10 rounded-xl p-3 sm:p-4 hover:bg-white/15 transition-colors group animate-fade-in-up reveal-hidden"
                   >
-                    <div className="flex items-center gap-3 mb-3">
+                    <div className="flex flex-col items-start gap-1.5 mb-2">
                       
                         <span className="material-symbols-outlined text-orange-400 group-hover:scale-110 transition-transform">
                           {metric.icon}
                         </span>
                       
-                      <span className="text-xl font-bold text-white">
+                      <span className="text-base sm:text-xl font-bold text-white break-words max-w-full">
                         {metric.value}
                       </span>
                     </div>

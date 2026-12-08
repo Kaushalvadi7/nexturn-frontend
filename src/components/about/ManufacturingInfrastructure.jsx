@@ -159,7 +159,7 @@ const ManufacturingInfrastructure = () => {
       : machineryStatic;
 
   return (
-    <section ref={sectionRef} className="pt-8 pb-12 bg-[#fafbfc] overflow-hidden font-['Source_Sans_3',sans-serif]">
+    <section ref={sectionRef} className="pt-8 pb-12 bg-[#fafbfc] overflow-hidden">
       <div className="ds-container">
         {/* Header */}
         <div className="scroll-mt-24 reveal-on-scroll reveal-hidden text-center mb-8 lg:mb-10 max-w-7xl mx-auto">

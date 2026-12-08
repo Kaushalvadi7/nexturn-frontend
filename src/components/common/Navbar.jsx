@@ -137,7 +137,7 @@ const Navbar = () => {
           </Link>
 
           {/* Desktop Menu */}
-          <div className="hidden lg:flex items-center gap-4 xl:gap-8 h-full">
+          <div className="hidden xl:flex items-center gap-5 min-[1360px]:gap-8 h-full">
             {navItems.map((item) => {
               const isActive = isActiveLink(item.href);
               return (
@@ -213,7 +213,7 @@ const Navbar = () => {
               aria-label={isMenuOpen ? "Close menu" : "Open menu"}
               aria-expanded={isMenuOpen}
               aria-controls="mobile-menu"
-              className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-primary hover:bg-slate-100 cursor-pointer"
+              className="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-primary hover:bg-slate-100 cursor-pointer"
             >
               <span className="material-symbols-outlined">
                 {isMenuOpen ? "close" : "menu"}
@@ -225,7 +225,7 @@ const Navbar = () => {
 
       {/* Mobile Menu Overlay */}
       {isMenuOpen && (
-        <div id="mobile-menu" className="lg:hidden bg-white border border-slate-100 absolute left-0 top-full mt-2 w-full rounded-2xl shadow-2xl max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain animate-fade-in-up [animation-duration:300ms]">
+        <div id="mobile-menu" className="xl:hidden bg-white border border-slate-100 absolute left-0 top-full mt-2 w-full rounded-2xl shadow-2xl max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain animate-fade-in-up [animation-duration:300ms]">
           <div className="px-4 pt-2 pb-6 space-y-1">
             {navItems.map((item) => {
               const isActive = isActiveLink(item.href);
@@ -296,7 +296,7 @@ const Navbar = () => {
               </a>
               <Link
                 to="/contact-us#quote-form"
-                className="block w-full bg-accent text-white px-6 py-4 rounded-lg font-bold shadow-lg text-center cursor-pointer"
+                className="block w-full bg-cta hover:bg-cta-hover text-white px-6 py-4 rounded-lg font-bold shadow-lg text-center cursor-pointer"
                 onClick={() => setIsMenuOpen(false)}
               >
                 Request Quote

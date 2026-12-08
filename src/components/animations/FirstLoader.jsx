@@ -1,47 +1,27 @@
-import { motion, useAnimationControls } from "motion/react"
-import { useEffect } from "react"
+import { motion, useReducedMotion } from "motion/react"
 
+const LOGO_COLOR = "#051233"
 
-const FirstLoader = () => {
-    const controls = useAnimationControls()
-    const initial = {
-        pathLength: 0,
-        fill: "none"
-    }
-    const playAnimation = () => {
-        controls.set(initial)
-        controls.start(
-            {
-                pathLength: 1,
-                fill: "#051233",
-                transition: {
-                    pathLength: {
-                        duration: 12
-                    },
-                    fill: {
-                        duration: 0.5,
-                        delay: 2
+// Full-screen when the site opens; below the menu, and smaller, when moving between pages.
+const FirstLoader = ({ isPageChange = false }) => {
+    const reduceMotion = useReducedMotion()
+    const drawn = { pathLength: 1, fill: LOGO_COLOR }
 
-                    }
-                }
-            }
-        )
-    }
-
-    useEffect(() => {
-        playAnimation()
-        const interval = setInterval(() => {
-            playAnimation()
-        }, 3000);
-        return () => clearInterval(interval)
-    }, [])
     return (
-        <div className="flex justify-center items-center h-dvh w-dvw">
+        <motion.div
+            className={`fixed inset-0 flex justify-center items-center bg-white ${isPageChange ? "z-40" : "z-[200]"}`}
+            role="status"
+            aria-label="Loading"
+            // The short delay keeps it from flashing on pages that are ready at once
+            initial={isPageChange ? { opacity: 0 } : false}
+            animate={{ opacity: 1, transition: { duration: 0.1, delay: 0.15 } }}
+            exit={{ opacity: 0, transition: { duration: 0.3 } }}
+        >
 
             <svg version="1.0" xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="10 0 1571.000000 1687.000000"
-                preserveAspectRatio="xMidYMid meet" className='w-108'>
+                preserveAspectRatio="xMidYMid meet" className={isPageChange ? "w-24 sm:w-32" : "w-[min(60vw,27rem)]"}>
 
                 <motion.g
 
@@ -49,11 +29,13 @@ const FirstLoader = () => {
                     fill="none"
                 >
                     <motion.path
-                        initial={initial}
-                        animate={controls}
-
-                        fill="none"
-                        stroke="#051233"
+                        initial={reduceMotion ? drawn : { pathLength: 0, fill: "rgba(5, 18, 51, 0)" }}
+                        animate={drawn}
+                        transition={{
+                            pathLength: { duration: 0.8 },
+                            fill: { duration: 0.3, delay: 0.4 },
+                        }}
+                        stroke={LOGO_COLOR}
                         strokeWidth={40}
                         d="M7060 15572 c-239 -131 -788 -431 -1220 -667 -432 -235 -906 -494
 -1055 -575 -521 -284 -1353 -740 -1485 -815 -41 -23 -392 -216 -780 -427 -388
@@ -110,7 +92,7 @@ const FirstLoader = () => {
 74 154 90 132 71z"/>
                 </motion.g>
             </svg>
-        </div>
+        </motion.div>
     )
 }
 

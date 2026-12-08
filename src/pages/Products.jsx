@@ -19,7 +19,7 @@ const Products = () => {
           serviceDescription: "Explore our extensive range of high-quality precision engineering products, including CNC machined parts and custom metal fabrication.",
         }}
       />
-      <div className="bg-[#fafbfc] min-h-screen pt-0 pb-16 font-['Source_Sans_3',sans-serif]">
+      <div className="bg-[#fafbfc] min-h-screen pt-0 pb-16">
         <div id="overview" className="scroll-mt-24">
           <ProductHero />
         </div>

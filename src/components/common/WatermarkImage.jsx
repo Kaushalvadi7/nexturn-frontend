@@ -74,6 +74,7 @@ const WatermarkImage = ({
       setIsLoaded(true);
       draw(false);
     };
+    img.onerror = () => placeholderRef.current?.removeAttribute("data-image-loading");
   }, [src, isNearView]);
 
   const forceLogoDownload = () => {
@@ -110,7 +111,7 @@ const WatermarkImage = ({
       />
 
       {!isLoaded && (
-        <div ref={placeholderRef} className={`bg-slate-100 animate-pulse ${className}`} />
+        <div ref={placeholderRef} data-image-loading={src ? "" : undefined} className={`bg-slate-100 animate-pulse ${className}`} />
       )}
     </div>
   );

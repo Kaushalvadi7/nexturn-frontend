@@ -94,7 +94,7 @@ const HomeSection = () => {
                 Engineering Excellence in Precision Metal Components
               </h1>
               <h2 className="text-2xl sm:text-3xl lg:text-2xl font-bold text-accent leading-tight tracking-tight drop-shadow-lg">
-                Manufactured to Your Exact and Expect Specifications
+                Manufactured to Your Exact Specifications
               </h2>
             </div>
             <p className="text-lg text-slate-200 max-w-2xl leading-relaxed">
@@ -102,18 +102,18 @@ const HomeSection = () => {
               export experience to Europe and USA with consistent quality
               delivery.
             </p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3 gap-2.5 sm:gap-4">
               {heroMetrics.map((metric, index) => (
                 <div
                   key={metric.id || `${metric.label}-${index}`}
                   className="bg-white/10 backdrop-blur border border-white/10 rounded-xl p-3 sm:p-4 hover:bg-white/15 transition-colors group animate-fade-in-up reveal-hidden"
                   style={{ animationDelay: `${200 + index * 200}ms` }}
                 >
-                  <div className="flex items-center gap-3 mb-2">
+                  <div className="flex flex-col items-start gap-1.5 mb-2">
                     <span className="material-symbols-outlined text-orange-400 group-hover:scale-110 transition-transform">
                       {metric.icon}
                     </span>
-                    <span className="text-xl font-bold text-white">
+                    <span className="text-base sm:text-xl font-bold text-white break-words max-w-full">
                       {metric.value}
                     </span>
                   </div>
@@ -126,7 +126,7 @@ const HomeSection = () => {
             <div className="flex flex-row gap-2 sm:gap-4 pt-1">
               <Link
                 to="/contact-us#quote-form"
-                className="flex-1 sm:flex-none flex items-center justify-center gap-1.5 sm:gap-2 bg-accent hover:bg-orange-700 text-white px-3 py-3.5 sm:px-8 sm:py-4 rounded-lg font-semibold text-sm sm:text-lg shadow-xl shadow-orange-900/20 hover:shadow-orange-500/40 transition-all duration-300 transform hover:-translate-y-1 cursor-pointer"
+                className="flex-1 sm:flex-none flex items-center justify-center gap-1.5 sm:gap-2 bg-cta hover:bg-cta-hover text-white px-3 py-3.5 sm:px-8 sm:py-4 rounded-lg font-semibold text-sm sm:text-lg shadow-xl shadow-orange-900/20 hover:shadow-orange-500/40 transition-all duration-300 transform hover:-translate-y-1 cursor-pointer"
               >
                 <span className="material-symbols-outlined text-xl sm:text-2xl">
                   description

@@ -210,7 +210,7 @@ const AdminReview = () => {
             </div>
             <button
               onClick={openStoryModal}
-              className="bg-accent text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-orange-700 transition-all shadow-xl shadow-orange-600/20 flex items-center gap-2 active:scale-95 cursor-pointer w-full sm:w-auto justify-center"
+              className="bg-cta text-white px-8 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-cta-hover transition-all shadow-xl shadow-orange-600/20 flex items-center gap-2 active:scale-95 cursor-pointer w-full sm:w-auto justify-center"
             >
               <span className="material-symbols-outlined text-sm">add_circle</span>
               Add New Story

@@ -294,7 +294,7 @@ const CTACatalogueSection = () => {
             <div className="flex flex-row gap-2 sm:gap-4 pt-1">
               <Link
                 to="/contact-us#quote-form"
-                className="flex-1 sm:flex-none flex items-center justify-center gap-1.5 sm:gap-2 bg-[#ff8a3d] hover:bg-orange-700 text-white px-3 py-3.5 sm:px-8 sm:py-4 rounded-lg font-semibold text-sm sm:text-lg shadow-xl shadow-orange-900/20 hover:shadow-orange-500/40 transition-all duration-300 transform hover:-translate-y-1 cursor-pointer"
+                className="flex-1 sm:flex-none flex items-center justify-center gap-1.5 sm:gap-2 bg-cta hover:bg-cta-hover text-white px-3 py-3.5 sm:px-8 sm:py-4 rounded-lg font-semibold text-sm sm:text-lg shadow-xl shadow-orange-900/20 hover:shadow-orange-500/40 transition-all duration-300 transform hover:-translate-y-1 cursor-pointer"
               >
                 <span className="material-symbols-outlined text-xl sm:text-2xl">description</span>
                 <span className="whitespace-nowrap">Request Quote</span>

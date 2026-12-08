@@ -102,7 +102,7 @@ const ExpertiseLeadership = () => {
   }, [leaders.length, isLoadingLeaders]);
 
   return (
-    <section ref={sectionRef} className="pt-8 pb-5 bg-white overflow-hidden font-['Source_Sans_3',sans-serif]">
+    <section ref={sectionRef} className="pt-8 pb-5 bg-white overflow-hidden">
       <div className="ds-container">
         
         {/* Leadership Header */}

@@ -125,7 +125,7 @@ const SuccessStories = () => {
   const studiesToRender = caseStudies.length > 0 ? caseStudies : caseStudiesStatic;
 
   return (
-    <section ref={sectionRef} className="pt-6 pb-12 bg-[#fafbfc] overflow-hidden font-['Source_Sans_3',sans-serif]">
+    <section ref={sectionRef} className="pt-6 pb-12 bg-[#fafbfc] overflow-hidden">
       <div className="ds-container">
         
         {/* Header */}

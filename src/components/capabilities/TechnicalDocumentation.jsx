@@ -60,7 +60,7 @@ const TechnicalDocumentation = () => {
         </div>
 
         <div className="flex flex-wrap items-center justify-center gap-6">
-          <button className="bg-[#ff6a1a] text-white px-10 py-5 rounded-2xl text-[13px] font-black uppercase tracking-widest hover:bg-[#f57c00] transition-all shadow-xl shadow-orange-900/20 cursor-pointer">
+          <button className="bg-cta text-white px-10 py-5 rounded-2xl text-[13px] font-black uppercase tracking-widest hover:bg-cta-hover transition-all shadow-xl shadow-orange-900/20 cursor-pointer">
             Request Technical Consultation
           </button>
           <button className="bg-white text-[#0d1b3e] px-10 py-5 rounded-2xl text-[13px] font-black uppercase tracking-widest hover:bg-slate-50 transition-all shadow-xl shadow-black/5 cursor-pointer">

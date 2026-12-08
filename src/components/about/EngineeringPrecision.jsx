@@ -37,7 +37,7 @@ const EngineeringPrecision = () => {
   return (
     <section
       ref={sectionRef}
-      className="pt-[36px] pb-16 relative overflow-hidden bg-white font-['Source_Sans_3',sans-serif]"
+      className="pt-[36px] pb-16 relative overflow-hidden bg-white"
     >
       {/* Subtle background glow elements */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full pointer-events-none overflow-hidden opacity-30">

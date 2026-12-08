@@ -193,7 +193,7 @@ const ViewAllProduct = () => {
   );
 
   return (
-    <div className="bg-[#fafbfc] min-h-screen pt-16 pb-20 font-['Source_Sans_3',sans-serif]">
+    <div className="bg-[#fafbfc] min-h-screen pt-16 pb-20">
       <section className="px-4 sm:px-6 lg:px-8 max-w-[1440px] mx-auto">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
           <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 items-start">
@@ -412,7 +412,7 @@ const ViewAllProduct = () => {
                 <div className="pt-10 flex flex-col sm:flex-row items-center gap-8">
                   <Link
                     to="/contact-us#quote-form"
-                    className="w-full sm:w-auto flex items-center justify-between gap-12 pl-10 pr-6 py-5 bg-[#ff6a1a] hover:bg-[#ff8c00] text-white rounded-xl transition-all shadow-xl shadow-[#ff6a1a]/20 group cursor-pointer"
+                    className="w-full sm:w-auto flex items-center justify-between gap-12 pl-10 pr-6 py-5 bg-cta hover:bg-cta-hover text-white rounded-xl transition-all shadow-xl shadow-[#ff6a1a]/20 group cursor-pointer"
                   >
                     <span className="text-[11px] font-black uppercase tracking-[0.2em]">
                       Request Quote

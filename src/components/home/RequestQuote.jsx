@@ -80,7 +80,7 @@ const RequestQuote = () => {
         <div className="flex flex-row items-center justify-center gap-3 sm:gap-6 mb-6 reveal-on-scroll reveal-hidden [animation-delay:200ms]">
           <Link
             to="/contact-us#quote-form"
-            className="flex-1 sm:flex-none px-2 sm:px-10 py-3.5 sm:py-5 bg-accent hover:bg-orange-700 text-white font-bold text-[10px] sm:text-lg rounded-xl shadow-[0_10px_30px_rgba(234,88,12,0.3)] transition-all hover:-translate-y-1 active:scale-95 flex items-center justify-center gap-1.5 sm:gap-3 group text-center"
+            className="flex-1 sm:flex-none px-2 sm:px-10 py-3.5 sm:py-5 bg-cta hover:bg-cta-hover text-white font-bold text-[10px] sm:text-lg rounded-xl shadow-[0_10px_30px_rgba(234,88,12,0.3)] transition-all hover:-translate-y-1 active:scale-95 flex items-center justify-center gap-1.5 sm:gap-3 group text-center"
           >
             <span className="material-symbols-outlined font-bold text-lg sm:text-2xl group-hover:rotate-12 transition-transform">
               description

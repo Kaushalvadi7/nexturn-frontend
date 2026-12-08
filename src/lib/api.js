@@ -1,6 +1,49 @@
 const API_BASE = import.meta.env.VITE_API_BASE || "/api";
 
+let pendingRequestCount = 0;
+export const getPendingRequestCount = () => pendingRequestCount;
+
+const trackedRequest = async (path, options) => {
+  pendingRequestCount += 1;
+  try {
+    return await sendRequest(path, options);
+  } finally {
+    pendingRequestCount -= 1;
+  }
+};
+
+// Public pages remember what they loaded for a few minutes, so going back to a page is instant.
+// Admin pages always ask the server, and every admin change clears what was remembered.
+const REMEMBER_MS = 5 * 60 * 1000;
+const remembered = new Map();
+
+const isAdminPage = () => window.location.pathname.startsWith("/admin");
+
 const request = async (path, options = {}) => {
+  if (isAdminPage()) {
+    const isRead = !options.method || options.method === "GET";
+    try {
+      return await trackedRequest(path, options);
+    } finally {
+      if (!isRead) remembered.clear();
+    }
+  }
+
+  if (options.method && options.method !== "GET") return trackedRequest(path, options);
+
+  let entry = remembered.get(path);
+  if (!entry || Date.now() - entry.startedAt > REMEMBER_MS) {
+    entry = { startedAt: Date.now(), response: trackedRequest(path, options) };
+    remembered.set(path, entry);
+    entry.response.catch(() => {
+      if (remembered.get(path) === entry) remembered.delete(path);
+    });
+  }
+  // A copy, so one page can never change another page's data.
+  return structuredClone(await entry.response);
+};
+
+const sendRequest = async (path, options = {}) => {
   const { skipAuthRedirect = false, ...fetchOptions } = options;
   const isFormData = typeof FormData !== "undefined" && fetchOptions.body instanceof FormData;
   const response = await fetch(`${API_BASE}${path}`, {

@@ -114,7 +114,7 @@ const AdminNavbar = () => {
                       to={child.path}
                       onClick={onNavigate}
                       className={`flex items-center justify-between rounded-lg px-3 py-2.5 min-h-10 text-[12.5px] font-medium transition-all ${
-                        childActive ? "bg-accent text-white shadow-lg shadow-accent/30" : "text-slate-400 hover:bg-white/5 hover:text-white"
+                        childActive ? "bg-cta text-white shadow-lg shadow-accent/30" : "text-slate-400 hover:bg-white/5 hover:text-white"
                       }`}
                     >
                       {child.name}

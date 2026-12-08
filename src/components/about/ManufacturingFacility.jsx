@@ -166,7 +166,7 @@ const ManufacturingFacility = () => {
   return (
     <section
       ref={sectionRef}
-      className="pt-8 pb-12 bg-white overflow-hidden font-['Source_Sans_3',sans-serif]"
+      className="pt-8 pb-12 bg-white overflow-hidden"
     >
       {/* Enhanced Description Modal with Portal to escape parent clipping */}
       {selectedFacility &&

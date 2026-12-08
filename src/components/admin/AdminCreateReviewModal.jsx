@@ -169,7 +169,7 @@ const AdminCreateReviewModal = ({
               type="button"
               onClick={onSubmit}
               disabled={isSaving || !canSubmit}
-              className="flex items-center justify-center gap-3 bg-accent text-white px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-orange-700 transition-all shadow-xl shadow-orange-600/20 active:scale-95 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+              className="flex items-center justify-center gap-3 bg-cta text-white px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-cta-hover transition-all shadow-xl shadow-orange-600/20 active:scale-95 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
             >
               <span className="material-symbols-outlined text-xl">
                 {isSaving ? "sync" : "add_circle"}

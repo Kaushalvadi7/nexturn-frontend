@@ -68,14 +68,14 @@ const ContactOptions = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
+        <div className="grid grid-cols-2 xl:grid-cols-4 gap-3 sm:gap-6">
           {options.map((option, index) => (
             <div key={index} className="bg-[#f4f6f8] p-5 sm:p-10 rounded-xl border border-slate-100 flex flex-col items-center text-center group hover:bg-white hover:border-primary hover:shadow-xl hover:shadow-slate-200/50 transition-all duration-300">
               <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-white flex items-center justify-center mb-4 sm:mb-8 shadow-sm group-hover:scale-110 transition-transform shrink-0">
                 <div className="scale-75 sm:scale-100">{option.icon}</div>
               </div>
               <h3 className="text-sm sm:text-lg lg:text-xl font-bold text-primary mb-2 sm:mb-4 leading-tight">{option.title}</h3>
-              <p className="text-secondary font-bold text-[10px] sm:text-sm mb-1 sm:mb-2 break-all sm:break-normal">{option.details}</p>
+              <p className="text-secondary font-bold text-[10px] sm:text-sm mb-1 sm:mb-2 max-w-full break-all sm:break-normal sm:wrap-anywhere">{option.details}</p>
               <p className="text-slate-500 text-[9px] sm:text-xs font-medium mb-4 sm:mb-8 leading-tight px-1 sm:px-4">
                 {option.subDetails}
               </p>

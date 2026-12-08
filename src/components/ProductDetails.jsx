@@ -60,7 +60,7 @@ const ProductDetails = () => {
 
   if (!product) {
     return (
-      <div className="bg-[#fafbfc] min-h-screen pt-20 md:pt-32 pb-20 font-['Source_Sans_3',sans-serif]">
+      <div className="bg-[#fafbfc] min-h-screen pt-20 md:pt-32 pb-20">
         <section className="px-4 sm:px-6 lg:px-8 max-w-[960px] mx-auto">
           <div className="bg-white rounded-[2rem] border border-slate-100 shadow-sm p-8 md:p-12 text-center space-y-4">
             <h1 className="text-2xl md:text-3xl font-black text-[#16295a]">
@@ -85,7 +85,7 @@ const ProductDetails = () => {
   }
 
   return (
-    <div className="bg-[#fafbfc] min-h-screen pt-16 md:pt-20 pb-16 font-['Source_Sans_3',sans-serif]">
+    <div className="bg-[#fafbfc] min-h-screen pt-16 md:pt-20 pb-16">
       <section className="px-4 sm:px-6 lg:px-8 max-w-[1440px] mx-auto">
         <nav className="flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-4 overflow-x-auto whitespace-nowrap scrollbar-hide">
           <Link

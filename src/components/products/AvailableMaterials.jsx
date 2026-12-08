@@ -125,7 +125,7 @@ const AvailableMaterials = () => {
                       categoryId: category.id,
                       categoryName: category.name,
                     }}
-                    className="flex-1 bg-[#ff6a1a] hover:bg-[#ff8c00] text-white py-3 rounded-xl font-black text-xs uppercase tracking-widest transition-all shadow-lg shadow-[#ff6a1a]/20 cursor-pointer text-center flex items-center justify-center"
+                    className="flex-1 bg-cta hover:bg-cta-hover text-white py-3 rounded-xl font-black text-xs uppercase tracking-widest transition-all shadow-lg shadow-[#ff6a1a]/20 cursor-pointer text-center flex items-center justify-center"
                   >
                     View All Product
                   </Link>
@@ -150,7 +150,7 @@ const AvailableMaterials = () => {
             detailed technical specifications.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-4">
-            <button className="w-full sm:w-auto px-10 py-4 bg-[#ff6a1a] text-white rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#ff8c00] transition-all hover:scale-105 shadow-lg shadow-[#ff6a1a]/20 cursor-pointer flex items-center justify-center gap-3">
+            <button className="w-full sm:w-auto px-10 py-4 bg-cta text-white rounded-xl font-black text-xs uppercase tracking-widest hover:bg-cta-hover transition-all hover:scale-105 shadow-lg shadow-[#ff6a1a]/20 cursor-pointer flex items-center justify-center gap-3">
               <span className="material-symbols-outlined text-sm">chat</span>
               Contact Engineering Team
             </button>

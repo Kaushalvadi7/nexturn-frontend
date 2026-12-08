@@ -522,7 +522,7 @@ const Footer = () => {
                   href={hrefs.whatsapp || "#"}
                   target="_blank"
                   rel="noreferrer"
-                  className="bg-accent hover:bg-orange-700 text-white font-black text-[10px] sm:text-sm px-4 sm:px-6 py-3 rounded-lg shadow-lg flex items-center justify-center gap-2 transition-all hover:-translate-y-1 active:scale-95 group w-fit"
+                  className="bg-cta hover:bg-cta-hover text-white font-black text-[10px] sm:text-sm px-4 sm:px-6 py-3 rounded-lg shadow-lg flex items-center justify-center gap-2 transition-all hover:-translate-y-1 active:scale-95 group w-fit"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"

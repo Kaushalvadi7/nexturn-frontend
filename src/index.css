@@ -30,6 +30,9 @@
   --color-ink-soft: #475569;
   --color-line: #dfe4f5;
   --color-accent-strong: #e5530a;
+  /* Orange behind white button text (bright accent is too light to read on) */
+  --color-cta: #c2410c;
+  --color-cta-hover: #9a3412;
   --color-success: #15803d;
   --color-danger: #b91c1c;
 
@@ -184,8 +187,8 @@
   }
   .btn:disabled,
   .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; }
-  .btn-primary { background: var(--color-accent); color: #fff; box-shadow: var(--shadow-cta); }
-  .btn-primary:hover:not(:disabled) { background: var(--color-accent-strong); transform: translateY(-1px); }
+  .btn-primary { background: var(--color-cta); color: #fff; box-shadow: var(--shadow-cta); }
+  .btn-primary:hover:not(:disabled) { background: var(--color-cta-hover); transform: translateY(-1px); }
   .btn-secondary { background: var(--color-primary); color: #fff; }
   .btn-secondary:hover:not(:disabled) { background: var(--color-brand-blue); transform: translateY(-1px); }
   .btn-outline { background: #fff; color: var(--color-primary); border: 1px solid var(--color-line); }
@@ -466,7 +469,6 @@ html, body {
 .btn { position: relative; overflow: hidden; isolation: isolate; }
 .btn::after { content: ""; position: absolute; inset: 0; width: 40%; background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.35), transparent); transform: translateX(-120%) skewX(-20deg); z-index: -1; }
 .btn:hover::after { animation: shine 0.9s ease; }
-.btn-primary { background: linear-gradient(135deg, #ff8a3d, var(--color-accent) 50%, #ff5a0a); }
 
 /* Display headings use the display face */
 h1, h2, .ds-h1, .ds-h2 { font-family: var(--font-family-display); }

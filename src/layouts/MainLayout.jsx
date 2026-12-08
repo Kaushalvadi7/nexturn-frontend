@@ -1,4 +1,5 @@
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useLayoutEffect, useRef } from "react";
+import { AnimatePresence } from "motion/react";
 import Navbar from "../components/common/Navbar";
 import Footer from "../components/common/Footer";
 import { Outlet, useLocation } from "react-router-dom";
@@ -6,7 +7,7 @@ import ContactInfoProvider from "../components/common/ContactInfoProvider";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ScrollSmoother } from "gsap/ScrollSmoother";
-import { getHeroSliderImages } from "../lib/api";
+import useFirstScreenReady from "../hooks/useFirstScreenReady";
 import FirstLoader from "../components/animations/FirstLoader";
 import ScrollTopButton from "../components/common/ScrollTopButton";
 import MobileCtaBar from "../components/common/MobileCtaBar";
@@ -19,12 +20,10 @@ const MainLayout = () => {
   const { pathname } = useLocation();
   const smootherRef = useRef(null);
 
-  // for first logo animation
-  const [isLoading, setIsLoading] = useState(true);
+  // Each page loads behind the logo, which leaves once its first screen is ready
+  const { isReady, isFirstLoad } = useFirstScreenReady(pathname);
 
   useLayoutEffect(() => {
-    if (isLoading) return; // Wait until loader finishes and wrappers exist in DOM
-
     // Initialize ScrollSmoother first, before any other components try to use it
     smootherRef.current = ScrollSmoother.create({
       wrapper: "#smooth-wrapper",
@@ -42,33 +41,16 @@ const MainLayout = () => {
         smootherRef.current.kill();
       }
     };
-  }, [isLoading]);
+  }, []);
 
-  // Recalculate ScrollTrigger on route change (essential for ScrollSmoother)
+  // Recalculate ScrollTrigger on route change and once the first content is in (essential for ScrollSmoother)
   useLayoutEffect(() => {
-    if (!isLoading) {
-      ScrollTrigger.refresh();
-    }
-  }, [pathname, isLoading]);
-
-  useEffect(() => {
-    // Minimum 3.5s wait to allow FirstLoader animation to complete
-    const minimumWait = new Promise((resolve) => setTimeout(resolve, 3000));
-
-    Promise.all([minimumWait])
-      .then(() => setIsLoading(false))
-      .catch((err) => {
-        console.log(err)
-      })
-      .finally(() => setIsLoading(false))
-  }, [])
-
-  if (isLoading) {
-    return <FirstLoader />
-  }
+    ScrollTrigger.refresh();
+  }, [pathname, isReady]);
 
   return (
     <div className="min-h-screen flex flex-col transition-colors duration-300">
+      <AnimatePresence>{!isReady && isFirstLoad && <FirstLoader key="first-loader" />}</AnimatePresence>
       <ContactInfoProvider>
         {/* GSAP ScrollSmoother Wrappers: Fixed elements can sit inside the wrapper but OUTSIDE content */}
         <div id="smooth-wrapper">
@@ -76,6 +58,7 @@ const MainLayout = () => {
           <ScrollTopButton />
           <MobileCtaBar />
           <ScrollEffects />
+          <AnimatePresence>{!isReady && !isFirstLoad && <FirstLoader key="page-loader" isPageChange />}</AnimatePresence>
           <div id="smooth-content">
             <Outlet />
             <Footer />
